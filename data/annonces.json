@@ -1,6 +1,48 @@
 {
- "maj": "2026-11-29T02:39:45Z",
+ "maj": "2026-11-29T14:07:41Z",
  "annonces": [
+  {
+   "cle": "mail:61d03ad6ac3a8f89",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r465401608?a=63674132",
+   "titre": "Location appartement · Clichy (92110) · 845 € / mois · 1 pièces · 22 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/26/98/2698a1c968a56b50bcda12e3efd7d370/2-p5.jpg",
+   "prix": 845.0,
+   "surface": 22.0,
+   "pieces": 1,
+   "code_postal": "92110",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Clichy",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 7.6,
+    "Porte Maillot": 3.2
+   },
+   "ratio_marche": 1.0,
+   "prix_m2": 38.4,
+   "note_detail": {
+    "prix": 15,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 3,
+    "bonus": 3
+   },
+   "score": 49,
+   "tags": [],
+   "vu_le": "2026-11-29T14:07:39Z",
+   "prix_initial": 845.0
+  },
   {
    "cle": "mail:e0c0e9742b0df0d1",
    "source": "pap.fr",
@@ -29,7 +71,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.292,
+   "ratio_marche": 1.287,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -140,7 +182,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.167,
+   "ratio_marche": 1.163,
    "prix_m2": 44.7,
    "note_detail": {
     "prix": 5,
@@ -279,7 +321,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.008,
+   "ratio_marche": 1.005,
    "prix_m2": 38.6,
    "note_detail": {
     "prix": 15,
@@ -323,10 +365,10 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.095,
+   "ratio_marche": 1.091,
    "prix_m2": 41.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 5,
     "trajets": 11,
     "gare": 10,
@@ -364,7 +406,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.29,
+   "ratio_marche": 1.286,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -568,7 +610,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.785,
+   "ratio_marche": 0.782,
    "prix_m2": 30.1,
    "note_detail": {
     "prix": 28,
@@ -656,7 +698,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.804,
+   "ratio_marche": 0.801,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 27,
@@ -930,7 +972,7 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 0.233,
+   "ratio_marche": 0.232,
    "prix_m2": 8.9,
    "note_detail": {
     "prix": 30,
@@ -1001,7 +1043,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.132,
+   "ratio_marche": 1.128,
    "prix_m2": 43.3,
    "note_detail": {
     "prix": 7,
@@ -1131,7 +1173,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.875,
+   "ratio_marche": 0.872,
    "prix_m2": 33.5,
    "note_detail": {
     "prix": 23,
@@ -1219,10 +1261,10 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.894,
+   "ratio_marche": 0.891,
    "prix_m2": 34.2,
    "note_detail": {
-    "prix": 21,
+    "prix": 22,
     "securite": 15,
     "trajets": 13,
     "gare": 10,
@@ -1305,7 +1347,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.306,
+   "ratio_marche": 1.302,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -1346,17 +1388,17 @@
     "SKEMA": 1.2,
     "Porte Maillot": 4.9
    },
-   "ratio_marche": 0.992,
+   "ratio_marche": 0.989,
    "prix_m2": 38.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 16,
     "securite": 10,
     "trajets": 18,
     "gare": 10,
     "surface": 4,
     "bonus": 0
    },
-   "score": 57,
+   "score": 58,
    "tags": [],
    "vu_le": "2026-11-21T20:38:38Z",
    "prix_initial": 900.0
@@ -1387,7 +1429,7 @@
     "SKEMA": 1.2,
     "Porte Maillot": 4.9
    },
-   "ratio_marche": 0.351,
+   "ratio_marche": 0.35,
    "prix_m2": 13.4,
    "note_detail": {
     "prix": 30,
@@ -1458,7 +1500,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.115,
+   "ratio_marche": 1.111,
    "prix_m2": 42.7,
    "note_detail": {
     "prix": 8,
@@ -1581,7 +1623,7 @@
     "annee": "2025",
     "code": "75115"
    },
-   "ratio_marche": 1.031,
+   "ratio_marche": 1.028,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 13,
@@ -1652,7 +1694,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.051,
+   "ratio_marche": 1.048,
    "prix_m2": 40.2,
    "note_detail": {
     "prix": 12,
@@ -1662,7 +1704,7 @@
     "surface": 2,
     "bonus": 0
    },
-   "score": 46,
+   "score": 47,
    "tags": [],
    "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nÀ seulement 8 km de Paris et à proximité immédiate du quartier d'affaires de la Défense, Rueil-Malmaison bénéficie d'un emplacement privilégié. Notre appartement, …",
    "vu_le": "2026-11-21T12:45:28Z",
@@ -1721,10 +1763,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.81,
+   "ratio_marche": 0.807,
    "prix_m2": 31.0,
    "note_detail": {
-    "prix": 26,
+    "prix": 27,
     "securite": 10,
     "trajets": 15,
     "gare": 6,
@@ -1865,7 +1907,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.28,
+   "ratio_marche": 1.276,
    "prix_m2": 49.0,
    "note_detail": {
     "prix": 0,
@@ -1933,7 +1975,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.033,
+   "ratio_marche": 1.029,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 13,
@@ -2275,17 +2317,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.877,
+   "ratio_marche": 0.874,
    "prix_m2": 33.6,
    "note_detail": {
-    "prix": 22,
+    "prix": 23,
     "securite": 5,
     "trajets": 19,
     "gare": 18,
     "surface": 2,
     "bonus": 0
    },
-   "score": 66,
+   "score": 67,
    "tags": [
     "bonne_affaire"
    ],
@@ -2345,7 +2387,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.932,
+   "ratio_marche": 0.929,
    "prix_m2": 35.7,
    "note_detail": {
     "prix": 19,
@@ -2565,7 +2607,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.841,
+   "ratio_marche": 0.838,
    "prix_m2": 32.2,
    "note_detail": {
     "prix": 25,
@@ -2912,7 +2954,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.929,
+   "ratio_marche": 0.926,
    "prix_m2": 35.6,
    "note_detail": {
     "prix": 19,
@@ -2980,7 +3022,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.77,
+   "ratio_marche": 0.767,
    "prix_m2": 29.5,
    "note_detail": {
     "prix": 29,
@@ -2990,7 +3032,7 @@
     "surface": 9,
     "bonus": 0
    },
-   "score": 79,
+   "score": 80,
    "tags": [
     "bonne_affaire"
    ],
@@ -3054,10 +3096,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.16,
+   "ratio_marche": 1.156,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 5,
+    "prix": 6,
     "securite": 0,
     "trajets": 9,
     "gare": 19,
@@ -3122,7 +3164,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.277,
+   "ratio_marche": 1.273,
    "prix_m2": 48.9,
    "note_detail": {
     "prix": 0,
