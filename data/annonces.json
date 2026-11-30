@@ -1,6 +1,396 @@
 {
- "maj": "2026-11-30T03:00:51Z",
+ "maj": "2026-11-30T16:46:01Z",
  "annonces": [
+  {
+   "cle": "bienici:ag756895-563882204",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag756895-563882204",
+   "titre": "STUDIO MEUBLE",
+   "prix": 820,
+   "surface": 20,
+   "pieces": 1,
+   "ville": "Courbevoie",
+   "code_postal": "92400",
+   "lat": 48.902211309323,
+   "lon": 2.277155189790938,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/756895/563882204/photos/1.jpg?INSOON_EB_5512801818_20261130164023",
+   "photos": [
+    "https://photos.ubiflow.net/756895/563882204/photos/1.jpg?INSOON_EB_5512801818_20261130164023",
+    "https://photos.ubiflow.net/756895/563882204/photos/2.jpg?INSOON_EB_5512801818_20261130164023",
+    "https://photos.ubiflow.net/756895/563882204/photos/3.jpg?INSOON_EB_5512801818_20261130164023",
+    "https://photos.ubiflow.net/756895/563882204/photos/4.jpg?INSOON_EB_5512801818_20261130164023"
+   ],
+   "charges": 40,
+   "meuble": true,
+   "etage": 3,
+   "annonceur": "agence",
+   "frais_agence": 303.66,
+   "date": "2026-11-30T16:35:40.174Z",
+   "insee": "92026",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 3,
+    "taux": 3.7,
+    "rang": 140,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92026"
+   },
+   "gare": "Asnières-sur-Seine",
+   "lignes": [
+    "L",
+    "J"
+   ],
+   "gare_lat": 48.90582,
+   "gare_lon": 2.28302,
+   "distance_km": 0.587,
+   "minutes": 9,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 6.0,
+    "Porte Maillot": 2.6
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.972,
+   "prix_m2": 41.0,
+   "note_detail": {
+    "prix": 17,
+    "securite": 10,
+    "trajets": 15,
+    "gare": 9,
+    "surface": 1,
+    "bonus": 4
+   },
+   "score": 57,
+   "tags": [],
+   "extrait": "Nous vous proposons à la location ce studio entièrement meublé de 20,07m² situé au 3ème et dernier étage d'un immeuble en copropriété sans ascenseur.\n\nComprenant une pièce de vie avec kitchenette ouverte ainsi qu'une salle d'eau avec WC.\n\nLe chauffage est électrique individuel.\n\n…",
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 820
+  },
+  {
+   "cle": "bienici:gedeon-34187642",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/gedeon-34187642",
+   "titre": "Studio meublé de 27 m² refait à neuf, Bois-Colombes",
+   "prix": 900,
+   "surface": 27,
+   "pieces": 1,
+   "ville": "Bois-Colombes",
+   "code_postal": "92270",
+   "lat": 48.90558205347075,
+   "lon": 2.265980077231181,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.studio-net.fr/biens/34187642/6af1d2759d298",
+   "photos": [
+    "https://media.studio-net.fr/biens/34187642/6af1d2759d298",
+    "https://media.studio-net.fr/biens/34187642/6af1d27730e49",
+    "https://media.studio-net.fr/biens/34187642/6af1d27d84937",
+    "https://media.studio-net.fr/biens/34187642/6af1d27f5c6ba"
+   ],
+   "charges": 60,
+   "meuble": true,
+   "etage": 1,
+   "annonceur": "agence",
+   "frais_agence": 408,
+   "date": "2026-11-09T14:10:31.106Z",
+   "insee": "92009",
+   "securite": {
+    "niveau": 4,
+    "taux": 2.9,
+    "rang": 112,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92009"
+   },
+   "gare": "Bécon-les-Bruyères",
+   "lignes": [
+    "L"
+   ],
+   "gare_lat": 48.90576,
+   "gare_lon": 2.26996,
+   "distance_km": 0.292,
+   "minutes": 5,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 5.8,
+    "Porte Maillot": 3.2
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.864,
+   "prix_m2": 33.3,
+   "note_detail": {
+    "prix": 23,
+    "securite": 15,
+    "trajets": 15,
+    "gare": 17,
+    "surface": 6,
+    "bonus": 0
+   },
+   "score": 77,
+   "tags": [
+    "bonne_affaire"
+   ],
+   "extrait": "Au 1er étage sur 4, d'un immeuble de 1900, nous vous proposons ce studio meublé de 27 m² entièrement rénové en 2023. Il comprend une entrée avec rangements, une pièce de vie lumineuse avec un coin nuit séparé par une verrière, une cuisine ouverte avec bar, et une salle d'eau avec…",
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 900
+  },
+  {
+   "cle": "mail:566ffaadf66b69ad",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkLVT3M8rykrVN1YyfcOrDiSUYs8ixwimBbzqOJWuCNVmN4Vf7G6wqVxBNxleTjko3hm72QX1ajsON0nrzOYmhlUFKd82puj5ni4w0kPnIuJ7TdQ",
+   "titre": "850 €/mois charges comprises · Studio meublé 19 m² rénové - La Défense en moins d... · 1 pièce · 19 m² · Plateau, Nanterre (92000)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
+   "prix": 850.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "code_postal": "92000",
+   "meuble": true,
+   "ville": "Nanterre",
+   "insee": "92050",
+   "securite": {
+    "niveau": 2,
+    "taux": 7.1,
+    "rang": 228,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92050"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 4.5,
+    "Porte Maillot": 6.3
+   },
+   "ratio_marche": 1.49,
+   "prix_m2": 44.7,
+   "note_detail": {
+    "prix": 0,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 0
+   },
+   "score": 29,
+   "tags": [],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 850.0
+  },
+  {
+   "cle": "mail:c04918586f698fb8",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466000757?a=63674120",
+   "titre": "Location appartement · Paris 14e · 870 € / mois · 1 pièces · 19 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/0c/ce/0ccedc778c61e344f76335f1a4b42ad4/0-p5.jpg",
+   "prix": 870.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 11.7,
+    "rang": 276,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75056"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 9.0,
+    "Porte Maillot": 5.2
+   },
+   "ratio_marche": 1.084,
+   "prix_m2": 45.8,
+   "note_detail": {
+    "prix": 10,
+    "securite": 0,
+    "trajets": 10,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 33,
+   "tags": [],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 870.0
+  },
+  {
+   "cle": "mail:6b2fd8d21a8e6c06",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r435701512?a=63674132",
+   "titre": "Location appartement · Bois-Colombes (92270) · 830 € / mois · 1 pièces · 21 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/a6/45/a64507a336f82d10dde12291e704ecaa/a-p5.jpg",
+   "prix": 830.0,
+   "surface": 21.0,
+   "pieces": 1,
+   "code_postal": "92270",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Bois-Colombes",
+   "insee": "92009",
+   "securite": {
+    "niveau": 4,
+    "taux": 2.9,
+    "rang": 112,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92009"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 6.9,
+    "Porte Maillot": 4.2
+   },
+   "ratio_marche": 1.024,
+   "prix_m2": 39.5,
+   "note_detail": {
+    "prix": 14,
+    "securite": 15,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 2,
+    "bonus": 3
+   },
+   "score": 57,
+   "tags": [],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 830.0
+  },
+  {
+   "cle": "mail:f9f16ce0773e796d",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466301774?a=63674120",
+   "titre": "Location appartement · Paris 15e · 855 € / mois · 1 pièces · 19 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/bd/43/bd43b019b441dc9336ca31ead346a491/b-p5.jpg",
+   "prix": 855.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "annonceur": "particulier",
+   "coup_de_coeur": true,
+   "meuble": null,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 11.7,
+    "rang": 276,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75056"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 9.0,
+    "Porte Maillot": 5.2
+   },
+   "ratio_marche": 1.065,
+   "prix_m2": 45.0,
+   "note_detail": {
+    "prix": 11,
+    "securite": 0,
+    "trajets": 10,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 7
+   },
+   "score": 39,
+   "tags": [],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 855.0
+  },
+  {
+   "cle": "mail:41d7ace64e4a79f1",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlewrxkkH4SSnxaLHqSkF854UZKi9tQ9GwbhupkCLW0XE0-VnFetkk3_iD_swqXfGUZsTeXUzGT_S6ibVo5VpdX4ZjY7o7M8Pivz9vG4n3qEsIcw",
+   "titre": "Surface différente · 710 €/mois charges comprises · Appartement 1 pièce(s) 16.42 m2 · 1 pièce · 16,42 m² · Centre, Nanterre (92000)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
+   "prix": 710.0,
+   "surface": 42.0,
+   "pieces": 1,
+   "code_postal": "92000",
+   "meuble": null,
+   "ville": "Nanterre",
+   "insee": "92050",
+   "securite": {
+    "niveau": 2,
+    "taux": 7.1,
+    "rang": 228,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92050"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 4.5,
+    "Porte Maillot": 6.3
+   },
+   "ratio_marche": 0.563,
+   "prix_m2": 16.9,
+   "note_detail": {
+    "prix": 30,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 10,
+    "bonus": 0
+   },
+   "score": 15,
+   "tags": [
+    "suspect"
+   ],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 710.0
+  },
+  {
+   "cle": "mail:01e6eeb0db6ad26d",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFloPLZjvRf8z2R_VXeD8PGi_BQW10QaHbVHDdH1C71-M8lmIc36qfmyFtO9kJnrVrIFSGefdeSN06Iioecv5Q9xSei0yS8I8WMjwaGR7y2AZXJGw",
+   "titre": "675 €/mois charges comprises · Co-location à Nanterre (92000) · 1 pièce · 23 m² · Mont Valérien, Nanterre (92000)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 675.0,
+   "surface": 23.0,
+   "pieces": 1,
+   "code_postal": "92000",
+   "meuble": null,
+   "ville": "Nanterre",
+   "insee": "92050",
+   "securite": {
+    "niveau": 2,
+    "taux": 7.1,
+    "rang": 228,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92050"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 4.5,
+    "Porte Maillot": 6.3
+   },
+   "ratio_marche": 0.977,
+   "prix_m2": 29.3,
+   "note_detail": {
+    "prix": 16,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 4,
+    "bonus": 0
+   },
+   "score": 48,
+   "tags": [],
+   "vu_le": "2026-11-30T16:45:56Z",
+   "prix_initial": 675.0
+  },
   {
    "cle": "mail:61d03ad6ac3a8f89",
    "source": "pap.fr",
@@ -28,7 +418,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.995,
    "prix_m2": 38.4,
    "note_detail": {
     "prix": 15,
@@ -71,7 +461,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.287,
+   "ratio_marche": 1.281,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -113,17 +503,17 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.824,
+   "ratio_marche": 0.856,
    "prix_m2": 25.7,
    "note_detail": {
-    "prix": 26,
+    "prix": 24,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 10,
     "bonus": 3
    },
-   "score": 67,
+   "score": 65,
    "tags": [
     "bonne_affaire"
    ],
@@ -182,10 +572,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.163,
+   "ratio_marche": 1.158,
    "prix_m2": 44.7,
    "note_detail": {
-    "prix": 5,
+    "prix": 6,
     "securite": 5,
     "trajets": 13,
     "gare": 19,
@@ -250,17 +640,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.778,
+   "ratio_marche": 0.809,
    "prix_m2": 24.3,
    "note_detail": {
-    "prix": 28,
+    "prix": 26,
     "securite": 5,
     "trajets": 13,
     "gare": 8,
     "surface": 10,
     "bonus": 0
    },
-   "score": 64,
+   "score": 63,
    "tags": [
     "bonne_affaire"
    ],
@@ -321,7 +711,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.005,
+   "ratio_marche": 1.0,
    "prix_m2": 38.6,
    "note_detail": {
     "prix": 15,
@@ -365,7 +755,7 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.091,
+   "ratio_marche": 1.086,
    "prix_m2": 41.9,
    "note_detail": {
     "prix": 10,
@@ -406,17 +796,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.286,
+   "ratio_marche": 1.169,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 0,
+    "prix": 5,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 23,
+   "score": 28,
    "tags": [],
    "vu_le": "2026-11-27T14:54:10Z",
    "prix_initial": 889.0
@@ -541,17 +931,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.038,
+   "ratio_marche": 1.078,
    "prix_m2": 32.4,
    "note_detail": {
-    "prix": 13,
+    "prix": 10,
     "securite": 5,
     "trajets": 13,
     "gare": 20,
     "surface": 4,
     "bonus": 0
    },
-   "score": 55,
+   "score": 53,
    "tags": [],
    "extrait": "RUE MAURICE THOREZ, au pied du RER A de Nanterre Ville. Au 4e et dernier étage, UN APPARTEMENT COMPOSÉ DE : une pièce principale lumineuse sous combles avec poutres apparentes et coin cuisine (plaque vitro 2 feux, hotte, évier, plan de travail, placards hauts et bas), un bureau (…",
    "vu_le": "2026-11-26T14:59:29Z",
@@ -610,7 +1000,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.782,
+   "ratio_marche": 0.779,
    "prix_m2": 30.1,
    "note_detail": {
     "prix": 28,
@@ -654,7 +1044,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.11,
+   "ratio_marche": 0.1,
    "prix_m2": 4.2,
    "note_detail": {
     "prix": 30,
@@ -698,7 +1088,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.801,
+   "ratio_marche": 0.798,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 27,
@@ -708,7 +1098,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 73,
+   "score": 74,
    "tags": [
     "bonne_affaire"
    ],
@@ -929,17 +1319,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.02,
+   "ratio_marche": 1.048,
    "prix_m2": 44.2,
    "note_detail": {
-    "prix": 14,
+    "prix": 12,
     "securite": 10,
     "trajets": 15,
     "gare": 18,
     "surface": 1,
     "bonus": 4
    },
-   "score": 62,
+   "score": 60,
    "tags": [],
    "extrait": "Quartier Bécon - Rue du 22 Septembre <br>Dans un quartier pavillonnaire, au 5ème étage sans ascenseur d'un immeuble ancien bien entretenu, un studio loué meublé de 19 m², comprenant une pièce principale, une cuisine ouverte aménagée et équipée et une salle de douche avec WC.  <br…",
    "vu_le": "2026-11-24T15:43:02Z",
@@ -972,7 +1362,7 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 0.232,
+   "ratio_marche": 0.231,
    "prix_m2": 8.9,
    "note_detail": {
     "prix": 30,
@@ -1043,17 +1433,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.128,
+   "ratio_marche": 1.123,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 7,
+    "prix": 8,
     "securite": 5,
     "trajets": 13,
     "gare": 3,
     "surface": 1,
     "bonus": 4
    },
-   "score": 33,
+   "score": 34,
    "tags": [],
    "extrait": "Quartier Wiener - Garamont; Au 4ème étage (sans ascenseur), studio meublé de 19.97 m2 comprenant une entrée, une pièce principale avec canapé lit convertible Poltronesofa, une cuisine aménagée équipée (hotte, plaque de cuisson, four, machine à laver lavante-séchante) , une salle …",
    "vu_le": "2026-11-23T15:51:17Z",
@@ -1131,17 +1521,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.028,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 15,
+    "prix": 13,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 58,
+   "score": 57,
    "tags": [],
    "vu_le": "2026-11-23T15:51:17Z",
    "prix_initial": 780.0
@@ -1173,17 +1563,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.872,
+   "ratio_marche": 0.793,
    "prix_m2": 33.5,
    "note_detail": {
-    "prix": 23,
+    "prix": 27,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 4,
     "bonus": 7
    },
-   "score": 53,
+   "score": 58,
    "tags": [
     "bonne_affaire"
    ],
@@ -1261,7 +1651,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.891,
+   "ratio_marche": 0.887,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 22,
@@ -1303,7 +1693,7 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.654,
+   "ratio_marche": 0.672,
    "prix_m2": 28.3,
    "note_detail": {
     "prix": 30,
@@ -1347,7 +1737,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.302,
+   "ratio_marche": 1.296,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -1388,7 +1778,7 @@
     "SKEMA": 1.2,
     "Porte Maillot": 4.9
    },
-   "ratio_marche": 0.989,
+   "ratio_marche": 0.984,
    "prix_m2": 38.0,
    "note_detail": {
     "prix": 16,
@@ -1429,7 +1819,7 @@
     "SKEMA": 1.2,
     "Porte Maillot": 4.9
    },
-   "ratio_marche": 0.35,
+   "ratio_marche": 0.348,
    "prix_m2": 13.4,
    "note_detail": {
     "prix": 30,
@@ -1500,10 +1890,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.111,
+   "ratio_marche": 1.106,
    "prix_m2": 42.7,
    "note_detail": {
-    "prix": 8,
+    "prix": 9,
     "securite": 5,
     "trajets": 13,
     "gare": 20,
@@ -1623,17 +2013,17 @@
     "annee": "2025",
     "code": "75115"
    },
-   "ratio_marche": 1.028,
+   "ratio_marche": 0.935,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 13,
+    "prix": 19,
     "securite": 3,
     "trajets": 14,
     "gare": 16,
     "surface": 1,
     "bonus": 7
    },
-   "score": 54,
+   "score": 60,
    "tags": [
     "securise"
    ],
@@ -1694,7 +2084,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.048,
+   "ratio_marche": 1.043,
    "prix_m2": 40.2,
    "note_detail": {
     "prix": 12,
@@ -1763,7 +2153,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.807,
+   "ratio_marche": 0.803,
    "prix_m2": 31.0,
    "note_detail": {
     "prix": 27,
@@ -1838,17 +2228,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.128,
+   "ratio_marche": 1.159,
    "prix_m2": 48.9,
    "note_detail": {
-    "prix": 7,
+    "prix": 5,
     "securite": 10,
     "trajets": 16,
     "gare": 0,
     "surface": 0,
     "bonus": 4
    },
-   "score": 37,
+   "score": 35,
    "tags": [],
    "extrait": "iad France - Aurelia Vakili Taleghani (<span class=\"importDescriptionDecorator\" data-type=\"phone\">07 61 53 76 41</span>) vous propose : À LOUER - STUDIO MEUBLÉ AVEC BALCON - AUX PORTES DE LA DÉFENSE <br>Idéalement situé près de l'arrêt de T2 Faubourg de l'arche, au sein d'une rés…",
    "vu_le": "2026-11-20T21:46:14Z",
@@ -1907,7 +2297,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.276,
+   "ratio_marche": 1.27,
    "prix_m2": 49.0,
    "note_detail": {
     "prix": 0,
@@ -1975,10 +2365,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.024,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 5,
     "trajets": 12,
     "gare": 11,
@@ -2111,17 +2501,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.047,
+   "ratio_marche": 1.089,
    "prix_m2": 32.7,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 0,
     "trajets": 13,
     "gare": 0,
     "surface": 6,
     "bonus": 0
    },
-   "score": 31,
+   "score": 29,
    "tags": [],
    "extrait": "Réf. AN006483 - Imodirect vous propose ce charmant studio meublé de 26 m², situé au 3ème étage avec ascenseur, au sein d'une résidence particulièrement calme et agréable.\n\nÀ deux pas de Paris, ce logement offre un cadre de vie idéal pour ceux qui recherchent confort, tranquillité…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -2180,17 +2570,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.931,
+   "ratio_marche": 0.957,
    "prix_m2": 40.3,
    "note_detail": {
-    "prix": 19,
+    "prix": 18,
     "securite": 5,
     "trajets": 17,
     "gare": 12,
     "surface": 2,
     "bonus": 4
    },
-   "score": 58,
+   "score": 57,
    "tags": [],
    "extrait": "À LOUER : Découvrez ce charmant appartement T1 situé au cœur de Courbevoie, dans un quartier prisé et dynamique à 5mn de la Défense. Niché au troisième étage d'un immeuble élégant, cet espace de vie de 20 m² allie confort et fonctionnalité, idéal pour une personne seule.\n\nL'appar…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -2317,7 +2707,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.874,
+   "ratio_marche": 0.87,
    "prix_m2": 33.6,
    "note_detail": {
     "prix": 23,
@@ -2387,10 +2777,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.929,
+   "ratio_marche": 0.924,
    "prix_m2": 35.7,
    "note_detail": {
-    "prix": 19,
+    "prix": 20,
     "securite": 5,
     "trajets": 12,
     "gare": 12,
@@ -2468,17 +2858,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.056,
+   "ratio_marche": 1.086,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 10,
     "trajets": 16,
     "gare": 7,
     "surface": 0,
     "bonus": 4
    },
-   "score": 49,
+   "score": 47,
    "extrait": "Situé au 4e étage d'une résidence avec ascenseur, ce charmant studio meublé de 18,57 m2 vous séduira par son agencement fonctionnel, sa luminosité et son emplacement à proximité du quartier d'affaires de La Défense.<br> Entièrement aménagé et équipé, cet appartement offre un cadr…",
    "vu_le": "2026-11-20T14:09:48Z",
    "prix_initial": 890
@@ -2532,17 +2922,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.794,
+   "ratio_marche": 0.816,
    "prix_m2": 34.4,
    "note_detail": {
-    "prix": 27,
+    "prix": 26,
     "securite": 5,
     "trajets": 16,
     "gare": 13,
     "surface": 5,
     "bonus": 4
    },
-   "score": 70,
+   "score": 69,
    "tags": [
     "bonne_affaire"
    ],
@@ -2607,7 +2997,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.838,
+   "ratio_marche": 0.834,
    "prix_m2": 32.2,
    "note_detail": {
     "prix": 25,
@@ -2675,7 +3065,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.581,
+   "ratio_marche": 1.643,
    "prix_m2": 49.3,
    "note_detail": {
     "prix": 0,
@@ -2741,17 +3131,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.841,
+   "ratio_marche": 0.865,
    "prix_m2": 36.5,
    "note_detail": {
-    "prix": 25,
+    "prix": 23,
     "securite": 5,
     "trajets": 16,
     "gare": 0,
     "surface": 5,
     "bonus": 4
    },
-   "score": 54,
+   "score": 53,
    "tags": [
     "bonne_affaire"
    ],
@@ -2811,17 +3201,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.962,
+   "ratio_marche": 1.0,
    "prix_m2": 30.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 15,
     "securite": 3,
     "trajets": 13,
     "gare": 19,
     "surface": 8,
     "bonus": 0
    },
-   "score": 60,
+   "score": 58,
    "tags": [
     "securise"
    ],
@@ -2882,17 +3272,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.055,
+   "ratio_marche": 1.084,
    "prix_m2": 45.7,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 8,
     "trajets": 17,
     "gare": 11,
     "surface": 0,
     "bonus": 4
    },
-   "score": 52,
+   "score": 50,
    "tags": [
     "securise"
    ],
@@ -2954,17 +3344,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.926,
+   "ratio_marche": 0.922,
    "prix_m2": 35.6,
    "note_detail": {
-    "prix": 19,
+    "prix": 20,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 4,
     "bonus": 0
    },
-   "score": 53,
+   "score": 54,
    "tags": [],
    "extrait": "Au pied du Nouveau Tribunal, porte de Clichy, dans un immeuble calme, au 4ème étage sans ascenseur sur cour sans vis à vis: studio MEUBLE comprenant: cuisine dinatoire,  pièce principale, salle d'eau avec WC.<br>Très calme.<br>",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -3022,7 +3412,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.767,
+   "ratio_marche": 0.764,
    "prix_m2": 29.5,
    "note_detail": {
     "prix": 29,
@@ -3096,7 +3486,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.156,
+   "ratio_marche": 1.15,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 6,
@@ -3106,7 +3496,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 33,
+   "score": 34,
    "tags": [],
    "extrait": "À proximité de la Gare du Nord, dans un immeuble ravalé, studio en très bon état.Il se compose d'une entrée desservant une pièce principale avec parquet au sol et fenêtre en double vitrage, et d'une cuisine américaine équipée de plaques de cuisson, d'un réfrigérateur, d'un plan d…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -3164,7 +3554,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.273,
+   "ratio_marche": 1.267,
    "prix_m2": 48.9,
    "note_detail": {
     "prix": 0,
