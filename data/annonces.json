@@ -1,6 +1,381 @@
 {
- "maj": "2026-12-01T07:22:02Z",
+ "maj": "2026-12-02T04:47:45Z",
  "annonces": [
+  {
+   "cle": "bienici:netty-company55484kyn-appt-25122",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/netty-company55484kyn-appt-25122",
+   "titre": "Appartement À Louer",
+   "prix": 840,
+   "surface": 29.72,
+   "pieces": 1,
+   "ville": "Clichy",
+   "code_postal": "92110",
+   "lat": 48.896301349922474,
+   "lon": 2.304699922432946,
+   "rayon_flou_km": 0.05,
+   "photo": "https://img.netty.immo/product/company55484kyn/LA25122/17818924291_LA25122_1_original.jpg",
+   "photos": [
+    "https://img.netty.immo/product/company55484kyn/LA25122/17818924291_LA25122_1_original.jpg",
+    "https://img.netty.immo/product/company55484kyn/LA25122/17818924301_LA25122_2_original.jpg",
+    "https://img.netty.immo/product/company55484kyn/LA25122/17818924311_LA25122_3_original.jpg",
+    "https://img.netty.immo/product/company55484kyn/LA25122/17818924321_LA25122_4_original.jpg"
+   ],
+   "charges": 110,
+   "meuble": true,
+   "etage": 10,
+   "annonceur": "agence",
+   "frais_agence": 445.8,
+   "date": "2026-12-01T17:17:46.768Z",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "gare": "Clichy-Levallois",
+   "lignes": [
+    "L"
+   ],
+   "gare_lat": 48.89764,
+   "gare_lon": 2.29742,
+   "distance_km": 0.553,
+   "minutes": 9,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.1,
+    "Porte Maillot": 2.5
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.736,
+   "prix_m2": 28.3,
+   "note_detail": {
+    "prix": 30,
+    "securite": 5,
+    "trajets": 14,
+    "gare": 10,
+    "surface": 8,
+    "bonus": 0
+   },
+   "score": 68,
+   "tags": [
+    "bonne_affaire"
+   ],
+   "extrait": "2 RUE DES CAILLOUX 92110 CLICHY. Nous vous proposons un beau studio de 30m2 au 10ème étage avec ascenseur, avec cuisine séparée. A louer en bail meublé.<br>Honoraires de 445,80 € TTC  à la charge du locataire comprenant  89,16 € TTC  pour l'état des lieux. Loyer de base 730.00 €/…",
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 840
+  },
+  {
+   "cle": "bienici:netty-company51181gwz-appt-6826",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/netty-company51181gwz-appt-6826",
+   "titre": "Appartement",
+   "prix": 780,
+   "surface": 21.57,
+   "pieces": 1,
+   "ville": "La Garenne-Colombes",
+   "code_postal": "92250",
+   "lat": 48.908895893409294,
+   "lon": 2.2466203457091107,
+   "rayon_flou_km": 0.05,
+   "photo": "https://img.netty.immo/product/company51181gwz/LA6826/1796139245_LA6826_8_original.jpg",
+   "photos": [
+    "https://img.netty.immo/product/company51181gwz/LA6826/1796139245_LA6826_8_original.jpg",
+    "https://img.netty.immo/product/company51181gwz/LA6826/1796139249_LA6826_10_original.jpg",
+    "https://img.netty.immo/product/company51181gwz/LA6826/1796139248_LA6826_9_original.jpg",
+    "https://img.netty.immo/product/company51181gwz/LA6826/1796139244_LA6826_7_original.jpg"
+   ],
+   "charges": 25,
+   "meuble": true,
+   "etage": 1,
+   "annonceur": "agence",
+   "frais_agence": 326,
+   "date": "2026-12-01T16:55:11.130Z",
+   "insee": "92035",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 3,
+    "taux": 3.4,
+    "rang": 129,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92035"
+   },
+   "gare": "La Garenne-Colombes",
+   "lignes": [
+    "L"
+   ],
+   "gare_lat": 48.90963,
+   "gare_lon": 2.23968,
+   "distance_km": 0.514,
+   "minutes": 8,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 5.6,
+    "Porte Maillot": 4.3
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.916,
+   "prix_m2": 36.2,
+   "note_detail": {
+    "prix": 20,
+    "securite": 10,
+    "trajets": 14,
+    "gare": 12,
+    "surface": 3,
+    "bonus": 4
+   },
+   "score": 62,
+   "tags": [],
+   "extrait": "Place de la liberté - Face à la place du Marché et à proximité de la gare de La Garenne Colombes, joli studio loué meublé. Il se compose d'une entrée, d'un séjour avec cuisine ouverte aménagée, d'une salle d'eau et d'un wc.<br>Chauffage et eau chaude individuels électriques.<br>C…",
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 780
+  },
+  {
+   "cle": "bienici:laforet-immo-facile-21748489",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-21748489",
+   "titre": "VAUGIRARD / RUE DE L'ABBE GROULT",
+   "prix": 887,
+   "surface": 23.31,
+   "pieces": 1,
+   "ville": "Paris 15e",
+   "code_postal": "75015",
+   "lat": 48.838126202614376,
+   "lon": 2.2992822888053506,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.immo-facile.com/office6/laforet_paris15vaugirard/catalog/images/pr_p/2/1/7/4/8/4/8/9/21748489a.jpg?DATEMAJ=01/12/2026-12:37:17",
+   "photos": [
+    "https://media.immo-facile.com/office6/laforet_paris15vaugirard/catalog/images/pr_p/2/1/7/4/8/4/8/9/21748489a.jpg?DATEMAJ=01/12/2026-12:37:17",
+    "https://media.immo-facile.com/office6/laforet_paris15vaugirard/catalog/images/pr_p/2/1/7/4/8/4/8/9/21748489b.jpg?DATEMAJ=01/12/2026-12:37:17",
+    "https://media.immo-facile.com/office6/laforet_paris15vaugirard/catalog/images/pr_p/2/1/7/4/8/4/8/9/21748489c.jpg?DATEMAJ=01/12/2026-12:37:17",
+    "https://media.immo-facile.com/office6/laforet_paris15vaugirard/catalog/images/pr_p/2/1/7/4/8/4/8/9/21748489d.jpg?DATEMAJ=01/12/2026-12:37:17"
+   ],
+   "charges": 103,
+   "meuble": true,
+   "etage": 3,
+   "annonceur": "agence",
+   "frais_agence": 352.67,
+   "date": "2026-12-01T15:41:49.770Z",
+   "coup_de_coeur": true,
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.6,
+    "rang": 241,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75115"
+   },
+   "gare": "Vaugirard",
+   "lignes": [
+    "M12"
+   ],
+   "gare_lat": 48.83952,
+   "gare_lon": 2.30111,
+   "distance_km": 0.205,
+   "minutes": 3,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 6.0,
+    "Porte Maillot": 4.7
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.964,
+   "prix_m2": 38.1,
+   "note_detail": {
+    "prix": 17,
+    "securite": 0,
+    "trajets": 13,
+    "gare": 19,
+    "surface": 4,
+    "bonus": 4
+   },
+   "score": 57,
+   "tags": [],
+   "extrait": "VAUGIRARD / RUE DE L'ABBE GROULT<br>Beau studio MEUBLE de 23.31m² sur cour au calme au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec balcon, une cuisine ouverte et une salle de bains avec wc. Chauffage et eau collectif. LIBRE DE SUITE",
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 887
+  },
+  {
+   "cle": "mail:5a486a4072ff8aa5",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466302497?a=63674132",
+   "titre": "Location appartement · Clichy (92110) · 860 € / mois · 1 pièces · 20 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/20/b3/20b355eb75198c00072bb840bb398216/2-p5.jpg",
+   "prix": 860.0,
+   "surface": 20.0,
+   "pieces": 1,
+   "code_postal": "92110",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Clichy",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 7.6,
+    "Porte Maillot": 3.2
+   },
+   "ratio_marche": 1.12,
+   "prix_m2": 43.0,
+   "note_detail": {
+    "prix": 8,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 40,
+   "tags": [],
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 860.0
+  },
+  {
+   "cle": "mail:5ae66ef5d3aa85c9",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r446301617?a=63674132",
+   "titre": "Location appartement · Asnières-sur-Seine (92600) · 885 € / mois · 1 pièces · 20 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/fa/96/fa96f87257e24bb9bcbe8e70fd0d3535/f-p5.jpg",
+   "prix": 885.0,
+   "surface": 20.0,
+   "pieces": 1,
+   "code_postal": "92600",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Asnières-sur-Seine",
+   "insee": "92004",
+   "securite": {
+    "niveau": 3,
+    "taux": 4.8,
+    "rang": 171,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92004"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.1,
+    "Porte Maillot": 4.4
+   },
+   "ratio_marche": 1.061,
+   "prix_m2": 44.2,
+   "note_detail": {
+    "prix": 11,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 47,
+   "tags": [],
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 885.0
+  },
+  {
+   "cle": "mail:1ba672ac88496972",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFoXDRn1rJaj4v5m-FBWXG9YzG6YV2K-p4cbcglFwByp0Kz8v__JnMQS7F1uJEkiRIBghb8QPxAo94KGDdrc0NkOCObCEaLLjp1h_BcTC-vQDwJ",
+   "titre": "750 €/mois charges comprises · Studio de 19m2 à louer sur Paris 14 · 1 pièce · 19 m² · Mouton Duvernet, Paris 14ème arrondissement (75014)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
+   "prix": 750.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "code_postal": "75014",
+   "meuble": null,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.9,
+    "rang": 245,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75114"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.0,
+    "Porte Maillot": 6.2
+   },
+   "ratio_marche": 0.888,
+   "prix_m2": 39.5,
+   "note_detail": {
+    "prix": 22,
+    "securite": 0,
+    "trajets": 10,
+    "gare": 16,
+    "surface": 1,
+    "bonus": 0
+   },
+   "score": 48,
+   "tags": [],
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 750.0
+  },
+  {
+   "cle": "mail:22a830780514e3e2",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFoblEc6kp1jThSqlv1CWzaEMXu9srWoC8TOTxqBuPTZ02jEiI8UP5fTpLzl3aKHu_iDgT92ykUBEFKHqzqtrln94rGYPhO4hhViYKA9wmcKj7xYQ",
+   "titre": "Vous souhaitez investir dans l'immobilier locatif ? · 800 €/mois hors charges · Studio meublé - 18m² · 1 pièce · 15 m² · Gros Caillou, Paris 7ème arro",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 800.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "75007",
+   "meuble": true,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 10.3,
+    "rang": 269,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75107"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 6.5,
+    "Porte Maillot": 3.5
+   },
+   "ratio_marche": 1.0,
+   "prix_m2": 44.4,
+   "note_detail": {
+    "prix": 15,
+    "securite": 0,
+    "trajets": 14,
+    "gare": 16,
+    "surface": 0,
+    "bonus": 0
+   },
+   "score": 45,
+   "tags": [],
+   "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 800 €/mois hors charges · Studio meublé - 18m² · 1 pièce · 15 m² · Gros Caillou, Paris 7ème arrondissement (75007)",
+   "vu_le": "2026-12-02T04:47:40Z",
+   "prix_initial": 800.0
+  },
   {
    "cle": "bienici:ag752352-563948489",
    "source": "Bien'ici",
@@ -98,17 +473,17 @@
     "SKEMA": 5.6,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.099,
+   "ratio_marche": 1.113,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 0,
     "bonus": 4
    },
-   "score": 43,
+   "score": 42,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 890 €/mois charges comprises · Studio 18m² – Paris 15 – rue Lecourbe · 1 pièce · 18 m² · Cambronne-Garibaldi, Paris 15ème arrondissement (75015)",
    "vu_le": "2026-12-01T07:22:01Z",
@@ -321,10 +696,10 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.018,
+   "ratio_marche": 1.03,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 14,
+    "prix": 13,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
@@ -405,17 +780,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.012,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 43,
+   "score": 42,
    "tags": [],
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 855.0
@@ -531,17 +906,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.973,
+   "ratio_marche": 1.0,
    "prix_m2": 38.4,
    "note_detail": {
-    "prix": 17,
+    "prix": 15,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 3,
     "bonus": 3
    },
-   "score": 51,
+   "score": 49,
    "tags": [],
    "vu_le": "2026-11-29T14:07:39Z",
    "prix_initial": 845.0
@@ -685,17 +1060,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.132,
+   "ratio_marche": 1.163,
    "prix_m2": 44.7,
    "note_detail": {
-    "prix": 7,
+    "prix": 5,
     "securite": 5,
     "trajets": 13,
     "gare": 19,
     "surface": 1,
     "bonus": 0
    },
-   "score": 45,
+   "score": 43,
    "tags": [],
    "extrait": "Logement Manda ! Visitez et déposez votre dossier uniquement sur notre plateforme  ! Nous ne vous enverrons jamais le bail ou le RIB par mail - tout est sécurisé sur notre plateforme.\n\n L'agence Manda vous propose ce joli studio meublé entièrement refait à neuf, situé à Clichy.\n\n…",
    "vu_le": "2026-11-27T14:54:10Z",
@@ -909,17 +1284,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.098,
+   "ratio_marche": 1.111,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 32,
+   "score": 31,
    "tags": [],
    "vu_le": "2026-11-27T14:54:10Z",
    "prix_initial": 889.0
@@ -1157,7 +1532,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.094,
+   "ratio_marche": 0.095,
    "prix_m2": 4.2,
    "note_detail": {
     "prix": 30,
@@ -1250,7 +1625,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.674,
+   "ratio_marche": 0.654,
    "prix_m2": 27.3,
    "note_detail": {
     "prix": 30,
@@ -1263,7 +1638,10 @@
    "score": 74,
    "extrait": "Appartement T1 meublé à louer · Asnières-sur-Seine (92600) · 33 m² · 900 € / mois · Bel appartement rénové de 33m2 carrez, lumineux et calme, avec une belle hauteur sous plafond de 3,20m. Il",
    "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 900.0
+   "prix_initial": 900.0,
+   "aussi_sur": [
+    "Lesiteimmo (92)"
+   ]
   },
   {
    "cle": "bienici:apimo-85060376",
@@ -1364,17 +1742,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.071,
+   "ratio_marche": 1.039,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 45,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-11-25T15:30:05Z",
    "prix_initial": 780.0
@@ -1589,17 +1967,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.84,
+   "ratio_marche": 0.815,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 25,
+    "prix": 26,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 64,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -1676,7 +2054,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.753,
    "prix_m2": 33.5,
    "note_detail": {
     "prix": 30,
@@ -1720,17 +2098,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.84,
+   "ratio_marche": 0.815,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 25,
+    "prix": 26,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 64,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -2048,17 +2426,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.03,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 47,
+   "score": 49,
    "tags": [],
    "extrait": "Studio meublé à louer · Asnières-sur-Seine (92600) · 20 m² · 859 € / mois · Beau studio en excellent état de 20 m² comprenant petite entrée, sdb avec douche, belle pièce à vivre et cui…",
    "vu_le": "2026-11-21T13:11:39Z",
@@ -2090,17 +2468,17 @@
     "Porte Maillot": 4.4
    },
    "distances_approx": true,
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.03,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 0
    },
-   "score": 44,
+   "score": 46,
    "tags": [],
    "extrait": "C · 1/5 · Locservice Appartement à louer Studio de 20m2 à louer sur Asnières-sur-Seine 859 € CC /mois 43 € / m² 1 pièce • 1 chambre • 20 m² Asnières-sur-Seine (92600) Meublé Studio de particulier à louer sur asnières-sur-seine. Disponible le 19 / 12 / 2026 pour cette location meu…",
    "vu_le": "2026-11-21T12:53:01Z",
@@ -2128,7 +2506,7 @@
     "annee": "2025",
     "code": "75115"
    },
-   "ratio_marche": 0.877,
+   "ratio_marche": 0.888,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 22,
@@ -2140,7 +2518,6 @@
    },
    "score": 63,
    "tags": [
-    "bonne_affaire",
     "securise"
    ],
    "extrait": "Studio à louer · Paris 15 (75015) · 19 m² · 750 € / mois · Studio de 19m2, Paris 15ème métro Convention. 2ème étage. Immeuble calme avec digicode, gardien, ascenseur.…",
@@ -2549,17 +2926,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.97,
    "prix_m2": 40.5,
    "note_detail": {
-    "prix": 15,
+    "prix": 17,
     "securite": 5,
     "trajets": 14,
     "gare": 15,
     "surface": 1,
     "bonus": 0
    },
-   "score": 50,
+   "score": 52,
    "tags": [],
    "extrait": "CENTURY21 L'ami immobilier vous propose :<br>Studio meublé de 20 m² à louer  Rue  Bernard Jugault -Asnières-sur-Seine (92600)<br>À louer, charmant studio meublé de 20 m², idéalement situé à seulement 6 minutes à pied de la gare d'Asnières-sur-Seine.<br>Ce logement fonctionnel et …",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -3460,17 +3837,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.901,
+   "ratio_marche": 0.926,
    "prix_m2": 35.6,
    "note_detail": {
-    "prix": 21,
+    "prix": 19,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 4,
     "bonus": 0
    },
-   "score": 55,
+   "score": 53,
    "tags": [],
    "extrait": "Au pied du Nouveau Tribunal, porte de Clichy, dans un immeuble calme, au 4ème étage sans ascenseur sur cour sans vis à vis: studio MEUBLE comprenant: cuisine dinatoire,  pièce principale, salle d'eau avec WC.<br>Très calme.<br>",
    "vu_le": "2026-11-20T14:09:48Z",
