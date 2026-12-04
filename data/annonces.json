@@ -1,6 +1,50 @@
 {
- "maj": "2026-12-04T05:51:41Z",
+ "maj": "2026-12-04T14:07:44Z",
  "annonces": [
+  {
+   "cle": "mail:f04e82da7ddc73e3",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466401252?a=63674132",
+   "titre": "Location appartement · Levallois-Perret (92300) · 869 € / mois · 2 pièces · 35 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://static.pap.fr/photos/G64/G64A1252.thumb.jpg",
+   "prix": 869.0,
+   "surface": 35.0,
+   "pieces": 2,
+   "code_postal": "92300",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Levallois-Perret",
+   "insee": "92044",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.9,
+    "rang": 147,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92044"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 5.9,
+    "Porte Maillot": 1.7
+   },
+   "ratio_marche": 0.828,
+   "prix_m2": 24.8,
+   "note_detail": {
+    "prix": 25,
+    "securite": 10,
+    "trajets": 16,
+    "gare": 10,
+    "surface": 4,
+    "bonus": 3
+   },
+   "score": 68,
+   "tags": [
+    "bonne_affaire"
+   ],
+   "vu_le": "2026-12-04T14:07:41Z",
+   "prix_initial": 869.0
+  },
   {
    "cle": "bienici:gedeon-34307921",
    "source": "Bien'ici",
@@ -265,10 +309,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.109,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -334,17 +378,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.944,
+   "ratio_marche": 0.966,
    "prix_m2": 39.6,
    "note_detail": {
-    "prix": 18,
+    "prix": 17,
     "securite": 10,
     "trajets": 16,
     "gare": 15,
     "surface": 0,
     "bonus": 4
    },
-   "score": 63,
+   "score": 61,
    "tags": [],
    "extrait": "gare de BECON\nLOCATION MEUBLEE\nA 10 minutes de la gare de bécon,au 13eme étage avec ascenseur, studio de 18m²  comprenant entrée,avec placard,  pièces principale avec coin cuisine, salle d'eau avec wc.\nLoyer  :   713 Euros par mois, charges comprises\ndont   65 Euros de charges lo…",
    "vu_le": "2026-12-03T04:53:42Z",
@@ -627,7 +671,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.913,
+   "ratio_marche": 0.914,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 20,
@@ -696,7 +740,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.962,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -933,7 +977,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.063,
+   "ratio_marche": 1.064,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 11,
@@ -1046,17 +1090,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.977,
+   "ratio_marche": 1.0,
    "prix_m2": 41.0,
    "note_detail": {
-    "prix": 16,
+    "prix": 15,
     "securite": 10,
     "trajets": 15,
     "gare": 9,
     "surface": 1,
     "bonus": 4
    },
-   "score": 56,
+   "score": 55,
    "tags": [],
    "extrait": "Nous vous proposons à la location ce studio entièrement meublé de 20,07m² situé au 3ème et dernier étage d'un immeuble en copropriété sans ascenseur.\n\nComprenant une pièce de vie avec kitchenette ouverte ainsi qu'une salle d'eau avec WC.\n\nLe chauffage est électrique individuel.\n\n…",
    "vu_le": "2026-11-30T16:45:56Z",
@@ -1117,7 +1161,7 @@
    "ratio_marche": 0.842,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 24,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
@@ -1241,7 +1285,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -1452,7 +1496,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.248,
+   "ratio_marche": 1.25,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -1462,7 +1506,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -1702,10 +1746,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
@@ -1746,10 +1790,10 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.058,
+   "ratio_marche": 1.059,
    "prix_m2": 41.9,
    "note_detail": {
-    "prix": 12,
+    "prix": 11,
     "securite": 5,
     "trajets": 11,
     "gare": 10,
@@ -1991,7 +2035,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.759,
+   "ratio_marche": 0.76,
    "prix_m2": 30.1,
    "note_detail": {
     "prix": 29,
@@ -2079,7 +2123,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.777,
+   "ratio_marche": 0.778,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 28,
@@ -2317,17 +2361,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.023,
+   "ratio_marche": 1.046,
    "prix_m2": 42.9,
    "note_detail": {
-    "prix": 14,
+    "prix": 12,
     "securite": 10,
     "trajets": 15,
     "gare": 18,
     "surface": 1,
     "bonus": 4
    },
-   "score": 62,
+   "score": 60,
    "extrait": "Quartier Bécon - Rue du 22 Septembre <br>Dans un quartier pavillonnaire, au 5ème étage sans ascenseur d'un immeuble ancien bien entretenu, un studio loué meublé de 19 m², comprenant une pièce principale, une cuisine ouverte aménagée et équipée et une salle de douche avec WC. <br>…",
    "vu_le": "2026-11-24T15:43:02Z",
    "prix_initial": 840
@@ -2430,7 +2474,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.094,
+   "ratio_marche": 1.095,
    "prix_m2": 43.3,
    "note_detail": {
     "prix": 9,
@@ -2518,17 +2562,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 1.033,
+   "ratio_marche": 1.057,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 13,
+    "prix": 12,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 56,
+   "score": 55,
    "tags": [],
    "vu_le": "2026-11-23T15:51:17Z",
    "prix_initial": 780.0
@@ -2648,7 +2692,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.864,
+   "ratio_marche": 0.865,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 23,
@@ -2692,7 +2736,7 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.675,
+   "ratio_marche": 0.691,
    "prix_m2": 28.3,
    "note_detail": {
     "prix": 30,
@@ -2736,7 +2780,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.262,
+   "ratio_marche": 1.264,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2889,7 +2933,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.078,
+   "ratio_marche": 1.079,
    "prix_m2": 42.7,
    "note_detail": {
     "prix": 10,
@@ -3083,7 +3127,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.016,
+   "ratio_marche": 1.017,
    "prix_m2": 40.2,
    "note_detail": {
     "prix": 14,
@@ -3152,7 +3196,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.783,
+   "ratio_marche": 0.784,
    "prix_m2": 31.0,
    "note_detail": {
     "prix": 28,
@@ -3227,17 +3271,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.165,
+   "ratio_marche": 1.192,
    "prix_m2": 48.9,
    "note_detail": {
-    "prix": 5,
+    "prix": 3,
     "securite": 10,
     "trajets": 16,
     "gare": 0,
     "surface": 0,
     "bonus": 4
    },
-   "score": 35,
+   "score": 33,
    "tags": [],
    "extrait": "iad France - Aurelia Vakili Taleghani (<span class=\"importDescriptionDecorator\" data-type=\"phone\">07 61 53 76 41</span>) vous propose : À LOUER - STUDIO MEUBLÉ AVEC BALCON - AUX PORTES DE LA DÉFENSE <br>Idéalement situé près de l'arrêt de T2 Faubourg de l'arche, au sein d'une rés…",
    "vu_le": "2026-11-20T21:46:14Z",
@@ -3364,7 +3408,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -3569,17 +3613,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.962,
+   "ratio_marche": 0.984,
    "prix_m2": 40.3,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 5,
     "trajets": 17,
     "gare": 12,
     "surface": 2,
     "bonus": 4
    },
-   "score": 57,
+   "score": 55,
    "tags": [],
    "extrait": "À LOUER : Découvrez ce charmant appartement T1 situé au cœur de Courbevoie, dans un quartier prisé et dynamique à 5mn de la Défense. Niché au troisième étage d'un immeuble élégant, cet espace de vie de 20 m² allie confort et fonctionnalité, idéal pour une personne seule.\n\nL'appar…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -3776,7 +3820,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.901,
    "prix_m2": 35.7,
    "note_detail": {
     "prix": 21,
@@ -3857,17 +3901,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.091,
+   "ratio_marche": 1.116,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 10,
+    "prix": 8,
     "securite": 10,
     "trajets": 16,
     "gare": 7,
     "surface": 0,
     "bonus": 4
    },
-   "score": 47,
+   "score": 45,
    "extrait": "Situé au 4e étage d'une résidence avec ascenseur, ce charmant studio meublé de 18,57 m2 vous séduira par son agencement fonctionnel, sa luminosité et son emplacement à proximité du quartier d'affaires de La Défense.<br> Entièrement aménagé et équipé, cet appartement offre un cadr…",
    "vu_le": "2026-11-20T14:09:48Z",
    "prix_initial": 890
@@ -3921,17 +3965,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.82,
+   "ratio_marche": 0.839,
    "prix_m2": 34.4,
    "note_detail": {
-    "prix": 26,
+    "prix": 25,
     "securite": 5,
     "trajets": 16,
     "gare": 13,
     "surface": 5,
     "bonus": 4
    },
-   "score": 69,
+   "score": 68,
    "tags": [
     "bonne_affaire"
    ],
@@ -4130,20 +4174,18 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.869,
+   "ratio_marche": 0.889,
    "prix_m2": 36.5,
    "note_detail": {
-    "prix": 23,
+    "prix": 22,
     "securite": 5,
     "trajets": 16,
     "gare": 0,
     "surface": 5,
     "bonus": 4
    },
-   "score": 53,
-   "tags": [
-    "bonne_affaire"
-   ],
+   "score": 51,
+   "tags": [],
    "extrait": "COURBEVOIE / Bd de Verdun - au 1er étage d'une copropriété sécurisée, avec ascenseur, Studio MEUBLE de 24.41m² composé d'une entrée placard, pièce principale avec coin cuisine aménagé et équipé, donnant sur balcon, une salle de bains avec WC. Parking en sous-sol. Chauffage indivi…",
    "vu_le": "2026-11-20T14:09:48Z",
    "prix_initial": 890,
@@ -4271,17 +4313,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.09,
+   "ratio_marche": 1.115,
    "prix_m2": 45.7,
    "note_detail": {
-    "prix": 10,
+    "prix": 8,
     "securite": 8,
     "trajets": 17,
     "gare": 11,
     "surface": 0,
     "bonus": 4
    },
-   "score": 50,
+   "score": 48,
    "tags": [
     "securise"
    ],
@@ -4411,7 +4453,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.745,
    "prix_m2": 29.5,
    "note_detail": {
     "prix": 30,
@@ -4485,7 +4527,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.121,
+   "ratio_marche": 1.122,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -4495,7 +4537,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 36,
+   "score": 35,
    "tags": [],
    "extrait": "À proximité de la Gare du Nord, dans un immeuble ravalé, studio en très bon état.Il se compose d'une entrée desservant une pièce principale avec parquet au sol et fenêtre en double vitrage, et d'une cuisine américaine équipée de plaques de cuisson, d'un réfrigérateur, d'un plan d…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -4553,7 +4595,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.234,
+   "ratio_marche": 1.236,
    "prix_m2": 48.9,
    "note_detail": {
     "prix": 1,
