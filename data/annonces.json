@@ -1,6 +1,75 @@
 {
- "maj": "2026-12-07T03:16:28Z",
+ "maj": "2026-12-07T16:51:17Z",
  "annonces": [
+  {
+   "cle": "bienici:laforet-immo-facile-53058799",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53058799",
+   "titre": "VAUGIRARD / RUE DE L'ABBE GROULT",
+   "prix": 887,
+   "surface": 23.31,
+   "pieces": 1,
+   "ville": "Paris 15e",
+   "code_postal": "75015",
+   "lat": 48.838126202614376,
+   "lon": 2.2992822888053506,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/5/8/7/9/9/53058799a.jpg?DATEMAJ=07/12/2026-11:30:52",
+   "photos": [
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/5/8/7/9/9/53058799a.jpg?DATEMAJ=07/12/2026-11:30:52",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/5/8/7/9/9/53058799b.jpg?DATEMAJ=07/12/2026-11:30:52",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/5/8/7/9/9/53058799c.jpg?DATEMAJ=07/12/2026-11:30:52",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/5/8/7/9/9/53058799d.jpg?DATEMAJ=07/12/2026-11:30:52"
+   ],
+   "charges": 103,
+   "meuble": true,
+   "etage": 3,
+   "annonceur": "agence",
+   "frais_agence": 352.67,
+   "date": "2026-12-07T12:50:59.665Z",
+   "coup_de_coeur": true,
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.6,
+    "rang": 241,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75115"
+   },
+   "gare": "Vaugirard",
+   "lignes": [
+    "M12"
+   ],
+   "gare_lat": 48.83952,
+   "gare_lon": 2.30111,
+   "distance_km": 0.205,
+   "minutes": 3,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 6.0,
+    "Porte Maillot": 4.7
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.962,
+   "prix_m2": 38.1,
+   "note_detail": {
+    "prix": 17,
+    "securite": 0,
+    "trajets": 13,
+    "gare": 19,
+    "surface": 4,
+    "bonus": 4
+   },
+   "score": 57,
+   "tags": [],
+   "extrait": "VAUGIRARD / RUE DE L'ABBE GROULT<br>Beau studio MEUBLE de 23.31m² sur cour au calme au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec balcon, une cuisine ouverte et une salle de bains avec wc. Chauffage et eau collectif. LIBRE DE SUITE",
+   "vu_le": "2026-12-07T16:51:16Z",
+   "prix_initial": 887
+  },
   {
    "cle": "bienici:hektor-ACTIONWEST92400-3991",
    "source": "Bien'ici",
@@ -382,10 +451,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.109,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -744,7 +813,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.913,
+   "ratio_marche": 0.914,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 20,
@@ -813,7 +882,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.962,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -1050,7 +1119,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.063,
+   "ratio_marche": 1.064,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 11,
@@ -1234,7 +1303,7 @@
    "ratio_marche": 0.842,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 24,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
@@ -1358,7 +1427,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -1569,7 +1638,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.248,
+   "ratio_marche": 1.25,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -1579,7 +1648,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -1819,10 +1888,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
@@ -1863,10 +1932,10 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.058,
+   "ratio_marche": 1.059,
    "prix_m2": 41.9,
    "note_detail": {
-    "prix": 12,
+    "prix": 11,
     "securite": 5,
     "trajets": 11,
     "gare": 10,
@@ -2108,7 +2177,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.759,
+   "ratio_marche": 0.76,
    "prix_m2": 30.1,
    "note_detail": {
     "prix": 29,
@@ -2196,7 +2265,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.777,
+   "ratio_marche": 0.778,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 28,
@@ -2547,7 +2616,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.094,
+   "ratio_marche": 1.095,
    "prix_m2": 43.3,
    "note_detail": {
     "prix": 9,
@@ -2765,7 +2834,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.864,
+   "ratio_marche": 0.865,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 23,
@@ -2853,7 +2922,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.262,
+   "ratio_marche": 1.264,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -3006,7 +3075,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.078,
+   "ratio_marche": 1.079,
    "prix_m2": 42.7,
    "note_detail": {
     "prix": 10,
@@ -3063,7 +3132,10 @@
    "tags": [],
    "extrait": "Studio meublé à louer · Asnières-sur-Seine (92600) · 20 m² · 859 € / mois · Beau studio en excellent état de 20 m² comprenant petite entrée, sdb avec douche, belle pièce à vivre et cui…",
    "vu_le": "2026-11-21T13:11:39Z",
-   "prix_initial": 859.0
+   "prix_initial": 859.0,
+   "aussi_sur": [
+    "pap.fr"
+   ]
   },
   {
    "cle": "mail:3da92278fb94cb5e",
@@ -3200,7 +3272,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.016,
+   "ratio_marche": 1.017,
    "prix_m2": 40.2,
    "note_detail": {
     "prix": 14,
@@ -3269,7 +3341,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.783,
+   "ratio_marche": 0.784,
    "prix_m2": 31.0,
    "note_detail": {
     "prix": 28,
@@ -3481,7 +3553,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -3893,7 +3965,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.901,
    "prix_m2": 35.7,
    "note_detail": {
     "prix": 21,
@@ -4528,7 +4600,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.745,
    "prix_m2": 29.5,
    "note_detail": {
     "prix": 30,
@@ -4602,7 +4674,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.121,
+   "ratio_marche": 1.122,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -4612,7 +4684,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 36,
+   "score": 35,
    "tags": [],
    "extrait": "À proximité de la Gare du Nord, dans un immeuble ravalé, studio en très bon état.Il se compose d'une entrée desservant une pièce principale avec parquet au sol et fenêtre en double vitrage, et d'une cuisine américaine équipée de plaques de cuisson, d'un réfrigérateur, d'un plan d…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -4670,7 +4742,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.234,
+   "ratio_marche": 1.236,
    "prix_m2": 48.9,
    "note_detail": {
     "prix": 1,
