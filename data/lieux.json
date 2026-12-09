@@ -82,5 +82,13 @@
  "centre2:94120:fontenay-sous-bois": [
   48.850026,
   2.473508
+ ],
+ "centre2:92200:paris": [
+  48.859,
+  2.347
+ ],
+ "centre2:92500:rueil-malmaison": [
+  48.874531,
+  2.180455
  ]
 }
