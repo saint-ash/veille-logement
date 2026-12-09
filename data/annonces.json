@@ -1,6 +1,92 @@
 {
- "maj": "2026-12-08T17:07:21Z",
+ "maj": "2026-12-09T02:36:21Z",
  "annonces": [
+  {
+   "cle": "mail:9be0c5f6d274a6aa",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1i3ABEzgelsy3lbaTHCJlf_8ZO1_pqRyge9NCTuSfINZpLWmqhBYX7qHaa35FXFSfRadjCmzRAPl6CYVTferJI2HrRev-ZqWz8vrk5xnwOx8",
+   "titre": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · LAFORET PUTEAUX · vous propose une nouvelle an",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/eadcb611-0848-4dad-a9aa-3e8a3513263c.png",
+   "prix": 900.0,
+   "surface": 57.0,
+   "pieces": 1,
+   "code_postal": "92800",
+   "meuble": null,
+   "ville": "Puteaux",
+   "insee": "92062",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 1,
+    "taux": 10.8,
+    "rang": 271,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92062"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 2.8,
+    "Porte Maillot": 3.4
+   },
+   "ratio_marche": 0.399,
+   "prix_m2": 15.8,
+   "note_detail": {
+    "prix": 30,
+    "securite": 0,
+    "trajets": 18,
+    "gare": 10,
+    "surface": 10,
+    "bonus": 4
+   },
+   "score": 15,
+   "tags": [
+    "suspect"
+   ],
+   "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · LAFORET PUTEAUX · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 900 €/mois charges comprises · Appartement Puteaux 1 pièce(s) 19.57 m2 · 1…",
+   "vu_le": "2026-12-09T02:36:20Z",
+   "prix_initial": 900.0
+  },
+  {
+   "cle": "mail:e28d6185e9dbf165",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1u_IwlZNateV3jcPMIJwuqE4Cs24iuVnfj7YnOLhJOBmKaWsOzR4K7wUcTy8Im5XmO3ZEeHpRN1hWlBU77NJHR44WQs_lyrPaeRB4M_Y10HWI",
+   "titre": "870 €/mois charges comprises · Studio 18 m2 avec balcon meublé · 1 pièce · 18 m² · Rigollot-Roublot-Carrières, Fontenay-sous-Bois (94120)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
+   "prix": 870.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "94120",
+   "meuble": true,
+   "ville": "Fontenay-sous-Bois",
+   "insee": "94033",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.2,
+    "rang": 183,
+    "sur": 293,
+    "annee": "2025",
+    "code": "94033"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 18.3,
+    "Porte Maillot": 14.3
+   },
+   "ratio_marche": 1.222,
+   "prix_m2": 48.3,
+   "note_detail": {
+    "prix": 2,
+    "securite": 5,
+    "trajets": 0,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 0
+   },
+   "score": 17,
+   "tags": [],
+   "vu_le": "2026-12-09T02:36:20Z",
+   "prix_initial": 870.0
+  },
   {
    "cle": "bienici:laforet-immo-facile-53058799",
    "source": "Bien'ici",
