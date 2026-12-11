@@ -1,6 +1,133 @@
 {
- "maj": "2026-12-10T07:58:17Z",
+ "maj": "2026-12-11T01:25:34Z",
  "annonces": [
+  {
+   "cle": "mail:1391eed54d74d901",
+   "source": "LocService (meublés Paris)",
+   "url": "https://www.locservice.fr/paris-75/location-studio-paris-14/2278789",
+   "titre": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 m",
+   "prix": 780.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "code_postal": "75014",
+   "meuble_requis": true,
+   "annonceur": "particulier",
+   "meuble": true,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.9,
+    "rang": 245,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75114"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.0,
+    "Porte Maillot": 6.2
+   },
+   "ratio_marche": 0.951,
+   "prix_m2": 41.1,
+   "note_detail": {
+    "prix": 18,
+    "securite": 0,
+    "trajets": 10,
+    "gare": 16,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 47,
+   "tags": [],
+   "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
+   "vu_le": "2026-12-11T01:25:32Z",
+   "prix_initial": 780.0
+  },
+  {
+   "cle": "mail:1c3d2ec9e312fc87",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466500652?a=63674120",
+   "titre": "Location appartement · Paris 17e · 810 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/45/12/4512d088d5633e5ff517375cf213e339/4-p5.jpg",
+   "prix": 810.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "annonceur": "particulier",
+   "coup_de_coeur": true,
+   "meuble": null,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 11.7,
+    "rang": 276,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75056"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 9.0,
+    "Porte Maillot": 5.2
+   },
+   "ratio_marche": 1.043,
+   "prix_m2": 45.0,
+   "note_detail": {
+    "prix": 12,
+    "securite": 0,
+    "trajets": 10,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 7
+   },
+   "score": 39,
+   "tags": [],
+   "vu_le": "2026-12-11T01:25:32Z",
+   "prix_initial": 810.0
+  },
+  {
+   "cle": "mail:9d1487990bd73c66",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r466500854?a=63674132",
+   "titre": "Annonce Exclusive · Location appartement · Asnières-sur-Seine (92600) · 780 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/30/94/3094e66ba92f30a2c60d5129d8886657/3-p5.jpg",
+   "prix": 780.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "92600",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Asnières-sur-Seine",
+   "insee": "92004",
+   "securite": {
+    "niveau": 3,
+    "taux": 4.8,
+    "rang": 171,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92004"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.1,
+    "Porte Maillot": 4.4
+   },
+   "ratio_marche": 1.039,
+   "prix_m2": 43.3,
+   "note_detail": {
+    "prix": 13,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 3
+   },
+   "score": 47,
+   "tags": [],
+   "vu_le": "2026-12-11T01:25:32Z",
+   "prix_initial": 780.0
+  },
   {
    "cle": "bienici:gedeon-34334724",
    "source": "Bien'ici",
@@ -97,17 +224,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.824,
+   "ratio_marche": 0.799,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 26,
+    "prix": 27,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 66,
+   "score": 68,
    "tags": [
     "bonne_affaire"
    ],
@@ -141,17 +268,17 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.241,
    "prix_m2": 50.0,
    "note_detail": {
-    "prix": 0,
+    "prix": 1,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-09T18:48:32Z",
    "prix_initial": 900.0
@@ -267,7 +394,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.395,
+   "ratio_marche": 0.392,
    "prix_m2": 15.8,
    "note_detail": {
     "prix": 30,
@@ -311,17 +438,17 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.208,
+   "ratio_marche": 1.2,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 2,
+    "prix": 3,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 17,
+   "score": 18,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
@@ -379,7 +506,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.944,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 18,
@@ -608,17 +735,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.071,
+   "ratio_marche": 1.039,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 45,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 780.0
@@ -650,17 +777,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.989,
+   "ratio_marche": 0.959,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 51,
+   "score": 53,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 760.0
@@ -776,10 +903,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.097,
+   "ratio_marche": 1.089,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -956,7 +1083,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.608,
+   "ratio_marche": 0.603,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -1138,7 +1265,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.904,
+   "ratio_marche": 0.897,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 21,
@@ -1148,7 +1275,7 @@
     "surface": 3,
     "bonus": 4
    },
-   "score": 63,
+   "score": 64,
    "tags": [],
    "extrait": "Place de la liberté - Face à la place du Marché et à proximité de la gare de La Garenne Colombes, joli studio loué meublé. Il se compose d'une entrée, d'un séjour avec cuisine ouverte aménagée, d'une salle d'eau et d'un wc.<br>Chauffage et eau chaude individuels électriques.<br>C…",
    "vu_le": "2026-12-02T04:47:40Z",
@@ -1207,7 +1334,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.944,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 18,
@@ -1292,17 +1419,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.094,
+   "ratio_marche": 1.061,
    "prix_m2": 44.2,
    "note_detail": {
-    "prix": 9,
+    "prix": 11,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 45,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 885.0
@@ -1444,7 +1571,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.052,
+   "ratio_marche": 1.045,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 12,
@@ -1625,7 +1752,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.833,
+   "ratio_marche": 0.827,
    "prix_m2": 33.3,
    "note_detail": {
     "prix": 25,
@@ -1752,7 +1879,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.988,
+   "ratio_marche": 0.981,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -1963,7 +2090,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.236,
+   "ratio_marche": 1.227,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 1,
@@ -1973,7 +2100,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -2213,17 +2340,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.965,
+   "ratio_marche": 0.958,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 18,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
     "surface": 4,
     "bonus": 4
    },
-   "score": 57,
+   "score": 58,
    "tags": [],
    "extrait": "À LOUER : Appartement T1 rue du théâtre 75015 - disponible à partir de début décembre\n\nCe bien immobilier d'une superficie de 22,94 m² se trouve au deuxième étage d'un immeuble avec ascenseur, offrant ainsi un accès facile et pratique.\n\nL'appartement est entièrement meublé. Il di…",
    "vu_le": "2026-11-27T14:54:10Z",
@@ -2257,10 +2384,10 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.048,
+   "ratio_marche": 1.04,
    "prix_m2": 41.9,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 5,
     "trajets": 11,
     "gare": 10,
@@ -2502,7 +2629,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.751,
+   "ratio_marche": 0.746,
    "prix_m2": 30.1,
    "note_detail": {
     "prix": 30,
@@ -2590,7 +2717,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.769,
+   "ratio_marche": 0.764,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 29,
@@ -2600,7 +2727,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 75,
+   "score": 76,
    "tags": [
     "bonne_affaire"
    ],
@@ -2639,7 +2766,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.674,
+   "ratio_marche": 0.654,
    "prix_m2": 27.3,
    "note_detail": {
     "prix": 30,
@@ -2756,17 +2883,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.071,
+   "ratio_marche": 1.039,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 45,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-11-25T15:30:05Z",
    "prix_initial": 780.0
@@ -2870,7 +2997,7 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 0.223,
+   "ratio_marche": 0.221,
    "prix_m2": 8.9,
    "note_detail": {
     "prix": 30,
@@ -2941,7 +3068,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.083,
+   "ratio_marche": 1.075,
    "prix_m2": 43.3,
    "note_detail": {
     "prix": 10,
@@ -2984,17 +3111,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.84,
+   "ratio_marche": 0.815,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 25,
+    "prix": 26,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 64,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -3115,17 +3242,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.84,
+   "ratio_marche": 0.815,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 25,
+    "prix": 26,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 64,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -3159,7 +3286,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.856,
+   "ratio_marche": 0.85,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 24,
@@ -3169,7 +3296,7 @@
     "surface": 6,
     "bonus": 3
    },
-   "score": 70,
+   "score": 71,
    "tags": [
     "bonne_affaire"
    ],
@@ -3247,17 +3374,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.241,
    "prix_m2": 50.0,
    "note_detail": {
-    "prix": 0,
+    "prix": 1,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 0,
     "bonus": 4
    },
-   "score": 38,
+   "score": 39,
    "tags": [],
    "vu_le": "2026-11-21T20:38:38Z",
    "prix_initial": 900.0
@@ -3400,7 +3527,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.067,
+   "ratio_marche": 1.059,
    "prix_m2": 42.7,
    "note_detail": {
     "prix": 11,
@@ -3443,17 +3570,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.03,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 47,
+   "score": 49,
    "tags": [],
    "extrait": "Studio meublé à louer · Asnières-sur-Seine (92600) · 20 m² · 859 € / mois · Beau studio en excellent état de 20 m² comprenant petite entrée, sdb avec douche, belle pièce à vivre et cui…",
    "vu_le": "2026-11-21T13:11:39Z",
@@ -3488,17 +3615,17 @@
     "Porte Maillot": 4.4
    },
    "distances_approx": true,
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.03,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 13,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 0
    },
-   "score": 44,
+   "score": 46,
    "tags": [],
    "extrait": "C · 1/5 · Locservice Appartement à louer Studio de 20m2 à louer sur Asnières-sur-Seine 859 € CC /mois 43 € / m² 1 pièce • 1 chambre • 20 m² Asnières-sur-Seine (92600) Meublé Studio de particulier à louer sur asnières-sur-seine. Disponible le 19 / 12 / 2026 pour cette location meu…",
    "vu_le": "2026-11-21T12:53:01Z",
@@ -3666,10 +3793,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.775,
+   "ratio_marche": 0.769,
    "prix_m2": 31.0,
    "note_detail": {
-    "prix": 28,
+    "prix": 29,
     "securite": 10,
     "trajets": 15,
     "gare": 6,
@@ -3946,17 +4073,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.97,
    "prix_m2": 40.5,
    "note_detail": {
-    "prix": 15,
+    "prix": 17,
     "securite": 5,
     "trajets": 14,
     "gare": 15,
     "surface": 1,
     "bonus": 0
    },
-   "score": 50,
+   "score": 52,
    "tags": [],
    "extrait": "CENTURY21 L'ami immobilier vous propose :<br>Studio meublé de 20 m² à louer  Rue  Bernard Jugault -Asnières-sur-Seine (92600)<br>À louer, charmant studio meublé de 20 m², idéalement situé à seulement 6 minutes à pied de la gare d'Asnières-sur-Seine.<br>Ce logement fonctionnel et …",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -4220,7 +4347,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.839,
+   "ratio_marche": 0.833,
    "prix_m2": 33.6,
    "note_detail": {
     "prix": 25,
@@ -4925,7 +5052,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.737,
+   "ratio_marche": 0.731,
    "prix_m2": 29.5,
    "note_detail": {
     "prix": 30,
@@ -4999,17 +5126,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.11,
+   "ratio_marche": 1.102,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 8,
+    "prix": 9,
     "securite": 0,
     "trajets": 9,
     "gare": 19,
     "surface": 0,
     "bonus": 0
    },
-   "score": 36,
+   "score": 37,
    "tags": [],
    "extrait": "À proximité de la Gare du Nord, dans un immeuble ravalé, studio en très bon état.Il se compose d'une entrée desservant une pièce principale avec parquet au sol et fenêtre en double vitrage, et d'une cuisine américaine équipée de plaques de cuisson, d'un réfrigérateur, d'un plan d…",
    "vu_le": "2026-11-20T14:09:48Z",
@@ -5067,7 +5194,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.222,
+   "ratio_marche": 1.213,
    "prix_m2": 48.9,
    "note_detail": {
     "prix": 2,
@@ -5077,7 +5204,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 32,
+   "score": 33,
    "tags": [],
    "extrait": "À louer à Paris 15ᵉ, agréable studio meublé de 18 m² avec balcon, situé au 5ᵉ étage sans ascenseur d'un immeuble sécurisé, à environ 10 minutes à pied du métro Convention.\n\nFonctionnel, bien équipé et agréable à vivre, ce studio bénéficie d'un emplacement recherché à proximité im…",
    "vu_le": "2026-11-20T14:09:48Z",
