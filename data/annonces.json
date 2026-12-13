@@ -1,6 +1,74 @@
 {
- "maj": "2026-12-12T11:37:51Z",
+ "maj": "2026-12-13T03:19:34Z",
  "annonces": [
+  {
+   "cle": "bienici:citya-immobilier-51928976300038-GES35250026-609",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/citya-immobilier-51928976300038-GES35250026-609",
+   "titre": "T2 Bois-Colombes",
+   "prix": 847.39,
+   "surface": 24.04,
+   "pieces": 2,
+   "ville": "Bois-Colombes",
+   "code_postal": "92270",
+   "lat": 48.917855,
+   "lon": 2.26477,
+   "rayon_flou_km": 0.0,
+   "photo": "http://box.ics.fr/cit_CITYA_SAINTGERMAIN_tic/location/photo/filigrane-0eb550f8-1728-4743-86e2-277acf497dd8-4992938018383781503.jpg",
+   "photos": [
+    "http://box.ics.fr/cit_CITYA_SAINTGERMAIN_tic/location/photo/filigrane-0eb550f8-1728-4743-86e2-277acf497dd8-4992938018383781503.jpg",
+    "http://box.ics.fr/cit_CITYA_SAINTGERMAIN_tic/location/photo/filigrane-6229c43c-32b8-41d7-b07d-2201f55a501d-5786069984654621010.jpg",
+    "http://box.ics.fr/cit_CITYA_SAINTGERMAIN_tic/location/photo/filigrane-43053a82-1181-4b20-a24b-3daa1d9e3522-8289486164250066319.jpg",
+    "http://box.ics.fr/cit_CITYA_SAINTGERMAIN_tic/location/photo/filigrane-89a2e3e8-379b-4779-ae12-82a23c135914-4514961359894167622.jpg"
+   ],
+   "charges": 60,
+   "meuble": true,
+   "etage": 3,
+   "annonceur": "agence",
+   "frais_agence": 360,
+   "date": "2026-12-12T16:14:40.643Z",
+   "insee": "92009",
+   "securite": {
+    "niveau": 4,
+    "taux": 2.9,
+    "rang": 112,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92009"
+   },
+   "gare": "Bois-Colombes",
+   "lignes": [
+    "J"
+   ],
+   "gare_lat": 48.91425,
+   "gare_lon": 2.2716,
+   "distance_km": 0.64,
+   "minutes": 10,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.0,
+    "Porte Maillot": 4.5
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.175,
+   "prix_m2": 35.2,
+   "note_detail": {
+    "prix": 5,
+    "securite": 15,
+    "trajets": 12,
+    "gare": 7,
+    "surface": 0,
+    "bonus": 0
+   },
+   "score": 39,
+   "tags": [],
+   "extrait": "À LOUER : En Meublé Appartement de type T2 situé à Bois-Colombes, dans le département des Hauts-de-Seine (92270). Ce bien, d'une superficie de 24 m², se trouve au troisième étage d'une résidence sans ascenseur, offrant ainsi une vue agréable sur les environs.\n\nL'appartement se co…",
+   "vu_le": "2026-12-13T03:19:33Z",
+   "prix_initial": 847.39
+  },
   {
    "cle": "bienici:immo-facile-61867400",
    "source": "Bien'ici",
@@ -53,7 +121,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.927,
+   "ratio_marche": 0.928,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 19,
@@ -121,7 +189,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -236,7 +304,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.909,
+   "ratio_marche": 0.91,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 20,
@@ -450,17 +518,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.009,
+   "ratio_marche": 1.045,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 14,
+    "prix": 12,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 49,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -561,17 +629,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.776,
+   "ratio_marche": 0.804,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 28,
+    "prix": 27,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 69,
+   "score": 68,
    "tags": [
     "bonne_affaire"
    ],
@@ -605,7 +673,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.262,
+   "ratio_marche": 1.264,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -688,7 +756,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.033,
+   "ratio_marche": 1.034,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 13,
@@ -775,7 +843,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.22,
+   "ratio_marche": 1.222,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 2,
@@ -843,7 +911,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.962,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -1072,17 +1140,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.009,
+   "ratio_marche": 1.045,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 14,
+    "prix": 12,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 49,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 780.0
@@ -1114,17 +1182,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.931,
+   "ratio_marche": 0.964,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 19,
+    "prix": 17,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 54,
+   "score": 52,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 760.0
@@ -1240,10 +1308,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.109,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -1602,7 +1670,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.913,
+   "ratio_marche": 0.914,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 20,
@@ -1671,7 +1739,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.962,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -1714,7 +1782,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.086,
+   "ratio_marche": 1.087,
    "prix_m2": 43.0,
    "note_detail": {
     "prix": 10,
@@ -1756,17 +1824,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.067,
    "prix_m2": 44.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 11,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 49,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 885.0
@@ -1908,7 +1976,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.063,
+   "ratio_marche": 1.064,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 11,
@@ -2092,7 +2160,7 @@
    "ratio_marche": 0.842,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 24,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
@@ -2216,7 +2284,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2384,7 +2452,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.97,
+   "ratio_marche": 0.971,
    "prix_m2": 38.4,
    "note_detail": {
     "prix": 17,
@@ -2427,7 +2495,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.248,
+   "ratio_marche": 1.25,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -2437,7 +2505,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -2536,7 +2604,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.128,
+   "ratio_marche": 1.129,
    "prix_m2": 44.7,
    "note_detail": {
     "prix": 7,
@@ -2673,10 +2741,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
@@ -3050,7 +3118,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.777,
+   "ratio_marche": 0.778,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 28,
@@ -3099,7 +3167,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.635,
+   "ratio_marche": 0.658,
    "prix_m2": 27.3,
    "note_detail": {
     "prix": 30,
@@ -3216,17 +3284,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.009,
+   "ratio_marche": 1.045,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 14,
+    "prix": 12,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 49,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-11-25T15:30:05Z",
    "prix_initial": 780.0
@@ -3444,17 +3512,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.792,
+   "ratio_marche": 0.82,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 28,
+    "prix": 26,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 67,
+   "score": 65,
    "tags": [
     "bonne_affaire"
    ],
@@ -3552,9 +3620,9 @@
    "cle": "mail:a30bbf113447c122",
    "source": "pap.fr",
    "url": "https://www.pap.fr/annonces/-r422101705?a=63674132",
-   "titre": "Location appartement · Asnières-sur-Seine (92600) · 850 € / mois · 1 pièces · 25 m² · Voir l'annonce et contacter le propriétaire",
+   "titre": "Location appartement · Asnières-sur-Seine (92600) · 790 € / mois · 1 pièces · 25 m² · Voir l'annonce et contacter le propriétaire",
    "photo": "https://cdn.pap.fr/photos/pap/60/70/6070924b4f5e3e2bcd450e9f1bbeb307/6-p5.jpg",
-   "prix": 850.0,
+   "prix": 790.0,
    "surface": 25.0,
    "pieces": 1,
    "code_postal": "92600",
@@ -3570,25 +3638,27 @@
     "annee": "2025",
     "code": "92004"
    },
+   "tags": [
+    "baisse",
+    "bonne_affaire"
+   ],
+   "baisse_le": "2026-12-13T03:18:26Z",
    "distances_approx": true,
    "distances": {
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.792,
-   "prix_m2": 34.0,
+   "ratio_marche": 0.762,
+   "prix_m2": 31.6,
    "note_detail": {
-    "prix": 28,
+    "prix": 29,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 67,
-   "tags": [
-    "bonne_affaire"
-   ],
+   "score": 69,
    "vu_le": "2026-11-22T20:24:00Z",
    "prix_initial": 850.0
   },
@@ -3619,7 +3689,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.864,
+   "ratio_marche": 0.865,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 23,
@@ -3635,518 +3705,6 @@
    ],
    "vu_le": "2026-11-22T20:24:00Z",
    "prix_initial": 890.0
-  },
-  {
-   "cle": "mail:a3e7bef00245653f",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTPYmXadnK2PG3KnVmBKU86ZoTz1IYU3sX5LcCiRCjvEhL6BgzZ11QLWT4rOgl7sP3KlztzuxrygiXHu4P0KR83JpPk3989uVmppx7waa_64w",
-   "titre": "850 €/mois · Appartement à louer · 1 pièce · 30 m² · Courbevoie (92400)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
-   "prix": 850.0,
-   "surface": 30.0,
-   "pieces": 1,
-   "code_postal": "92400",
-   "meuble": null,
-   "ville": "Courbevoie",
-   "insee": "92026",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.7,
-    "rang": 140,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92026"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 4.8,
-    "Porte Maillot": 2.9
-   },
-   "ratio_marche": 0.703,
-   "prix_m2": 28.3,
-   "note_detail": {
-    "prix": 30,
-    "securite": 10,
-    "trajets": 16,
-    "gare": 10,
-    "surface": 9,
-    "bonus": 4
-   },
-   "score": 79,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-21T20:38:38Z",
-   "prix_initial": 850.0
-  },
-  {
-   "cle": "mail:189d0b86445f97e8",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTPYmXfeLM455jpvlHgb6mIiuXKPnVNQDABXc3jH3vnIi49s9i3OmIG-zHstzGR7eG8JBWckvfjMvlgAlzBsMeVDYbgtmULEJX6_R1Rn91V8c",
-   "titre": "900 €/mois · Studio à louer • logement étudiant · 1 pièce · 18 m² · Champs Philippe Sud, La Garenne-Colombes (92250)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
-   "prix": 900.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "92250",
-   "meuble": null,
-   "ville": "La Garenne-Colombes",
-   "insee": "92035",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.4,
-    "rang": 129,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92035"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 5.4,
-    "Porte Maillot": 4.2
-   },
-   "ratio_marche": 1.262,
-   "prix_m2": 50.0,
-   "note_detail": {
-    "prix": 0,
-    "securite": 10,
-    "trajets": 14,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 4
-   },
-   "score": 38,
-   "tags": [],
-   "vu_le": "2026-11-21T20:38:38Z",
-   "prix_initial": 900.0
-  },
-  {
-   "cle": "mail:c38f4566c5f22ce6",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTPYmXh1UKmWu7yxShLl86U6bXOv3vTI840b_J9j_HoBFR3mVYxWcyySI_ApA4qllDJM5VH-fk4cmlshSgIAJxGuQDb5PvsFM7BoDO8SmXTMQ",
-   "titre": "900 €/mois · Appartement à louer • Première occupation · 1 pièce · 23,7 m² · République, Suresnes (92150)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
-   "prix": 900.0,
-   "surface": 23.7,
-   "pieces": 1,
-   "code_postal": "92150",
-   "meuble": null,
-   "ville": "Suresnes",
-   "insee": "92073",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.9,
-    "rang": 173,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92073"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 1.2,
-    "Porte Maillot": 4.9
-   },
-   "ratio_marche": 0.922,
-   "prix_m2": 38.0,
-   "note_detail": {
-    "prix": 20,
-    "securite": 10,
-    "trajets": 18,
-    "gare": 10,
-    "surface": 4,
-    "bonus": 0
-   },
-   "score": 62,
-   "tags": [],
-   "vu_le": "2026-11-21T20:38:38Z",
-   "prix_initial": 900.0
-  },
-  {
-   "cle": "mail:826a906d99079a87",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTTBDnkJtrV70lPZKXx7DU6T78i9SUiyMkeZ4bHY5j-ygBup8j9gk6g_h9-gYa4l9OACxuD2jJQx8CFubC3EyL3AeFx8sopiVUjqu7D6EP_mU",
-   "titre": "Augmentez vos chances d'obtenir une réponse en créant votre dossier locataire · 900 €/mois charges comprises · SURESNES · 1 pièce · 23,67 m² · Républi",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
-   "prix": 900.0,
-   "surface": 67.0,
-   "pieces": 1,
-   "code_postal": "92150",
-   "meuble": null,
-   "ville": "Suresnes",
-   "insee": "92073",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.9,
-    "rang": 173,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92073"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 1.2,
-    "Porte Maillot": 4.9
-   },
-   "ratio_marche": 0.326,
-   "prix_m2": 13.4,
-   "note_detail": {
-    "prix": 30,
-    "securite": 10,
-    "trajets": 18,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 0
-   },
-   "score": 15,
-   "tags": [
-    "suspect"
-   ],
-   "extrait": "Augmentez vos chances d'obtenir une réponse en créant votre dossier locataire · 900 €/mois charges comprises · SURESNES · 1 pièce · 23,67 m² · République, Suresnes (92150)",
-   "vu_le": "2026-11-21T20:38:38Z",
-   "prix_initial": 900.0
-  },
-  {
-   "cle": "bienici:ag753736-561725846",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag753736-561725846",
-   "titre": "Studio meublé à Paris (75017) - Métro La Fourche ligne 13",
-   "prix": 811,
-   "surface": 19,
-   "pieces": 1,
-   "ville": "Paris 17e",
-   "code_postal": "75017",
-   "lat": 48.89030142218221,
-   "lon": 2.321078999790399,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/753736/561725846/photos/1.jpg?INSOON_EB_5512801818_20261121133216",
-   "photos": [
-    "https://photos.ubiflow.net/753736/561725846/photos/1.jpg?INSOON_EB_5512801818_20261121133216",
-    "https://photos.ubiflow.net/753736/561725846/photos/2.jpg?INSOON_EB_5512801818_20261121133216",
-    "https://photos.ubiflow.net/753736/561725846/photos/3.jpg?INSOON_EB_5512801818_20261121133216",
-    "https://photos.ubiflow.net/753736/561725846/photos/4.jpg?INSOON_EB_5512801818_20261121133216"
-   ],
-   "charges": 80,
-   "meuble": true,
-   "etage": 3,
-   "annonceur": "agence",
-   "frais_agence": 293.7,
-   "date": "2026-11-21T13:40:43.845Z",
-   "coup_de_coeur": true,
-   "insee": "75056",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.3,
-    "rang": 235,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75117"
-   },
-   "gare": "Brochant",
-   "lignes": [
-    "M13"
-   ],
-   "gare_lat": 48.89059,
-   "gare_lon": 2.32017,
-   "distance_km": 0.074,
-   "minutes": 1,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 7.8,
-    "Porte Maillot": 3.0
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.078,
-   "prix_m2": 42.7,
-   "note_detail": {
-    "prix": 10,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 20,
-    "surface": 1,
-    "bonus": 4
-   },
-   "score": 53,
-   "tags": [],
-   "extrait": "Situé au 3ème étage avec ascenseur, découvrez ce charmant studio meublé de 19,58 m², idéalement situé à proximité du métro La Fourche (ligne 13) et de nombreux commerces.\n\nCalme et fonctionnel, cet appartement offre un cadre de vie agréable et un agencement optimisé. Il se compos…",
-   "vu_le": "2026-11-21T14:15:26Z",
-   "prix_initial": 811
-  },
-  {
-   "cle": "mail:426eba1708e78da4",
-   "source": "LocService (92)",
-   "url": "https://www.locservice.fr/hauts-de-seine-92/location-studio-asnieres-sur-seine/202697",
-   "titre": "Studio meublé à louer · Asnières-sur-Seine (92600) · 20 m² · 859 € / mois · Beau studio en excellent état de 20 m² comprenant petite entrée, sdb avec ",
-   "prix": 859.0,
-   "surface": 20.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "meuble_requis": true,
-   "annonceur": "particulier",
-   "meuble": true,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "ratio_marche": 1.0,
-   "prix_m2": 43.0,
-   "note_detail": {
-    "prix": 15,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 1,
-    "bonus": 3
-   },
-   "score": 51,
-   "tags": [],
-   "extrait": "Studio meublé à louer · Asnières-sur-Seine (92600) · 20 m² · 859 € / mois · Beau studio en excellent état de 20 m² comprenant petite entrée, sdb avec douche, belle pièce à vivre et cui…",
-   "vu_le": "2026-11-21T13:11:39Z",
-   "prix_initial": 859.0,
-   "aussi_sur": [
-    "pap.fr"
-   ]
-  },
-  {
-   "cle": "mail:3da92278fb94cb5e",
-   "source": "Lesiteimmo (92)",
-   "url": "https://www.lesiteimmo.com/louer/appartement-1piece/asnieres-sur-seine-92600/34233399",
-   "titre": "C · 1/5 · Locservice Appartement à louer Studio de 20m2 à louer sur Asnières-sur-Seine 859 € CC /mois 43 € / m² 1 pièce • 1 chambre • 20 m² Asnières-s",
-   "prix": 859.0,
-   "surface": 20.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "meuble_requis": true,
-   "meuble": true,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "distances_approx": true,
-   "ratio_marche": 1.0,
-   "prix_m2": 43.0,
-   "note_detail": {
-    "prix": 15,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 1,
-    "bonus": 0
-   },
-   "score": 48,
-   "tags": [],
-   "extrait": "C · 1/5 · Locservice Appartement à louer Studio de 20m2 à louer sur Asnières-sur-Seine 859 € CC /mois 43 € / m² 1 pièce • 1 chambre • 20 m² Asnières-sur-Seine (92600) Meublé Studio de particulier à louer sur asnières-sur-seine. Disponible le 19 / 12 / 2026 pour cette location meu…",
-   "vu_le": "2026-11-21T12:53:01Z",
-   "prix_initial": 859.0
-  },
-  {
-   "cle": "mail:fc365691c244c608",
-   "source": "LocService",
-   "url": "https://www.locservice.fr/paris-75/location-studio-paris-15/2627323",
-   "titre": "Studio à louer · Paris 15 (75015) · 19 m² · 750 € / mois · Studio de 19m2, Paris 15ème métro Convention. 2ème étage. Immeuble calme avec digicode, gar",
-   "prix": 750.0,
-   "surface": 19.0,
-   "pieces": 1,
-   "code_postal": "75015",
-   "annonceur": "particulier",
-   "coup_de_coeur": true,
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 7.6,
-    "rang": 241,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75115"
-   },
-   "ratio_marche": 0.915,
-   "prix_m2": 39.5,
-   "note_detail": {
-    "prix": 20,
-    "securite": 3,
-    "trajets": 14,
-    "gare": 16,
-    "surface": 1,
-    "bonus": 7
-   },
-   "score": 61,
-   "tags": [
-    "securise"
-   ],
-   "extrait": "Studio à louer · Paris 15 (75015) · 19 m² · 750 € / mois · Studio de 19m2, Paris 15ème métro Convention. 2ème étage. Immeuble calme avec digicode, gardien, ascenseur.…",
-   "vu_le": "2026-11-21T12:50:07Z",
-   "prix_initial": 750.0,
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 5.6,
-    "Porte Maillot": 4.2
-   }
-  },
-  {
-   "cle": "bienici:ag752861-561635636",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag752861-561635636",
-   "titre": "Studio",
-   "prix": 845,
-   "surface": 21,
-   "pieces": 1,
-   "ville": "Rueil-Malmaison",
-   "code_postal": "92500",
-   "lat": 48.8911759383371,
-   "lon": 2.1773781633369906,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/752861/561635636/photos/1.jpg?INSOON_EB_5512801818_20261121041148",
-   "photos": [
-    "https://photos.ubiflow.net/752861/561635636/photos/1.jpg?INSOON_EB_5512801818_20261121041148",
-    "https://photos.ubiflow.net/752861/561635636/photos/2.jpg?INSOON_EB_5512801818_20261121041148",
-    "https://photos.ubiflow.net/752861/561635636/photos/3.jpg?INSOON_EB_5512801818_20261121041148",
-    "https://photos.ubiflow.net/752861/561635636/photos/4.jpg?INSOON_EB_5512801818_20261121041148"
-   ],
-   "charges": null,
-   "meuble": true,
-   "etage": 6,
-   "annonceur": "agence",
-   "frais_agence": null,
-   "date": "2026-11-21T04:13:13.266Z",
-   "insee": "92063",
-   "securite": {
-    "niveau": 3,
-    "taux": 3.3,
-    "rang": 124,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92063"
-   },
-   "gare": "Rueil-Malmaison",
-   "lignes": [
-    "A"
-   ],
-   "gare_lat": 48.88757,
-   "gare_lon": 2.17258,
-   "distance_km": 0.533,
-   "minutes": 9,
-   "position_approx": false,
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.016,
-   "prix_m2": 40.2,
-   "note_detail": {
-    "prix": 14,
-    "securite": 10,
-    "trajets": 11,
-    "gare": 11,
-    "surface": 2,
-    "bonus": 0
-   },
-   "score": 49,
-   "tags": [],
-   "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nÀ seulement 8 km de Paris et à proximité immédiate du quartier d'affaires de la Défense, Rueil-Malmaison bénéficie d'un emplacement privilégié. Notre appartement, …",
-   "vu_le": "2026-11-21T12:45:28Z",
-   "prix_initial": 845,
-   "distances": {
-    "SKEMA": 4.8,
-    "Porte Maillot": 7.9
-   }
-  },
-  {
-   "cle": "bienici:immo-facile-51708054",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/immo-facile-51708054",
-   "titre": "STUDIO meublé - LA GARENNE COLOMBES - 1 pièce - 26.45m2",
-   "prix": 820,
-   "surface": 26.45,
-   "pieces": 1,
-   "ville": "La Garenne-Colombes",
-   "code_postal": "92250",
-   "lat": 48.90299895048816,
-   "lon": 2.2429002893149175,
-   "rayon_flou_km": 0.05,
-   "photo": "https://media.immo-facile.com/office20/real31_141222/catalog/images/pr_p/5/1/7/0/8/0/5/4/51708054a.jpg?DATEMAJ=19/03/2025-18:12:46",
-   "photos": [
-    "https://media.immo-facile.com/office20/real31_141222/catalog/images/pr_p/5/1/7/0/8/0/5/4/51708054a.jpg?DATEMAJ=19/03/2025-18:12:46",
-    "https://media.immo-facile.com/office20/real31_141222/catalog/images/pr_p/5/1/7/0/8/0/5/4/51708054b.jpg?DATEMAJ=19/03/2025-18:12:46",
-    "https://media.immo-facile.com/office20/real31_141222/catalog/images/pr_p/5/1/7/0/8/0/5/4/51708054c.jpg?DATEMAJ=19/03/2025-18:12:47",
-    "https://media.immo-facile.com/office20/real31_141222/catalog/images/pr_p/5/1/7/0/8/0/5/4/51708054d.jpg?DATEMAJ=19/03/2025-18:12:47"
-   ],
-   "charges": 50,
-   "meuble": true,
-   "etage": 3,
-   "annonceur": "agence",
-   "frais_agence": 396.75,
-   "date": "1970-01-01T00:00:00.000Z",
-   "insee": "92035",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.4,
-    "rang": 129,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92035"
-   },
-   "gare": "Courbevoie",
-   "lignes": [
-    "L"
-   ],
-   "gare_lat": 48.89862,
-   "gare_lon": 2.2492,
-   "distance_km": 0.67,
-   "minutes": 11,
-   "position_approx": false,
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 0.783,
-   "prix_m2": 31.0,
-   "note_detail": {
-    "prix": 28,
-    "securite": 10,
-    "trajets": 15,
-    "gare": 6,
-    "surface": 6,
-    "bonus": 4
-   },
-   "score": 69,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "extrait": "La Garenne Colombes- Studio meublé - Cet appartement situé dans une rue calme du centre ville se compose d'une entrée avec penderie et placard, d'une pièce principale avec mezzanine, d'une cuisine aménagée et équipée et d'une salle de bains avec WC. Une cave en sous-sol accompagn…",
-   "vu_le": "2026-11-21T12:45:28Z",
-   "prix_initial": 820,
-   "distances": {
-    "SKEMA": 4.9,
-    "Porte Maillot": 4.0
-   }
   }
  ]
 }
