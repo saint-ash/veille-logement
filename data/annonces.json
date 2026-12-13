@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T03:19:34Z",
+ "maj": "2026-12-13T19:51:22Z",
  "annonces": [
   {
    "cle": "bienici:citya-immobilier-51928976300038-GES35250026-609",
@@ -121,7 +121,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.928,
+   "ratio_marche": 0.927,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 19,
@@ -189,7 +189,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 0.998,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -304,7 +304,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.91,
+   "ratio_marche": 0.909,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 20,
@@ -348,10 +348,10 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.896,
+   "ratio_marche": 0.881,
    "prix_m2": 36.1,
    "note_detail": {
-    "prix": 21,
+    "prix": 22,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
@@ -391,17 +391,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.979,
+   "ratio_marche": 0.963,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 60,
+   "score": 61,
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 750.0
@@ -433,17 +433,17 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.937,
    "prix_m2": 41.1,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 0,
     "trajets": 10,
     "gare": 16,
     "surface": 1,
     "bonus": 3
    },
-   "score": 47,
+   "score": 48,
    "tags": [],
    "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
    "vu_le": "2026-12-11T01:25:32Z",
@@ -476,17 +476,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.043,
+   "ratio_marche": 1.027,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 810.0
@@ -518,17 +518,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.045,
+   "ratio_marche": 1.083,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 47,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -586,17 +586,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.04,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 15,
+    "prix": 13,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 62,
+   "score": 59,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-09T18:48:32Z",
@@ -629,17 +629,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.804,
+   "ratio_marche": 0.833,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 27,
+    "prix": 25,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 68,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -673,7 +673,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.264,
+   "ratio_marche": 1.262,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -714,17 +714,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.094,
+   "ratio_marche": 1.078,
    "prix_m2": 47.2,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 29,
+   "score": 30,
    "tags": [],
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · PARIS VENDOME GESTION · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 850 €/mois hors charges · Studio meublé - NEUILLY SUR SEINE · 1 pièc…",
    "vu_le": "2026-12-09T18:48:32Z",
@@ -756,7 +756,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.034,
+   "ratio_marche": 1.033,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 13,
@@ -843,7 +843,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.222,
+   "ratio_marche": 1.22,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 2,
@@ -911,7 +911,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.962,
+   "ratio_marche": 0.961,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -984,17 +984,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.087,
+   "ratio_marche": 1.068,
    "prix_m2": 43.8,
    "note_detail": {
-    "prix": 10,
+    "prix": 11,
     "securite": 10,
     "trajets": 16,
     "gare": 7,
     "surface": 0,
     "bonus": 4
    },
-   "score": 47,
+   "score": 48,
    "tags": [],
    "extrait": "Faubourg de l'Arche, à proximité immédiate des transports et des commerces, studio MEUBLE de 18,40m2, entrée avec placard, salle d'eau avec wc, séjour avec coin cuisine. Disponible le 23 décembre. Honoraires résidence principale 278EUR. Parfait pour un étudiant ou un pied à terre…",
    "vu_le": "2026-12-04T22:01:03Z",
@@ -1097,17 +1097,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.04,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 15,
+    "prix": 13,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 62,
+   "score": 59,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-04T05:51:37Z",
@@ -1140,17 +1140,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.045,
+   "ratio_marche": 1.083,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 47,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 780.0
@@ -1182,17 +1182,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.964,
+   "ratio_marche": 1.0,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 15,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 52,
+   "score": 50,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 760.0
@@ -1224,17 +1224,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.985,
+   "ratio_marche": 0.97,
    "prix_m2": 42.5,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 44,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 850.0
@@ -1265,7 +1265,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.605,
+   "ratio_marche": 0.597,
    "prix_m2": 26.1,
    "note_detail": {
     "prix": 30,
@@ -1275,9 +1275,9 @@
     "surface": 9,
     "bonus": 0
    },
-   "score": 59,
+   "score": 15,
    "tags": [
-    "bonne_affaire"
+    "suspect"
    ],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 810.0
@@ -1308,10 +1308,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.109,
+   "ratio_marche": 1.108,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 8,
+    "prix": 9,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -1377,17 +1377,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.983,
+   "ratio_marche": 0.966,
    "prix_m2": 39.6,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 10,
     "trajets": 16,
     "gare": 15,
     "surface": 0,
     "bonus": 4
    },
-   "score": 60,
+   "score": 61,
    "tags": [],
    "extrait": "gare de BECON\nLOCATION MEUBLEE\nA 10 minutes de la gare de bécon,au 13eme étage avec ascenseur, studio de 18m²  comprenant entrée,avec placard,  pièces principale avec coin cuisine, salle d'eau avec wc.\nLoyer  :   713 Euros par mois, charges comprises\ndont   65 Euros de charges lo…",
    "vu_le": "2026-12-03T04:53:42Z",
@@ -1446,17 +1446,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.093,
+   "ratio_marche": 1.137,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 9,
+    "prix": 7,
     "securite": 10,
     "trajets": 19,
     "gare": 6,
     "surface": 1,
     "bonus": 0
    },
-   "score": 46,
+   "score": 43,
    "tags": [],
    "extrait": "RIVES DE BAGATELLE<br>En plein coeur du centre-ville, venez découvrir ce studio meublé situé au 3ème étage avec ascenseur comprenant une entrée, un séjour avec lit escamotable, table basse et armoire, un coin cuisine aménagée et équipée (frigo, plaque, micro onde) et une salle d'…",
    "vu_le": "2026-12-03T04:53:42Z",
@@ -1532,10 +1532,10 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.985,
    "prix_m2": 43.2,
    "note_detail": {
-    "prix": 15,
+    "prix": 16,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
@@ -1670,7 +1670,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.914,
+   "ratio_marche": 0.913,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 20,
@@ -1739,7 +1739,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.962,
+   "ratio_marche": 0.961,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -1782,7 +1782,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.087,
+   "ratio_marche": 1.086,
    "prix_m2": 43.0,
    "note_detail": {
     "prix": 10,
@@ -1824,17 +1824,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.067,
+   "ratio_marche": 1.106,
    "prix_m2": 44.2,
    "note_detail": {
-    "prix": 11,
+    "prix": 9,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 47,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 885.0
@@ -1865,10 +1865,10 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 0.915,
+   "ratio_marche": 0.901,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 20,
+    "prix": 21,
     "securite": 0,
     "trajets": 10,
     "gare": 16,
@@ -1906,17 +1906,17 @@
     "SKEMA": 6.5,
     "Porte Maillot": 3.5
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.015,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 0,
     "bonus": 0
    },
-   "score": 43,
+   "score": 44,
    "tags": [],
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 800 €/mois hors charges · Studio meublé - 18m² · 1 pièce · 15 m² · Gros Caillou, Paris 7ème arrondissement (75007)",
    "vu_le": "2026-12-02T04:47:40Z",
@@ -1976,7 +1976,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.064,
+   "ratio_marche": 1.063,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 11,
@@ -2019,17 +2019,17 @@
     "SKEMA": 5.6,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.146,
+   "ratio_marche": 1.129,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 6,
+    "prix": 7,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 0,
     "bonus": 4
    },
-   "score": 40,
+   "score": 41,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 890 €/mois charges comprises · Studio 18m² – Paris 15 – rue Lecourbe · 1 pièce · 18 m² · Cambronne-Garibaldi, Paris 15ème arrondissement (75015)",
    "vu_le": "2026-12-01T07:22:01Z",
@@ -2089,17 +2089,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.017,
+   "ratio_marche": 1.0,
    "prix_m2": 41.0,
    "note_detail": {
-    "prix": 14,
+    "prix": 15,
     "securite": 10,
     "trajets": 15,
     "gare": 9,
     "surface": 1,
     "bonus": 4
    },
-   "score": 54,
+   "score": 55,
    "tags": [],
    "extrait": "Nous vous proposons à la location ce studio entièrement meublé de 20,07m² situé au 3ème et dernier étage d'un immeuble en copropriété sans ascenseur.\n\nComprenant une pièce de vie avec kitchenette ouverte ainsi qu'une salle d'eau avec WC.\n\nLe chauffage est électrique individuel.\n\n…",
    "vu_le": "2026-11-30T16:45:56Z",
@@ -2160,7 +2160,7 @@
    "ratio_marche": 0.842,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 24,
+    "prix": 25,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
@@ -2242,17 +2242,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.061,
+   "ratio_marche": 1.045,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 11,
+    "prix": 12,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 35,
+   "score": 36,
    "tags": [],
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 870.0
@@ -2284,7 +2284,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 0.998,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2326,17 +2326,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.043,
+   "ratio_marche": 1.027,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 40,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 855.0
@@ -2452,7 +2452,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.971,
+   "ratio_marche": 0.97,
    "prix_m2": 38.4,
    "note_detail": {
     "prix": 17,
@@ -2495,7 +2495,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.248,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -2505,7 +2505,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 41,
+   "score": 42,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -2604,7 +2604,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.129,
+   "ratio_marche": 1.128,
    "prix_m2": 44.7,
    "note_detail": {
     "prix": 7,
@@ -2741,10 +2741,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.975,
+   "ratio_marche": 0.974,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
@@ -2826,17 +2826,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.144,
+   "ratio_marche": 1.128,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 6,
+    "prix": 7,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 29,
+   "score": 30,
    "tags": [],
    "vu_le": "2026-11-27T14:54:10Z",
    "prix_initial": 889.0
@@ -3074,7 +3074,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.098,
+   "ratio_marche": 0.096,
    "prix_m2": 4.2,
    "note_detail": {
     "prix": 30,
@@ -3118,7 +3118,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.778,
+   "ratio_marche": 0.777,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 28,
@@ -3167,7 +3167,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.658,
+   "ratio_marche": 0.682,
    "prix_m2": 27.3,
    "note_detail": {
     "prix": 30,
@@ -3284,17 +3284,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.045,
+   "ratio_marche": 1.083,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 12,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 47,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-11-25T15:30:05Z",
    "prix_initial": 780.0
@@ -3356,17 +3356,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.064,
+   "ratio_marche": 1.046,
    "prix_m2": 42.9,
    "note_detail": {
-    "prix": 11,
+    "prix": 12,
     "securite": 10,
     "trajets": 15,
     "gare": 18,
     "surface": 1,
     "bonus": 4
    },
-   "score": 59,
+   "score": 60,
    "extrait": "Quartier Bécon - Rue du 22 Septembre <br>Dans un quartier pavillonnaire, au 5ème étage sans ascenseur d'un immeuble ancien bien entretenu, un studio loué meublé de 19 m², comprenant une pièce principale, une cuisine ouverte aménagée et équipée et une salle de douche avec WC. <br>…",
    "vu_le": "2026-11-24T15:43:02Z",
    "prix_initial": 840
@@ -3512,17 +3512,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.82,
+   "ratio_marche": 0.85,
    "prix_m2": 34.0,
    "note_detail": {
-    "prix": 26,
+    "prix": 24,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 65,
+   "score": 64,
    "tags": [
     "bonne_affaire"
    ],
@@ -3557,17 +3557,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 1.075,
+   "ratio_marche": 1.057,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 10,
+    "prix": 12,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 54,
+   "score": 55,
    "tags": [],
    "vu_le": "2026-11-23T15:51:17Z",
    "prix_initial": 780.0
@@ -3599,17 +3599,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.776,
+   "ratio_marche": 0.764,
    "prix_m2": 33.5,
    "note_detail": {
-    "prix": 28,
+    "prix": 29,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 4,
     "bonus": 7
    },
-   "score": 59,
+   "score": 60,
    "tags": [
     "bonne_affaire"
    ],
@@ -3648,17 +3648,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.762,
+   "ratio_marche": 0.79,
    "prix_m2": 31.6,
    "note_detail": {
-    "prix": 29,
+    "prix": 28,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 69,
+   "score": 67,
    "vu_le": "2026-11-22T20:24:00Z",
    "prix_initial": 850.0
   },
@@ -3689,7 +3689,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.865,
+   "ratio_marche": 0.864,
    "prix_m2": 34.2,
    "note_detail": {
     "prix": 23,
