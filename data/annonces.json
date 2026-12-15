@@ -1,6 +1,232 @@
 {
- "maj": "2026-12-13T19:51:22Z",
+ "maj": "2026-12-15T05:46:25Z",
  "annonces": [
+  {
+   "cle": "bienici:ag923721-566950802",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag923721-566950802",
+   "titre": "Studio - 20.69m ²",
+   "prix": 900,
+   "surface": 20,
+   "pieces": 1,
+   "ville": "Clichy",
+   "code_postal": "92110",
+   "lat": 48.902599985,
+   "lon": 2.305510007,
+   "rayon_flou_km": 0.0,
+   "photo": "https://photos.ubiflow.net/923721/566950802/photos/1.jpg?INSOON_EB_5512801818_20261213232418",
+   "photos": [
+    "https://photos.ubiflow.net/923721/566950802/photos/1.jpg?INSOON_EB_5512801818_20261213232418",
+    "https://photos.ubiflow.net/923721/566950802/photos/2.jpg?INSOON_EB_5512801818_20261213232418",
+    "https://photos.ubiflow.net/923721/566950802/photos/3.jpg?INSOON_EB_5512801818_20261213232418",
+    "https://photos.ubiflow.net/923721/566950802/photos/4.jpg?INSOON_EB_5512801818_20261213232418"
+   ],
+   "charges": 100,
+   "meuble": true,
+   "etage": 5,
+   "annonceur": "agence",
+   "frais_agence": 300,
+   "date": "2026-12-13T23:22:41.596Z",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "gare": "Mairie de Clichy",
+   "lignes": [
+    "M13"
+   ],
+   "gare_lat": 48.90323,
+   "gare_lon": 2.30601,
+   "distance_km": 0.079,
+   "minutes": 1,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.5,
+    "Porte Maillot": 3.1
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.172,
+   "prix_m2": 45.0,
+   "note_detail": {
+    "prix": 5,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 20,
+    "surface": 1,
+    "bonus": 0
+   },
+   "score": 44,
+   "tags": [],
+   "extrait": "Au 7 rue Henri Barbusse à 100m de la gare CLICHY - LEVALLOIS dans un immeuble ancien, studio MEUBLÉ au 5ème étage SANS ASCENSEUR, composé d'une entrée sur pièce à vivre avec cuisine US et une salle de douche avec WC.\nLes informations sur les risques auxquels ce bien est exposé so…",
+   "vu_le": "2026-12-15T05:46:23Z",
+   "prix_initial": 900
+  },
+  {
+   "cle": "bienici:immo-facile-16304654",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/immo-facile-16304654",
+   "titre": "BLD VICTOR HUGO - Studio Meublé - 31.78 m²",
+   "prix": 850,
+   "surface": 31.78,
+   "pieces": 1,
+   "ville": "Clichy",
+   "code_postal": "92110",
+   "lat": 48.89965445980387,
+   "lon": 2.3138159425004887,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.immo-facile.com/office2/ipc/catalog/images/pr_p/1/6/3/0/4/6/5/4/16304654a.jpg?DATEMAJ=27/05/2025-02:17:22",
+   "photos": [
+    "https://media.immo-facile.com/office2/ipc/catalog/images/pr_p/1/6/3/0/4/6/5/4/16304654a.jpg?DATEMAJ=27/05/2025-02:17:22",
+    "https://media.immo-facile.com/office2/ipc/catalog/images/pr_p/1/6/3/0/4/6/5/4/16304654b.jpg?DATEMAJ=27/05/2025-02:17:22",
+    "https://media.immo-facile.com/office2/ipc/catalog/images/pr_p/1/6/3/0/4/6/5/4/16304654c.jpg?DATEMAJ=27/05/2025-02:17:23"
+   ],
+   "charges": 100,
+   "meuble": true,
+   "etage": 5,
+   "annonceur": "agence",
+   "frais_agence": 480.83,
+   "date": "1970-01-01T00:00:00.000Z",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "gare": "Porte de Clichy",
+   "lignes": [
+    "M14",
+    "C",
+    "M13"
+   ],
+   "gare_lat": 48.89498,
+   "gare_lon": 2.31279,
+   "distance_km": 0.525,
+   "minutes": 8,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.8,
+    "Porte Maillot": 3.2
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.696,
+   "prix_m2": 26.7,
+   "note_detail": {
+    "prix": 30,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 11,
+    "surface": 10,
+    "bonus": 0
+   },
+   "score": 69,
+   "tags": [
+    "bonne_affaire"
+   ],
+   "extrait": "Bld Victor Hugo, au 5ème étage avec ascenseur, studio meublé comprenant entrée avec rangements, grande pièce principale avec lit escamotable, salle d'eau avec WC, cuisine dinatoire. Chauffage et Eau Chaude Collectif.<br>BALCON.",
+   "vu_le": "2026-12-15T05:46:23Z",
+   "prix_initial": 850
+  },
+  {
+   "cle": "mail:b16c6c555e5e1562",
+   "source": "LocService (92)",
+   "url": "https://www.locservice.fr/hauts-de-seine-92/location-studio-courbevoie/164171",
+   "titre": "Studio meublé à louer · Courbevoie (92400) · 23 m² · 900 € / mois · Studio au dernier étage(avec ascenseur), trés lumineux avec sa grande terrasse et ",
+   "prix": 900.0,
+   "surface": 23.0,
+   "pieces": 1,
+   "code_postal": "92400",
+   "meuble_requis": true,
+   "annonceur": "particulier",
+   "meuble": true,
+   "ville": "Courbevoie",
+   "insee": "92026",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 3,
+    "taux": 3.7,
+    "rang": 140,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92026"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 4.8,
+    "Porte Maillot": 2.9
+   },
+   "ratio_marche": 0.971,
+   "prix_m2": 39.1,
+   "note_detail": {
+    "prix": 17,
+    "securite": 10,
+    "trajets": 16,
+    "gare": 10,
+    "surface": 4,
+    "bonus": 7
+   },
+   "score": 64,
+   "tags": [],
+   "extrait": "Studio meublé à louer · Courbevoie (92400) · 23 m² · 900 € / mois · Studio au dernier étage(avec ascenseur), trés lumineux avec sa grande terrasse et son salon de jardin,à deux…",
+   "vu_le": "2026-12-15T05:46:23Z",
+   "prix_initial": 900.0
+  },
+  {
+   "cle": "mail:7060026bfedf6a68",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGBhNpIuiPW_D05BLLTT_rJFiG08VQrglzJePAKFk9mlym-2kgm__gFCmC6RwFYuMxku02PTEMlrrtYHTm3Cr-j2rI0_eToOfVOKDY2v8_raw",
+   "titre": "850 €/mois charges comprises · BLD VICTOR HUGO - Studio Meublé - 31.78 m² · 1 pièce · 31,78 m² · Entrée de Ville, Clichy (92110)",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 850.0,
+   "surface": 78.0,
+   "pieces": 1,
+   "code_postal": "92110",
+   "meuble": true,
+   "ville": "Clichy",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 7.6,
+    "Porte Maillot": 3.2
+   },
+   "ratio_marche": 0.284,
+   "prix_m2": 10.9,
+   "note_detail": {
+    "prix": 30,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 10,
+    "bonus": 0
+   },
+   "score": 15,
+   "tags": [
+    "suspect"
+   ],
+   "vu_le": "2026-12-15T05:46:23Z",
+   "prix_initial": 850.0
+  },
   {
    "cle": "bienici:citya-immobilier-51928976300038-GES35250026-609",
    "source": "Bien'ici",
@@ -121,7 +347,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.927,
+   "ratio_marche": 0.929,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 19,
@@ -189,7 +415,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 1.0,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -304,7 +530,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.909,
+   "ratio_marche": 0.911,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 20,
@@ -348,10 +574,10 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.881,
+   "ratio_marche": 0.896,
    "prix_m2": 36.1,
    "note_detail": {
-    "prix": 22,
+    "prix": 21,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
@@ -391,17 +617,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.963,
+   "ratio_marche": 0.979,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 61,
+   "score": 60,
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 750.0
@@ -586,10 +812,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.04,
+   "ratio_marche": 1.042,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 12,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -673,7 +899,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.262,
+   "ratio_marche": 1.265,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -756,7 +982,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.033,
+   "ratio_marche": 1.035,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 13,
@@ -843,7 +1069,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.22,
+   "ratio_marche": 1.223,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 2,
@@ -911,7 +1137,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.963,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -984,17 +1210,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.068,
+   "ratio_marche": 1.087,
    "prix_m2": 43.8,
    "note_detail": {
-    "prix": 11,
+    "prix": 10,
     "securite": 10,
     "trajets": 16,
     "gare": 7,
     "surface": 0,
     "bonus": 4
    },
-   "score": 48,
+   "score": 47,
    "tags": [],
    "extrait": "Faubourg de l'Arche, à proximité immédiate des transports et des commerces, studio MEUBLE de 18,40m2, entrée avec placard, salle d'eau avec wc, séjour avec coin cuisine. Disponible le 23 décembre. Honoraires résidence principale 278EUR. Parfait pour un étudiant ou un pied à terre…",
    "vu_le": "2026-12-04T22:01:03Z",
@@ -1097,10 +1323,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.04,
+   "ratio_marche": 1.042,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 12,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -1308,10 +1534,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.11,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -1377,17 +1603,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.966,
+   "ratio_marche": 0.983,
    "prix_m2": 39.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 16,
     "gare": 15,
     "surface": 0,
     "bonus": 4
    },
-   "score": 61,
+   "score": 60,
    "tags": [],
    "extrait": "gare de BECON\nLOCATION MEUBLEE\nA 10 minutes de la gare de bécon,au 13eme étage avec ascenseur, studio de 18m²  comprenant entrée,avec placard,  pièces principale avec coin cuisine, salle d'eau avec wc.\nLoyer  :   713 Euros par mois, charges comprises\ndont   65 Euros de charges lo…",
    "vu_le": "2026-12-03T04:53:42Z",
@@ -1446,7 +1672,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.137,
+   "ratio_marche": 1.139,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -1488,7 +1714,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.614,
+   "ratio_marche": 0.615,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -1599,7 +1825,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.714,
+   "ratio_marche": 0.736,
    "prix_m2": 28.3,
    "note_detail": {
     "prix": 30,
@@ -1670,7 +1896,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.913,
+   "ratio_marche": 0.915,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 20,
@@ -1680,7 +1906,7 @@
     "surface": 3,
     "bonus": 4
    },
-   "score": 63,
+   "score": 62,
    "tags": [],
    "extrait": "Place de la liberté - Face à la place du Marché et à proximité de la gare de La Garenne Colombes, joli studio loué meublé. Il se compose d'une entrée, d'un séjour avec cuisine ouverte aménagée, d'une salle d'eau et d'un wc.<br>Chauffage et eau chaude individuels électriques.<br>C…",
    "vu_le": "2026-12-02T04:47:40Z",
@@ -1739,7 +1965,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.961,
+   "ratio_marche": 0.963,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 17,
@@ -1782,17 +2008,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.086,
+   "ratio_marche": 1.12,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 10,
+    "prix": 8,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 42,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 860.0
@@ -1976,7 +2202,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.063,
+   "ratio_marche": 1.065,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 11,
@@ -2089,17 +2315,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.017,
    "prix_m2": 41.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 10,
     "trajets": 15,
     "gare": 9,
     "surface": 1,
     "bonus": 4
    },
-   "score": 55,
+   "score": 54,
    "tags": [],
    "extrait": "Nous vous proposons à la location ce studio entièrement meublé de 20,07m² situé au 3ème et dernier étage d'un immeuble en copropriété sans ascenseur.\n\nComprenant une pièce de vie avec kitchenette ouverte ainsi qu'une salle d'eau avec WC.\n\nLe chauffage est électrique individuel.\n\n…",
    "vu_le": "2026-11-30T16:45:56Z",
@@ -2157,10 +2383,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.842,
+   "ratio_marche": 0.843,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 24,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
@@ -2284,7 +2510,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 1.0,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2452,17 +2678,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.97,
+   "ratio_marche": 1.0,
    "prix_m2": 38.4,
    "note_detail": {
-    "prix": 17,
+    "prix": 15,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 3,
     "bonus": 3
    },
-   "score": 51,
+   "score": 49,
    "tags": [],
    "vu_le": "2026-11-29T14:07:39Z",
    "prix_initial": 845.0
@@ -2495,7 +2721,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.248,
+   "ratio_marche": 1.251,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -2505,7 +2731,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
@@ -2604,17 +2830,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.128,
+   "ratio_marche": 1.163,
    "prix_m2": 44.7,
    "note_detail": {
-    "prix": 7,
+    "prix": 5,
     "securite": 5,
     "trajets": 13,
     "gare": 19,
     "surface": 1,
     "bonus": 0
    },
-   "score": 45,
+   "score": 43,
    "tags": [],
    "extrait": "Logement Manda ! Visitez et déposez votre dossier uniquement sur notre plateforme  ! Nous ne vous enverrons jamais le bail ou le RIB par mail - tout est sécurisé sur notre plateforme.\n\n L'agence Manda vous propose ce joli studio meublé entièrement refait à neuf, situé à Clichy.\n\n…",
    "vu_le": "2026-11-27T14:54:10Z",
@@ -2741,10 +2967,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.976,
    "prix_m2": 38.6,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 0,
     "trajets": 16,
     "gare": 17,
@@ -3118,7 +3344,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.777,
+   "ratio_marche": 0.779,
    "prix_m2": 30.8,
    "note_detail": {
     "prix": 28,
@@ -3356,355 +3582,20 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.046,
+   "ratio_marche": 1.064,
    "prix_m2": 42.9,
    "note_detail": {
-    "prix": 12,
+    "prix": 11,
     "securite": 10,
     "trajets": 15,
     "gare": 18,
     "surface": 1,
     "bonus": 4
    },
-   "score": 60,
+   "score": 59,
    "extrait": "Quartier Bécon - Rue du 22 Septembre <br>Dans un quartier pavillonnaire, au 5ème étage sans ascenseur d'un immeuble ancien bien entretenu, un studio loué meublé de 19 m², comprenant une pièce principale, une cuisine ouverte aménagée et équipée et une salle de douche avec WC. <br>…",
    "vu_le": "2026-11-24T15:43:02Z",
    "prix_initial": 840
-  },
-  {
-   "cle": "mail:1c64cb7a3171ba85",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFWWXFAk90_7LXg1pupH50Wxihv3MESm0LalmMBR7zou7xpC2ixIntUAJsKLgScLBKVYfR5nlSB9ojrfjze0bGzA7Dqgrxzs0oAx08cBOR-rg",
-   "titre": "Estimez gratuitement le prix de votre déménagement · 865 €/mois charges comprises · Appartement Colombes 1 pièce 19.97 m2 · 1 pièce · 19,97 m² · Agent",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
-   "prix": 865.0,
-   "surface": 97.0,
-   "pieces": 1,
-   "code_postal": "92700",
-   "meuble": null,
-   "ville": "Colombes",
-   "insee": "92025",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 2,
-    "taux": 5.1,
-    "rang": 181,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92025"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 7.1,
-    "Porte Maillot": 5.5
-   },
-   "ratio_marche": 0.236,
-   "prix_m2": 8.9,
-   "note_detail": {
-    "prix": 30,
-    "securite": 5,
-    "trajets": 11,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 4
-   },
-   "score": 15,
-   "tags": [
-    "suspect"
-   ],
-   "extrait": "Estimez gratuitement le prix de votre déménagement · 865 €/mois charges comprises · Appartement Colombes 1 pièce 19.97 m2 · 1 pièce · 19,97 m² · Agent Sarre-Centre-Les Vallées-La Garenne, Colombes (92700)",
-   "vu_le": "2026-11-24T02:38:54Z",
-   "prix_initial": 865.0
-  },
-  {
-   "cle": "bienici:nestenn-1-99939648154",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/nestenn-1-99939648154",
-   "titre": "Appartement Colombes 1 pièce 19.97 m2",
-   "prix": 865,
-   "surface": 19.97,
-   "pieces": 1,
-   "ville": "Colombes",
-   "code_postal": "92700",
-   "lat": 48.915307280358846,
-   "lon": 2.2474256659769933,
-   "rayon_flou_km": 0.05,
-   "photo": "https://media.immo-facile.com/office15/solvimo-courbevoie/catalog/images/pr_p/3/9/6/4/8/1/5/4/39648154a.jpg?DATEMAJ=30/07/2026-19:01:40",
-   "photos": [
-    "https://media.immo-facile.com/office15/solvimo-courbevoie/catalog/images/pr_p/3/9/6/4/8/1/5/4/39648154a.jpg?DATEMAJ=30/07/2026-19:01:40",
-    "https://media.immo-facile.com/office15/solvimo-courbevoie/catalog/images/pr_p/3/9/6/4/8/1/5/4/39648154b.jpg?DATEMAJ=30/07/2026-19:01:46",
-    "https://media.immo-facile.com/office15/solvimo-courbevoie/catalog/images/pr_p/3/9/6/4/8/1/5/4/39648154c.jpg?DATEMAJ=30/07/2026-19:01:50",
-    "https://media.immo-facile.com/office15/solvimo-courbevoie/catalog/images/pr_p/3/9/6/4/8/1/5/4/39648154d.jpg?DATEMAJ=30/07/2026-19:01:54"
-   ],
-   "charges": 120,
-   "meuble": true,
-   "etage": 4,
-   "annonceur": "agence",
-   "frais_agence": 302.15,
-   "date": "1970-01-01T00:00:00.000Z",
-   "insee": "92025",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 2,
-    "taux": 5.1,
-    "rang": 181,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92025"
-   },
-   "gare": "Les Vallées",
-   "lignes": [
-    "L"
-   ],
-   "gare_lat": 48.91364,
-   "gare_lon": 2.25733,
-   "distance_km": 0.747,
-   "minutes": 12,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 6.3,
-    "Porte Maillot": 4.8
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.145,
-   "prix_m2": 43.3,
-   "note_detail": {
-    "prix": 6,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 3,
-    "surface": 1,
-    "bonus": 4
-   },
-   "score": 32,
-   "tags": [],
-   "extrait": "Quartier Wiener - Garamont; Au 4ème étage (sans ascenseur), studio meublé de 19.97 m2 comprenant une entrée, une pièce principale avec canapé lit convertible Poltronesofa, une cuisine aménagée équipée (hotte, plaque de cuisson, four, machine à laver lavante-séchante) , une salle …",
-   "vu_le": "2026-11-23T15:51:17Z",
-   "prix_initial": 865
-  },
-  {
-   "cle": "mail:c1c3727e244301e9",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r460400265?a=63674132",
-   "titre": "Location appartement · Asnières-sur-Seine (92600) · 850 € / mois · 1 pièces · 25 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/65/19/65191f4eb9aa5abff1589a2a55f18820/6-p5.jpg",
-   "prix": 850.0,
-   "surface": 25.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "ratio_marche": 0.85,
-   "prix_m2": 34.0,
-   "note_detail": {
-    "prix": 24,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 5,
-    "bonus": 3
-   },
-   "score": 64,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-23T15:51:17Z",
-   "prix_initial": 850.0
-  },
-  {
-   "cle": "mail:e43ebb7264e92f59",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r456101122?a=63674132",
-   "titre": "Location appartement · Courbevoie (92400) · 780 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/31/76/3176732fec410b107ac338faedced877/3-p5.jpg",
-   "prix": 780.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "92400",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Courbevoie",
-   "insee": "92026",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.7,
-    "rang": 140,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92026"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 4.8,
-    "Porte Maillot": 2.9
-   },
-   "ratio_marche": 1.057,
-   "prix_m2": 43.3,
-   "note_detail": {
-    "prix": 12,
-    "securite": 10,
-    "trajets": 16,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 7
-   },
-   "score": 55,
-   "tags": [],
-   "vu_le": "2026-11-23T15:51:17Z",
-   "prix_initial": 780.0
-  },
-  {
-   "cle": "mail:73fe6ada42730499",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466201968?a=63674120",
-   "titre": "Location appartement · Paris 16e · 770 € / mois · 1 pièces · 23 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://static.pap.fr/photos/G62/G62A1968.thumb.jpg",
-   "prix": 770.0,
-   "surface": 23.0,
-   "pieces": 1,
-   "annonceur": "particulier",
-   "coup_de_coeur": true,
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 11.7,
-    "rang": 276,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75056"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 9.0,
-    "Porte Maillot": 5.2
-   },
-   "ratio_marche": 0.764,
-   "prix_m2": 33.5,
-   "note_detail": {
-    "prix": 29,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 10,
-    "surface": 4,
-    "bonus": 7
-   },
-   "score": 60,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-23T15:51:17Z",
-   "prix_initial": 770.0
-  },
-  {
-   "cle": "mail:a30bbf113447c122",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r422101705?a=63674132",
-   "titre": "Location appartement · Asnières-sur-Seine (92600) · 790 € / mois · 1 pièces · 25 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/60/70/6070924b4f5e3e2bcd450e9f1bbeb307/6-p5.jpg",
-   "prix": 790.0,
-   "surface": 25.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "tags": [
-    "baisse",
-    "bonne_affaire"
-   ],
-   "baisse_le": "2026-12-13T03:18:26Z",
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "ratio_marche": 0.79,
-   "prix_m2": 31.6,
-   "note_detail": {
-    "prix": 28,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 5,
-    "bonus": 3
-   },
-   "score": 67,
-   "vu_le": "2026-11-22T20:24:00Z",
-   "prix_initial": 850.0
-  },
-  {
-   "cle": "mail:66eedf60d7f2c068",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r444300540?a=63674132",
-   "titre": "Location appartement · Bois-Colombes (92270) · 890 € / mois · 1 pièces · 26 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/e9/82/e9822bc729dfda08a2927689842db515/e-p5.jpg",
-   "prix": 890.0,
-   "surface": 26.0,
-   "pieces": 1,
-   "code_postal": "92270",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Bois-Colombes",
-   "insee": "92009",
-   "securite": {
-    "niveau": 4,
-    "taux": 2.9,
-    "rang": 112,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92009"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 6.9,
-    "Porte Maillot": 4.2
-   },
-   "ratio_marche": 0.864,
-   "prix_m2": 34.2,
-   "note_detail": {
-    "prix": 23,
-    "securite": 15,
-    "trajets": 13,
-    "gare": 10,
-    "surface": 6,
-    "bonus": 3
-   },
-   "score": 70,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-22T20:24:00Z",
-   "prix_initial": 890.0
   }
  ]
 }
