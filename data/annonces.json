@@ -1,6 +1,75 @@
 {
- "maj": "2026-12-17T02:56:05Z",
+ "maj": "2026-12-17T11:34:21Z",
  "annonces": [
+  {
+   "cle": "bienici:laforet-immo-facile-53073812",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53073812",
+   "titre": "Appartement type studio de 19.30m2 - Rue de la Procession 75015 Paris",
+   "prix": 810,
+   "surface": 19.3,
+   "pieces": 1,
+   "ville": "Paris 15e",
+   "code_postal": "75015",
+   "lat": 48.83549258806266,
+   "lon": 2.310618580703139,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/1/2/53073812a.jpg?DATEMAJ=17/12/2026-09:58:48",
+   "photos": [
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/1/2/53073812a.jpg?DATEMAJ=17/12/2026-09:58:48",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/1/2/53073812b.jpg?DATEMAJ=17/12/2026-09:58:48",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/1/2/53073812c.jpg?DATEMAJ=17/12/2026-09:58:48",
+    "https://media.immo-facile.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/1/2/53073812d.jpg?DATEMAJ=17/12/2026-09:58:48"
+   ],
+   "charges": 25,
+   "meuble": true,
+   "etage": 1,
+   "annonceur": "agence",
+   "frais_agence": 292.01,
+   "date": "2026-12-17T10:07:56.687Z",
+   "coup_de_coeur": true,
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.6,
+    "rang": 241,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75115"
+   },
+   "gare": "Plaisance",
+   "lignes": [
+    "M13"
+   ],
+   "gare_lat": 48.83183,
+   "gare_lon": 2.31412,
+   "distance_km": 0.481,
+   "minutes": 8,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 6.9,
+    "Porte Maillot": 5.2
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.062,
+   "prix_m2": 42.0,
+   "note_detail": {
+    "prix": 11,
+    "securite": 0,
+    "trajets": 12,
+    "gare": 13,
+    "surface": 1,
+    "bonus": 4
+   },
+   "score": 41,
+   "tags": [],
+   "extrait": "GARE MONTPARNASSE<br>Location meublé<br>Appartement de type studio de 19.30m2, dans un immeuble sécurisé donnant sur cours.<br>L'appartement se trouve au 1er étage et se compose, d'une pièce de vie, d'une cuisine aménagée et équipée, d'une salle d'eau avec wc.<br>LIBRE DES MAINTE…",
+   "vu_le": "2026-12-17T11:34:19Z",
+   "prix_initial": 810
+  },
   {
    "cle": "bienici:hektor-fadeuxi11-98",
    "source": "Bien'ici",
@@ -2595,7 +2664,7 @@
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/gedeon-34187642",
    "titre": "Studio meublé de 27 m² refait à neuf, Bois-Colombes",
-   "prix": 900,
+   "prix": 850,
    "surface": 27,
    "pieces": 1,
    "ville": "Bois-Colombes",
@@ -2634,6 +2703,11 @@
    "distance_km": 0.292,
    "minutes": 5,
    "position_approx": false,
+   "tags": [
+    "baisse",
+    "bonne_affaire"
+   ],
+   "baisse_le": "2026-12-17T11:33:27Z",
    "distances": {
     "SKEMA": 5.8,
     "Porte Maillot": 3.2
@@ -2642,20 +2716,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.843,
-   "prix_m2": 33.3,
+   "ratio_marche": 0.797,
+   "prix_m2": 31.5,
    "note_detail": {
-    "prix": 24,
+    "prix": 27,
     "securite": 15,
     "trajets": 15,
     "gare": 17,
     "surface": 6,
     "bonus": 0
    },
-   "score": 78,
-   "tags": [
-    "bonne_affaire"
-   ],
+   "score": 81,
    "extrait": "Au 1er étage sur 4, d'un immeuble de 1900, nous vous proposons ce studio meublé de 27 m² entièrement rénové en 2023. Il comprend une entrée avec rangements, une pièce de vie lumineuse avec un coin nuit séparé par une verrière, une cuisine ouverte avec bar, et une salle d'eau avec…",
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 900
