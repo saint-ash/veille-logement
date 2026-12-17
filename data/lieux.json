@@ -90,5 +90,13 @@
  "centre2:92500:rueil-malmaison": [
   48.874531,
   2.180455
+ ],
+ "centre2:92210:saint-cloud": [
+  48.850588,
+  2.211247
+ ],
+ "centre2:92700:la garenne-colombes": [
+  48.907164,
+  2.244406
  ]
 }

@@ -1,6 +1,175 @@
 {
- "maj": "2026-12-17T11:34:21Z",
+ "maj": "2026-12-17T17:22:17Z",
  "annonces": [
+  {
+   "cle": "mail:6646c368c784686a",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHbUuvaxkud-ozwZOhkacT2PmzJrHb1c90XjzSYb26wqHGZ5DSnVQbah2Ulow8pHoxChFz9vgG8bfR_wE4pKRCRQqqjRWxFfjx9bB-Lp6RcSfdnQ",
+   "titre": "880 €/mois charges comprises · Appartement Asnières-sur-seine 1 pièce(s) 32.23 m2... · 1 pièce · 32,23 m² · Bac-Bécon-Flachat-Gare, Asnières-sur-Seine",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 880.0,
+   "surface": 23.0,
+   "pieces": 1,
+   "code_postal": "92600",
+   "meuble": null,
+   "ville": "Asnières-sur-Seine",
+   "insee": "92004",
+   "securite": {
+    "niveau": 3,
+    "taux": 4.8,
+    "rang": 171,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92004"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.1,
+    "Porte Maillot": 4.4
+   },
+   "ratio_marche": 0.957,
+   "prix_m2": 38.3,
+   "note_detail": {
+    "prix": 18,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 10,
+    "surface": 4,
+    "bonus": 0
+   },
+   "score": 53,
+   "tags": [],
+   "extrait": "880 €/mois charges comprises · Appartement Asnières-sur-seine 1 pièce(s) 32.23 m2... · 1 pièce · 32,23 m² · Bac-Bécon-Flachat-Gare, Asnières-sur-Seine (92600)",
+   "vu_le": "2026-12-17T17:22:15Z",
+   "prix_initial": 880.0
+  },
+  {
+   "cle": "mail:3af4e9a67872c1ec",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHc1jkEbSn8kdBxSWLELLik6ERZS1qC4GF9DTjsCzhgkpb9vse02h7z9g9l4fVl0hyWEMF55sGBMOWJtpJbNNCU0bHbNd2YYV_y3Bg-WVXOA",
+   "titre": "Vous souhaitez investir dans l'immobilier locatif ? · 830 €/mois charges comprises · RUEIL MALMAISON / CENTRE VILLE - STUDIO - 18 m2 - ... · 1 pièce ·",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 830.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "92500",
+   "meuble": null,
+   "ville": "Rueil-Malmaison",
+   "insee": "92063",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.3,
+    "rang": 124,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92063"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 3.6,
+    "Porte Maillot": 7.5
+   },
+   "ratio_marche": 1.167,
+   "prix_m2": 46.1,
+   "note_detail": {
+    "prix": 5,
+    "securite": 10,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 0
+   },
+   "score": 38,
+   "tags": [],
+   "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 830 €/mois charges comprises · RUEIL MALMAISON / CENTRE VILLE - STUDIO - 18 m2 - ... · 1 pièce · 18 m² · Centre Ville, Rueil-Malmaison (92500)",
+   "vu_le": "2026-12-17T17:22:15Z",
+   "prix_initial": 830.0
+  },
+  {
+   "cle": "mail:8faaf06c3615c8e1",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r443000050?a=63674132",
+   "titre": "Location appartement · Saint-Cloud (92210) · 680 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/2d/30/2d3040e2a6357655e080434a5db3614c/2-p5.jpg",
+   "prix": 680.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "92210",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Saint-Cloud",
+   "insee": "92064",
+   "securite": {
+    "niveau": 3,
+    "taux": 4.6,
+    "rang": 165,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92064"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 1.5,
+    "Porte Maillot": 6.1
+   },
+   "ratio_marche": 0.956,
+   "prix_m2": 37.8,
+   "note_detail": {
+    "prix": 18,
+    "securite": 10,
+    "trajets": 16,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 3
+   },
+   "score": 57,
+   "tags": [],
+   "vu_le": "2026-12-17T17:22:15Z",
+   "prix_initial": 680.0
+  },
+  {
+   "cle": "mail:9f1a2da5bf637629",
+   "source": "seloger.com",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHsIaz_K6qpaLFH5CYEa0YOfBo7zZuukUJWk9rPPr6n4QgsEkcsEaFwmtsplXy6qtJFQxyp5afhqskk92UirFVlNTVUJ4gdt-VliOp3atlafN_8g",
+   "titre": "Estimez gratuitement le prix de votre déménagement · 895 €/mois charges comprises · Appartement 2 pièces gare de la Garenne-Colombes · 2 pièces · 25 m",
+   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
+   "prix": 895.0,
+   "surface": 25.0,
+   "pieces": 2,
+   "code_postal": "92700",
+   "meuble": null,
+   "ville": "La Garenne-Colombes",
+   "insee": "92035",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 3,
+    "taux": 3.4,
+    "rang": 129,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92035"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 5.4,
+    "Porte Maillot": 4.2
+   },
+   "ratio_marche": 1.193,
+   "prix_m2": 35.8,
+   "note_detail": {
+    "prix": 3,
+    "securite": 10,
+    "trajets": 14,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 4
+   },
+   "score": 42,
+   "tags": [],
+   "extrait": "Estimez gratuitement le prix de votre déménagement · 895 €/mois charges comprises · Appartement 2 pièces gare de la Garenne-Colombes · 2 pièces · 25 m² · Petit Colombes-Charles de Gaulle, Colombes (92700)",
+   "vu_le": "2026-12-17T17:22:15Z",
+   "prix_initial": 895.0
+  },
   {
    "cle": "bienici:laforet-immo-facile-53073812",
    "source": "Bien'ici",
@@ -1072,17 +1241,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.04,
+   "ratio_marche": 1.083,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 13,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 47,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -1183,17 +1352,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.8,
+   "ratio_marche": 0.833,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 27,
+    "prix": 25,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 68,
+   "score": 66,
    "tags": [
     "bonne_affaire"
    ],
@@ -1694,17 +1863,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.04,
+   "ratio_marche": 1.083,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 13,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 47,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 780.0
@@ -1736,17 +1905,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.96,
+   "ratio_marche": 1.0,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 15,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 53,
+   "score": 50,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 760.0
@@ -2378,17 +2547,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.106,
    "prix_m2": 44.2,
    "note_detail": {
-    "prix": 11,
+    "prix": 9,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 47,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 885.0
@@ -3396,350 +3565,6 @@
    "tags": [],
    "vu_le": "2026-11-27T14:54:10Z",
    "prix_initial": 889.0
-  },
-  {
-   "cle": "bienici:immo-facile-61794738",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/immo-facile-61794738",
-   "titre": "Appartement Nanterre 2 pièce(s) 27 m2",
-   "prix": 766,
-   "surface": 27,
-   "pieces": 2,
-   "ville": "Nanterre",
-   "code_postal": "92000",
-   "lat": 48.89522271760549,
-   "lon": 2.1966985934190686,
-   "rayon_flou_km": 0.05,
-   "photo": "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/4/7/3/8/61794738a.jpg?DATEMAJ=25/11/2026-17:56:57",
-   "photos": [
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/4/7/3/8/61794738a.jpg?DATEMAJ=25/11/2026-17:56:57",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/4/7/3/8/61794738b.jpg?DATEMAJ=25/11/2026-17:56:57",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/4/7/3/8/61794738c.jpg?DATEMAJ=25/11/2026-17:56:58",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/4/7/3/8/61794738d.jpg?DATEMAJ=25/11/2026-17:56:59"
-   ],
-   "charges": 36,
-   "meuble": true,
-   "etage": 2,
-   "annonceur": "agence",
-   "frais_agence": 405,
-   "date": "2026-11-26T06:52:23.101Z",
-   "insee": "92050",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.1,
-    "rang": 228,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92050"
-   },
-   "gare": "Nanterre-Ville",
-   "lignes": [
-    "A"
-   ],
-   "gare_lat": 48.89513,
-   "gare_lon": 2.19536,
-   "distance_km": 0.098,
-   "minutes": 2,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.3,
-    "Porte Maillot": 6.6
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 0.946,
-   "prix_m2": 28.4,
-   "note_detail": {
-    "prix": 18,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 20,
-    "surface": 0,
-    "bonus": 0
-   },
-   "score": 56,
-   "tags": [],
-   "extrait": "RUE MAURICE THOREZ, au pied du RER A de Nanterre Ville. UN APPARTEMENT COMPOSÉ DE : 1 entrée, 1 séjour, une cuisine aménagée et équipée (2 meubles bas, 2 meubles hauts, 1 plaque 4 feux vitro, 1 hotte, possibilité 1 machine à laver), 1 salle d'eau avec WC, douche, paroi de douche,…",
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 766
-  },
-  {
-   "cle": "bienici:immo-facile-61795968",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/immo-facile-61795968",
-   "titre": "Appartement Nanterre 1 pièce(s) 24.02 m2",
-   "prix": 778,
-   "surface": 24.02,
-   "pieces": 1,
-   "ville": "Nanterre",
-   "code_postal": "92000",
-   "lat": 48.8946035452406,
-   "lon": 2.1957595287763794,
-   "rayon_flou_km": 0.05,
-   "photo": "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/5/9/6/8/61795968a.jpg?DATEMAJ=26/11/2026-07:20:01",
-   "photos": [
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/5/9/6/8/61795968a.jpg?DATEMAJ=26/11/2026-07:20:01",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/5/9/6/8/61795968b.jpg?DATEMAJ=26/11/2026-07:20:01",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/5/9/6/8/61795968c.jpg?DATEMAJ=26/11/2026-07:20:02",
-    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/7/9/5/9/6/8/61795968d.jpg?DATEMAJ=26/11/2026-07:20:03"
-   ],
-   "charges": 38,
-   "meuble": true,
-   "etage": 4,
-   "annonceur": "agence",
-   "frais_agence": 360.3,
-   "date": "2026-11-26T06:52:23.101Z",
-   "insee": "92050",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.1,
-    "rang": 228,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92050"
-   },
-   "gare": "Nanterre-Ville",
-   "lignes": [
-    "A"
-   ],
-   "gare_lat": 48.89513,
-   "gare_lon": 2.19536,
-   "distance_km": 0.065,
-   "minutes": 1,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.3,
-    "Porte Maillot": 6.6
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.176,
-   "prix_m2": 32.4,
-   "note_detail": {
-    "prix": 4,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 20,
-    "surface": 4,
-    "bonus": 0
-   },
-   "score": 47,
-   "tags": [],
-   "extrait": "RUE MAURICE THOREZ, au pied du RER A de Nanterre Ville. Au 4e et dernier étage, UN APPARTEMENT COMPOSÉ DE : une pièce principale lumineuse sous combles avec poutres apparentes et coin cuisine (plaque vitro 2 feux, hotte, évier, plan de travail, placards hauts et bas), un bureau (…",
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 778
-  },
-  {
-   "cle": "bienici:century-21-202_1113_30063",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/century-21-202_1113_30063",
-   "titre": "T1 Colombes",
-   "prix": 739,
-   "surface": 24.59,
-   "pieces": 1,
-   "ville": "Colombes",
-   "code_postal": "92700",
-   "lat": 48.9246768591367,
-   "lon": 2.268331420016702,
-   "rayon_flou_km": 0.05,
-   "photo": "https://images.century21.fr/202/1113/c21_202_1113_30063_1_BFB831F2-0422-43C4-8010-295D2B9DA366.jpg",
-   "photos": [
-    "https://images.century21.fr/202/1113/c21_202_1113_30063_1_BFB831F2-0422-43C4-8010-295D2B9DA366.jpg",
-    "https://images.century21.fr/202/1113/c21_202_1113_30063_1_19294216-913D-4899-8AD5-323ED979E703.jpg",
-    "https://images.century21.fr/202/1113/c21_202_1113_30063_1_B1C5A9D1-95A5-4B09-A543-1FE8291AFF1F.jpg",
-    "https://images.century21.fr/202/1113/c21_202_1113_30063_1_D3DEB4BA-BE9C-4464-AE58-72A25E1D2E82.jpg"
-   ],
-   "charges": 40,
-   "meuble": true,
-   "etage": 4,
-   "annonceur": "agence",
-   "frais_agence": 319.67,
-   "date": "1970-01-01T00:00:00.000Z",
-   "insee": "92025",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 2,
-    "taux": 5.1,
-    "rang": 181,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92025"
-   },
-   "gare": "Colombes",
-   "lignes": [
-    "J"
-   ],
-   "gare_lat": 48.92392,
-   "gare_lon": 2.25935,
-   "distance_km": 0.662,
-   "minutes": 11,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 7.8,
-    "Porte Maillot": 5.2
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 0.76,
-   "prix_m2": 30.1,
-   "note_detail": {
-    "prix": 29,
-    "securite": 5,
-    "trajets": 11,
-    "gare": 6,
-    "surface": 5,
-    "bonus": 4
-   },
-   "score": 60,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "extrait": "Century 21 Halesia Immobilier- Colombes rue Tilly- limite Bois Colombes, sympathique studio meublé lumineux et refait à neuf, vaste cuisine avec possibilité d'y installer une table. Cet appartement est proche de la gare de Colombes et vous offre double vitrage et de nombreux rang…",
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 739
-  },
-  {
-   "cle": "mail:3f3056144468f090",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFbiyV1tfBZFq2Va-xKOjUy3S4oMbtKVz4cYokUOrmXIOdEsnzOwla447JgUMZfIEW21vW5L7qrImqjX6ADhvo-ZMmTU6QVQbTY-zLrgBC4LXE",
-   "titre": "848 €/mois hors charges · Résidence à Clamart : Maison de 201m2 · 1 pièce · 201 m² · Jardin Parisien, Clamart (92140)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
-   "prix": 848.0,
-   "surface": 201.0,
-   "pieces": 1,
-   "code_postal": "92140",
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 11.7,
-    "rang": 276,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75056"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 9.0,
-    "Porte Maillot": 5.2
-   },
-   "ratio_marche": 0.095,
-   "prix_m2": 4.2,
-   "note_detail": {
-    "prix": 30,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 0
-   },
-   "score": 15,
-   "tags": [
-    "suspect"
-   ],
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 848.0
-  },
-  {
-   "cle": "mail:996ca74fc19ee7af",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466300860?a=63674132",
-   "titre": "Location appartement · Neuilly-sur-Seine (92200) · 554 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/13/b6/13b648c1d4a39526c323e06ec3b93874/1-p5.jpg",
-   "prix": 554.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "92200",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Neuilly-sur-Seine",
-   "insee": "92051",
-   "securite": {
-    "niveau": 4,
-    "taux": 3.0,
-    "rang": 114,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92051"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 4.1,
-    "Porte Maillot": 1.5
-   },
-   "ratio_marche": 0.779,
-   "prix_m2": 30.8,
-   "note_detail": {
-    "prix": 28,
-    "securite": 15,
-    "trajets": 18,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 3
-   },
-   "score": 75,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 554.0
-  },
-  {
-   "cle": "mail:0da762e5c704d09d",
-   "source": "LocService (92)",
-   "url": "https://www.locservice.fr/hauts-de-seine-92/location-studio-asnieres-sur-seine/2639103",
-   "titre": "Appartement T1 meublé à louer · Asnières-sur-Seine (92600) · 33 m² · 900 € / mois · Bel appartement rénové de 33m2 carrez, lumineux et calme, avec une",
-   "prix": 900.0,
-   "surface": 33.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "meuble_requis": true,
-   "annonceur": "particulier",
-   "meuble": true,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "tags": [
-    "baisse",
-    "bonne_affaire"
-   ],
-   "baisse_le": "2026-11-26T14:57:20Z",
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "ratio_marche": 0.655,
-   "prix_m2": 27.3,
-   "note_detail": {
-    "prix": 30,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 3
-   },
-   "score": 74,
-   "extrait": "Appartement T1 meublé à louer · Asnières-sur-Seine (92600) · 33 m² · 900 € / mois · Bel appartement rénové de 33m2 carrez, lumineux et calme, avec une belle hauteur sous plafond de 3,20m. Il",
-   "vu_le": "2026-11-26T14:59:29Z",
-   "prix_initial": 900.0,
-   "aussi_sur": [
-    "Lesiteimmo (92)"
-   ]
   }
  ]
 }
