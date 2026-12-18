@@ -1,6 +1,76 @@
 {
- "maj": "2026-12-18T11:07:14Z",
+ "maj": "2026-12-18T16:46:38Z",
  "annonces": [
+  {
+   "cle": "bienici:immo-facile-61878364",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/immo-facile-61878364",
+   "titre": "PUTEAUX PROCHE PONT-  2 pièces 27.73 m2",
+   "prix": 883,
+   "surface": 27.73,
+   "pieces": 2,
+   "ville": "Puteaux",
+   "code_postal": "92800",
+   "lat": 48.87908983350864,
+   "lon": 2.2405141721077166,
+   "rayon_flou_km": 0.05,
+   "photo": "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/8/7/8/3/6/4/61878364b.jpg?DATEMAJ=16/12/2026-16:55:31",
+   "photos": [
+    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/8/7/8/3/6/4/61878364b.jpg?DATEMAJ=16/12/2026-16:55:31",
+    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/8/7/8/3/6/4/61878364c.jpg?DATEMAJ=16/12/2026-16:55:31",
+    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/8/7/8/3/6/4/61878364d.jpg?DATEMAJ=16/12/2026-16:55:31",
+    "https://media.immo-facile.com/office24/agence_2112271418/catalog/images/pr_p/6/1/8/7/8/3/6/4/61878364e.jpg?DATEMAJ=16/12/2026-16:55:31"
+   ],
+   "charges": 61,
+   "meuble": true,
+   "etage": 1,
+   "annonceur": "agence",
+   "frais_agence": 415.95,
+   "date": "2026-12-18T15:44:06.124Z",
+   "insee": "92062",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 1,
+    "taux": 10.8,
+    "rang": 271,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92062"
+   },
+   "gare": "Puteaux",
+   "lignes": [
+    "L",
+    "U"
+   ],
+   "gare_lat": 48.88338,
+   "gare_lon": 2.23369,
+   "distance_km": 0.69,
+   "minutes": 11,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 2.4,
+    "Porte Maillot": 3.1
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.061,
+   "prix_m2": 31.8,
+   "note_detail": {
+    "prix": 11,
+    "securite": 0,
+    "trajets": 18,
+    "gare": 5,
+    "surface": 0,
+    "bonus": 4
+   },
+   "score": 39,
+   "tags": [],
+   "extrait": "PUTEAUX RUE PITOIS-  Découvrez cet appartement 2 pièces de 27,73 m², au 1er étage (sans ascenseur) au sein d'un petit immeuble situé au calme.<br>Il se compose d'un séjour, d'une cuisine aménagée avec meubles de rangement, évier et plaques de cuisson, d'une chambre séparée ainsi …",
+   "vu_le": "2026-12-18T16:46:37Z",
+   "prix_initial": 883
+  },
   {
    "cle": "bienici:ag783893-567899261",
    "source": "Bien'ici",
@@ -3393,295 +3463,6 @@
    "tags": [],
    "vu_le": "2026-11-27T23:06:55Z",
    "prix_initial": 900.0
-  },
-  {
-   "cle": "bienici:ag752345-563135060",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag752345-563135060",
-   "titre": "Clichy",
-   "prix": 849,
-   "surface": 19,
-   "pieces": 1,
-   "ville": "Clichy",
-   "code_postal": "92110",
-   "lat": 48.90451331492996,
-   "lon": 2.3044167345819253,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/752345/563135060/photos/1.jpg?INSOON_EB_5512801818_20261127113114",
-   "photos": [
-    "https://photos.ubiflow.net/752345/563135060/photos/1.jpg?INSOON_EB_5512801818_20261127113114",
-    "https://photos.ubiflow.net/752345/563135060/photos/2.jpg?INSOON_EB_5512801818_20261127113114",
-    "https://photos.ubiflow.net/752345/563135060/photos/3.jpg?INSOON_EB_5512801818_20261127113114",
-    "https://photos.ubiflow.net/752345/563135060/photos/4.jpg?INSOON_EB_5512801818_20261127113114"
-   ],
-   "charges": 100,
-   "meuble": true,
-   "etage": 4,
-   "annonceur": "agence",
-   "frais_agence": 286,
-   "date": "2026-11-27T11:43:13.512Z",
-   "insee": "92024",
-   "securite": {
-    "niveau": 2,
-    "taux": 5.3,
-    "rang": 187,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92024"
-   },
-   "gare": "Mairie de Clichy",
-   "lignes": [
-    "M13"
-   ],
-   "gare_lat": 48.90323,
-   "gare_lon": 2.30601,
-   "distance_km": 0.184,
-   "minutes": 3,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 7.6,
-    "Porte Maillot": 3.2
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.227,
-   "prix_m2": 44.7,
-   "note_detail": {
-    "prix": 1,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 19,
-    "surface": 1,
-    "bonus": 0
-   },
-   "score": 39,
-   "tags": [],
-   "extrait": "Logement Manda ! Visitez et déposez votre dossier uniquement sur notre plateforme  ! Nous ne vous enverrons jamais le bail ou le RIB par mail - tout est sécurisé sur notre plateforme.\n\n L'agence Manda vous propose ce joli studio meublé entièrement refait à neuf, situé à Clichy.\n\n…",
-   "vu_le": "2026-11-27T14:54:10Z",
-   "prix_initial": 849
-  },
-  {
-   "cle": "bienici:ag923443-562961651",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag923443-562961651",
-   "titre": "Studio meublé - 35m² - Nanterre 92000",
-   "prix": 850,
-   "surface": 35,
-   "pieces": 1,
-   "ville": "Nanterre",
-   "code_postal": "92000",
-   "lat": 48.89845426785629,
-   "lon": 2.2022321290804783,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/923443/562961651/photos/1.jpg?INSOON_EB_5512801818_20261126170706",
-   "photos": [
-    "https://photos.ubiflow.net/923443/562961651/photos/1.jpg?INSOON_EB_5512801818_20261126170706",
-    "https://photos.ubiflow.net/923443/562961651/photos/2.jpg?INSOON_EB_5512801818_20261126170706",
-    "https://photos.ubiflow.net/923443/562961651/photos/3.jpg?INSOON_EB_5512801818_20261126170706",
-    "https://photos.ubiflow.net/923443/562961651/photos/4.jpg?INSOON_EB_5512801818_20261126170706"
-   ],
-   "charges": 90,
-   "meuble": true,
-   "etage": 3,
-   "annonceur": "agence",
-   "frais_agence": 530.6,
-   "date": "2026-11-26T16:38:29.359Z",
-   "insee": "92050",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.1,
-    "rang": 228,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92050"
-   },
-   "gare": "Nanterre-Ville",
-   "lignes": [
-    "A"
-   ],
-   "gare_lat": 48.89513,
-   "gare_lon": 2.19536,
-   "distance_km": 0.624,
-   "minutes": 10,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.5,
-    "Porte Maillot": 6.3
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 0.944,
-   "prix_m2": 24.3,
-   "note_detail": {
-    "prix": 18,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 8,
-    "surface": 10,
-    "bonus": 0
-   },
-   "score": 54,
-   "tags": [],
-   "extrait": "Grand studio de 35m² à 10 min à pied de la gare RER A de Nanterre-Ville et à proximité de toutes les commodités.\n\nSitué au sein d'une résidence récente, calme et sécurisé. Studio meublé qui se compose d'une entrée donnant sur une grande pièce de vie avec coin cuisine, d'une salle…",
-   "vu_le": "2026-11-27T14:54:10Z",
-   "prix_initial": 850
-  },
-  {
-   "cle": "bienici:citya-immobilier-5049-GES55510142-156",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/citya-immobilier-5049-GES55510142-156",
-   "titre": "T1 Paris 15e",
-   "prix": 885.11,
-   "surface": 22.94,
-   "pieces": 1,
-   "ville": "Paris 15e",
-   "code_postal": "75015",
-   "lat": 48.84838,
-   "lon": 2.2892758,
-   "rayon_flou_km": 0.0,
-   "photo": "http://box.ics.fr/cit_CITYA_URBANIAPARIS_tic/location/photo/filigrane-20230301_163104-4070903149622235976.jpg",
-   "photos": [
-    "http://box.ics.fr/cit_CITYA_URBANIAPARIS_tic/location/photo/filigrane-20230301_163104-4070903149622235976.jpg",
-    "http://box.ics.fr/cit_CITYA_URBANIAPARIS_tic/location/photo/filigrane-20230301_163112-3437265948814885619.jpg",
-    "http://box.ics.fr/cit_CITYA_URBANIAPARIS_tic/location/photo/filigrane-20230301_163206-4282951797701056943.jpg",
-    "http://box.ics.fr/cit_CITYA_URBANIAPARIS_tic/location/photo/filigrane-20230301_163149-7619432231896390815.jpg"
-   ],
-   "charges": 40,
-   "meuble": true,
-   "etage": 2,
-   "annonceur": "agence",
-   "frais_agence": 347.08,
-   "date": "1970-01-01T00:00:00.000Z",
-   "coup_de_coeur": true,
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 7.6,
-    "rang": 241,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75115"
-   },
-   "gare": "Charles Michels",
-   "lignes": [
-    "M10"
-   ],
-   "gare_lat": 48.84653,
-   "gare_lon": 2.286,
-   "distance_km": 0.316,
-   "minutes": 5,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.9,
-    "Porte Maillot": 3.4
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 0.942,
-   "prix_m2": 38.6,
-   "note_detail": {
-    "prix": 18,
-    "securite": 0,
-    "trajets": 16,
-    "gare": 17,
-    "surface": 4,
-    "bonus": 4
-   },
-   "score": 59,
-   "tags": [],
-   "extrait": "À LOUER : Appartement T1 rue du théâtre 75015 - disponible à partir de début décembre\n\nCe bien immobilier d'une superficie de 22,94 m² se trouve au deuxième étage d'un immeuble avec ascenseur, offrant ainsi un accès facile et pratique.\n\nL'appartement est entièrement meublé. Il di…",
-   "vu_le": "2026-11-27T14:54:10Z",
-   "prix_initial": 885.11
-  },
-  {
-   "cle": "mail:06d237faea33f0bc",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r453500105?a=63674132",
-   "titre": "Location appartement · Colombes (92700) · 880 € / mois · 1 pièces · 21 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/45/9d/459d102f16d2c93851e36736399e5936/4-p5.jpg",
-   "prix": 880.0,
-   "surface": 21.0,
-   "pieces": 1,
-   "code_postal": "92700",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Colombes",
-   "insee": "92025",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 2,
-    "taux": 5.1,
-    "rang": 181,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92025"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 7.1,
-    "Porte Maillot": 5.5
-   },
-   "ratio_marche": 1.023,
-   "prix_m2": 41.9,
-   "note_detail": {
-    "prix": 14,
-    "securite": 5,
-    "trajets": 11,
-    "gare": 10,
-    "surface": 2,
-    "bonus": 7
-   },
-   "score": 49,
-   "tags": [],
-   "vu_le": "2026-11-27T14:54:10Z",
-   "prix_initial": 880.0
-  },
-  {
-   "cle": "mail:25b81791042e8b51",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466301034?a=63674120",
-   "titre": "Location appartement · Paris 14e · 889 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/7f/f5/7ff55aef7a53abec8d715427f780f979/7-p5.jpg",
-   "prix": 889.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 11.7,
-    "rang": 276,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75056"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 9.0,
-    "Porte Maillot": 5.2
-   },
-   "ratio_marche": 1.111,
-   "prix_m2": 49.4,
-   "note_detail": {
-    "prix": 8,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 3
-   },
-   "score": 31,
-   "tags": [],
-   "vu_le": "2026-11-27T14:54:10Z",
-   "prix_initial": 889.0
   }
  ]
 }
