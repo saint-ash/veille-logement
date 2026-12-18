@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T20:55:43Z",
+ "maj": "2026-12-18T23:59:27Z",
  "annonces": [
   {
    "cle": "bienici:immo-facile-52898075",
@@ -3536,50 +3536,6 @@
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
-  },
-  {
-   "cle": "mail:6abf56f5c7750560",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466200026?a=63674132",
-   "titre": "Location appartement · Nanterre (92000) · 900 € / mois · 1 pièces · 35 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/5e/82/5e82d15150fcd72c7231199792d96d0e/5-p5.jpg",
-   "prix": 900.0,
-   "surface": 35.0,
-   "pieces": 1,
-   "code_postal": "92000",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Nanterre",
-   "insee": "92050",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.1,
-    "rang": 228,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92050"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 4.5,
-    "Porte Maillot": 6.3
-   },
-   "ratio_marche": 0.643,
-   "prix_m2": 25.7,
-   "note_detail": {
-    "prix": 30,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 3
-   },
-   "score": 71,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-11-27T23:06:55Z",
-   "prix_initial": 900.0
   }
  ]
 }
