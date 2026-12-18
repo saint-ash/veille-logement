@@ -1,6 +1,79 @@
 {
- "maj": "2026-12-18T00:53:40Z",
+ "maj": "2026-12-18T11:07:14Z",
  "annonces": [
+  {
+   "cle": "bienici:ag783893-567899261",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag783893-567899261",
+   "titre": "Charmant studio 21m2 75014",
+   "prix": 871,
+   "surface": 21,
+   "pieces": 1,
+   "ville": "Paris 14e",
+   "code_postal": "75014",
+   "lat": 48.825081448155636,
+   "lon": 2.317640530742832,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/783893/567899261/photos/1.jpg?INSOON_EB_5512801818_20261218015136",
+   "photos": [
+    "https://photos.ubiflow.net/783893/567899261/photos/1.jpg?INSOON_EB_5512801818_20261218015136",
+    "https://photos.ubiflow.net/783893/567899261/photos/2.jpg?INSOON_EB_5512801818_20261218015136",
+    "https://photos.ubiflow.net/783893/567899261/photos/3.jpg?INSOON_EB_5512801818_20261218015136",
+    "https://photos.ubiflow.net/783893/567899261/photos/4.jpg?INSOON_EB_5512801818_20261218015136"
+   ],
+   "charges": 45,
+   "meuble": true,
+   "etage": 8,
+   "annonceur": "agence",
+   "frais_agence": 316,
+   "date": "2026-12-18T01:23:23.705Z",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 7.9,
+    "rang": 245,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75114"
+   },
+   "gare": "Porte d'Orléans",
+   "lignes": [
+    "M4"
+   ],
+   "gare_lat": 48.82341,
+   "gare_lon": 2.32558,
+   "distance_km": 0.61,
+   "minutes": 10,
+   "position_approx": false,
+   "aussi_sur": [
+    "seloger.com"
+   ],
+   "distances": {
+    "SKEMA": 7.9,
+    "Porte Maillot": 6.5
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.013,
+   "prix_m2": 41.5,
+   "note_detail": {
+    "prix": 14,
+    "securite": 3,
+    "trajets": 10,
+    "gare": 8,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 37,
+   "tags": [
+    "securise"
+   ],
+   "extrait": "Innove Immo vous propose ce  T1 élégant et fonctionnel, pensé pour votre quotidien.\n\nLumineux grâce à ses grandes fenêtres, ce T1 se compose d'une chambre, d'une cuisine équipée et d'une salle d'eau.\n\nL'immeuble est sécurisé par un interphone et un digicode. Les commerces, transp…",
+   "vu_le": "2026-12-18T11:07:13Z",
+   "prix_initial": 871
+  },
   {
    "cle": "mail:ec672ede2d16e46d",
    "source": "seloger.com",
@@ -111,7 +184,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.127,
+   "ratio_marche": 1.126,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 7,
@@ -154,7 +227,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.923,
+   "ratio_marche": 0.922,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 20,
@@ -265,10 +338,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.026,
+   "ratio_marche": 1.025,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -481,7 +554,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.007,
+   "ratio_marche": 1.006,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 15,
@@ -886,7 +959,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.898,
+   "ratio_marche": 0.897,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 21,
@@ -954,7 +1027,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.966,
+   "ratio_marche": 0.965,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 17,
@@ -1023,7 +1096,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.924,
+   "ratio_marche": 0.923,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 20,
@@ -1069,7 +1142,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.88,
+   "ratio_marche": 0.879,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 22,
@@ -1353,7 +1426,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.007,
+   "ratio_marche": 1.006,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 15,
@@ -1440,7 +1513,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.222,
+   "ratio_marche": 1.221,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 2,
@@ -1523,7 +1596,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.999,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 15,
@@ -1610,7 +1683,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.181,
+   "ratio_marche": 1.18,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 4,
@@ -1678,7 +1751,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.93,
+   "ratio_marche": 0.929,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 19,
@@ -1864,7 +1937,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.007,
+   "ratio_marche": 1.006,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 15,
@@ -2075,7 +2148,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.073,
+   "ratio_marche": 1.072,
    "prix_m2": 43.9,
    "note_detail": {
     "prix": 11,
@@ -2213,7 +2286,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.101,
+   "ratio_marche": 1.1,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 9,
@@ -2255,7 +2328,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.594,
+   "ratio_marche": 0.593,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -2437,7 +2510,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.884,
+   "ratio_marche": 0.883,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 22,
@@ -2506,7 +2579,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.93,
+   "ratio_marche": 0.929,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 19,
@@ -2743,7 +2816,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.028,
    "prix_m2": 42.1,
    "note_detail": {
     "prix": 13,
@@ -2929,7 +3002,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.77,
+   "ratio_marche": 0.769,
    "prix_m2": 31.5,
    "note_detail": {
     "prix": 29,
@@ -3053,7 +3126,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.966,
+   "ratio_marche": 0.965,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 17,
@@ -3264,10 +3337,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.209,
+   "ratio_marche": 1.207,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 2,
+    "prix": 3,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -3510,7 +3583,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.943,
+   "ratio_marche": 0.942,
    "prix_m2": 38.6,
    "note_detail": {
     "prix": 18,
@@ -3554,7 +3627,7 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 1.024,
+   "ratio_marche": 1.023,
    "prix_m2": 41.9,
    "note_detail": {
     "prix": 14,
