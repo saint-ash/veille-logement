@@ -1,6 +1,48 @@
 {
- "maj": "2026-12-18T23:59:27Z",
+ "maj": "2026-12-19T10:37:54Z",
  "annonces": [
+  {
+   "cle": "mail:67bd7bf66dcd9b34",
+   "source": "ImmoJeune",
+   "url": "https://www.immojeune.com/location-etudiant/paris-06-75/t2-meuble_4088592.html",
+   "titre": "T2 meublé · 31 m² - 781 € · CC · 75006 Paris 06 · PARTICULIER · T1BIS",
+   "prix": 781.0,
+   "surface": 31.0,
+   "pieces": 2,
+   "code_postal": "75006",
+   "meuble": true,
+   "ville": "Paris",
+   "insee": "75056",
+   "securite": {
+    "niveau": 1,
+    "taux": 10.9,
+    "rang": 273,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75106"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 7.9,
+    "Porte Maillot": 4.8
+   },
+   "ratio_marche": 0.791,
+   "prix_m2": 25.2,
+   "note_detail": {
+    "prix": 28,
+    "securite": 0,
+    "trajets": 11,
+    "gare": 16,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 56,
+   "tags": [
+    "bonne_affaire"
+   ],
+   "vu_le": "2026-12-19T10:37:54Z",
+   "prix_initial": 781.0
+  },
   {
    "cle": "bienici:immo-facile-52898075",
    "source": "Bien'ici",
@@ -54,7 +96,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.745,
+   "ratio_marche": 0.736,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -99,7 +141,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.566,
+   "ratio_marche": 0.56,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -170,17 +212,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.061,
+   "ratio_marche": 1.0,
    "prix_m2": 31.8,
    "note_detail": {
-    "prix": 11,
+    "prix": 15,
     "securite": 0,
     "trajets": 18,
     "gare": 5,
     "surface": 0,
     "bonus": 4
    },
-   "score": 39,
+   "score": 43,
    "tags": [],
    "extrait": "PUTEAUX RUE PITOIS-  Découvrez cet appartement 2 pièces de 27,73 m², au 1er étage (sans ascenseur) au sein d'un petit immeuble situé au calme.<br>Il se compose d'un séjour, d'une cuisine aménagée avec meubles de rangement, évier et plaques de cuisson, d'une chambre séparée ainsi …",
    "vu_le": "2026-12-18T16:46:37Z",
@@ -241,7 +283,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.037,
+   "ratio_marche": 1.025,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -251,7 +293,7 @@
     "surface": 2,
     "bonus": 0
    },
-   "score": 36,
+   "score": 37,
    "tags": [
     "securise"
    ],
@@ -369,17 +411,17 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.153,
+   "ratio_marche": 1.14,
    "prix_m2": 46.1,
    "note_detail": {
-    "prix": 6,
+    "prix": 7,
     "securite": 10,
     "trajets": 13,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 830 €/mois charges comprises · RUEIL MALMAISON / CENTRE VILLE - STUDIO - 18 m2 - ... · 1 pièce · 18 m² · Centre Ville, Rueil-Malmaison (92500)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -412,10 +454,10 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.944,
+   "ratio_marche": 0.934,
    "prix_m2": 37.8,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
@@ -454,17 +496,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.193,
+   "ratio_marche": 1.124,
    "prix_m2": 35.8,
    "note_detail": {
-    "prix": 3,
+    "prix": 8,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 0,
     "bonus": 4
    },
-   "score": 42,
+   "score": 46,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 895 €/mois charges comprises · Appartement 2 pièces gare de la Garenne-Colombes · 2 pièces · 25 m² · Petit Colombes-Charles de Gaulle, Colombes (92700)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -523,10 +565,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.037,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -739,17 +781,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.018,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 60,
+   "score": 61,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-16T01:40:26Z",
@@ -1076,17 +1118,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.175,
+   "ratio_marche": 1.107,
    "prix_m2": 35.2,
    "note_detail": {
-    "prix": 5,
+    "prix": 9,
     "securite": 15,
     "trajets": 12,
     "gare": 7,
     "surface": 0,
     "bonus": 0
    },
-   "score": 39,
+   "score": 43,
    "tags": [],
    "extrait": "À LOUER : En Meublé Appartement de type T2 situé à Bois-Colombes, dans le département des Hauts-de-Seine (92270). Ce bien, d'une superficie de 24 m², se trouve au troisième étage d'une résidence sans ascenseur, offrant ainsi une vue agréable sur les environs.\n\nL'appartement se co…",
    "vu_le": "2026-12-13T03:19:33Z",
@@ -1144,10 +1186,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.918,
+   "ratio_marche": 0.908,
    "prix_m2": 36.7,
    "note_detail": {
-    "prix": 20,
+    "prix": 21,
     "securite": 10,
     "trajets": 17,
     "gare": 20,
@@ -1212,7 +1254,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.988,
+   "ratio_marche": 0.977,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -1281,10 +1323,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.945,
+   "ratio_marche": 0.935,
    "prix_m2": 37.8,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 8,
     "trajets": 13,
     "gare": 14,
@@ -1327,10 +1369,10 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.89,
    "prix_m2": 36.0,
    "note_detail": {
-    "prix": 21,
+    "prix": 22,
     "securite": 0,
     "trajets": 18,
     "gare": 10,
@@ -1609,17 +1651,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.018,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 60,
+   "score": 61,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-09T18:48:32Z",
@@ -1696,17 +1738,17 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.236,
    "prix_m2": 50.0,
    "note_detail": {
-    "prix": 0,
+    "prix": 1,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-09T18:48:32Z",
    "prix_initial": 900.0
@@ -1779,7 +1821,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.023,
+   "ratio_marche": 1.011,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -1822,7 +1864,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.395,
+   "ratio_marche": 0.39,
    "prix_m2": 15.8,
    "note_detail": {
     "prix": 30,
@@ -1866,17 +1908,17 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.208,
+   "ratio_marche": 1.195,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 2,
+    "prix": 3,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 17,
+   "score": 18,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
@@ -1934,10 +1976,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.941,
    "prix_m2": 38.1,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 0,
     "trajets": 13,
     "gare": 19,
@@ -2050,17 +2092,17 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 0.828,
+   "ratio_marche": 0.78,
    "prix_m2": 24.8,
    "note_detail": {
-    "prix": 25,
+    "prix": 28,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 4,
     "bonus": 3
    },
-   "score": 68,
+   "score": 71,
    "tags": [
     "bonne_affaire"
    ],
@@ -2120,17 +2162,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.018,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 60,
+   "score": 61,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-04T05:51:37Z",
@@ -2331,10 +2373,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.097,
+   "ratio_marche": 1.085,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -2469,10 +2511,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.126,
+   "ratio_marche": 1.113,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 7,
+    "prix": 8,
     "securite": 10,
     "trajets": 19,
     "gare": 6,
@@ -2511,7 +2553,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.608,
+   "ratio_marche": 0.601,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -2693,7 +2735,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.904,
+   "ratio_marche": 0.894,
    "prix_m2": 36.2,
    "note_detail": {
     "prix": 21,
@@ -2703,7 +2745,7 @@
     "surface": 3,
     "bonus": 4
    },
-   "score": 63,
+   "score": 64,
    "tags": [],
    "extrait": "Place de la liberté - Face à la place du Marché et à proximité de la gare de La Garenne Colombes, joli studio loué meublé. Il se compose d'une entrée, d'un séjour avec cuisine ouverte aménagée, d'une salle d'eau et d'un wc.<br>Chauffage et eau chaude individuels électriques.<br>C…",
    "vu_le": "2026-12-02T04:47:40Z",
@@ -2762,10 +2804,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.941,
    "prix_m2": 38.1,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 0,
     "trajets": 13,
     "gare": 19,
@@ -2999,10 +3041,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.052,
+   "ratio_marche": 1.041,
    "prix_m2": 42.1,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 5,
     "trajets": 17,
     "gare": 16,
@@ -3185,7 +3227,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.787,
+   "ratio_marche": 0.778,
    "prix_m2": 31.5,
    "note_detail": {
     "prix": 28,
@@ -3226,17 +3268,17 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 1.118,
+   "ratio_marche": 1.106,
    "prix_m2": 44.7,
    "note_detail": {
-    "prix": 8,
+    "prix": 9,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 1,
     "bonus": 0
    },
-   "score": 37,
+   "score": 38,
    "tags": [],
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 850.0
@@ -3309,7 +3351,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.988,
+   "ratio_marche": 0.977,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -3392,7 +3434,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.423,
+   "ratio_marche": 0.418,
    "prix_m2": 16.9,
    "note_detail": {
     "prix": 30,
@@ -3435,7 +3477,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.734,
+   "ratio_marche": 0.725,
    "prix_m2": 29.3,
    "note_detail": {
     "prix": 30,
@@ -3522,17 +3564,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.236,
+   "ratio_marche": 1.222,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 1,
+    "prix": 2,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 42,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-11-28T14:03:01Z",
    "prix_initial": 890.0
