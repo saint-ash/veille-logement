@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T10:43:27Z",
+ "maj": "2026-12-20T15:52:32Z",
  "annonces": [
   {
    "cle": "bienici:hektor-parsimmo-941",
@@ -3749,48 +3749,6 @@
    ],
    "vu_le": "2026-11-30T16:45:56Z",
    "prix_initial": 675.0
-  },
-  {
-   "cle": "mail:61d03ad6ac3a8f89",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r465401608?a=63674132",
-   "titre": "Location appartement · Clichy (92110) · 845 € / mois · 1 pièces · 22 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/26/98/2698a1c968a56b50bcda12e3efd7d370/2-p5.jpg",
-   "prix": 845.0,
-   "surface": 22.0,
-   "pieces": 1,
-   "code_postal": "92110",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Clichy",
-   "insee": "92024",
-   "securite": {
-    "niveau": 2,
-    "taux": 5.3,
-    "rang": 187,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92024"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 7.6,
-    "Porte Maillot": 3.2
-   },
-   "ratio_marche": 1.055,
-   "prix_m2": 38.4,
-   "note_detail": {
-    "prix": 12,
-    "securite": 5,
-    "trajets": 13,
-    "gare": 10,
-    "surface": 3,
-    "bonus": 3
-   },
-   "score": 46,
-   "tags": [],
-   "vu_le": "2026-11-29T14:07:39Z",
-   "prix_initial": 845.0
   }
  ]
 }
