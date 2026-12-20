@@ -1,6 +1,78 @@
 {
- "maj": "2026-12-20T01:15:33Z",
+ "maj": "2026-12-20T10:43:27Z",
  "annonces": [
+  {
+   "cle": "bienici:hektor-parsimmo-941",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/hektor-parsimmo-941",
+   "titre": "À LOUER   BEAU STUDIO MEUBLÉ AVEC BALCON   PUTEAUX CENTRE",
+   "prix": 800,
+   "surface": 20,
+   "pieces": 1,
+   "ville": "Puteaux",
+   "code_postal": "92800",
+   "lat": 48.88408972429835,
+   "lon": 2.2413521361735707,
+   "rayon_flou_km": 0.05,
+   "photo": "https://parsimmo.staticlbi.com/original/images/biens/1/562b7cbdc9acaf80e3672de7f2ee7a8f/photo_d86b65e694d7f9faf886a9b879711e5b.jpg",
+   "photos": [
+    "https://parsimmo.staticlbi.com/original/images/biens/1/562b7cbdc9acaf80e3672de7f2ee7a8f/photo_d86b65e694d7f9faf886a9b879711e5b.jpg",
+    "https://parsimmo.staticlbi.com/original/images/biens/1/562b7cbdc9acaf80e3672de7f2ee7a8f/photo_92ad4dcd97b302d1ae7005a31f7ce662.jpg",
+    "https://parsimmo.staticlbi.com/original/images/biens/1/562b7cbdc9acaf80e3672de7f2ee7a8f/photo_9c1f457aa27db23c73f77151c9515af5.jpg",
+    "https://parsimmo.staticlbi.com/original/images/biens/1/562b7cbdc9acaf80e3672de7f2ee7a8f/photo_28e89bc1535617a49786139b4e8dde83.jpg"
+   ],
+   "charges": 30,
+   "meuble": true,
+   "etage": null,
+   "annonceur": "agence",
+   "frais_agence": 302.6,
+   "date": "1970-01-01T00:00:00.000Z",
+   "insee": "92062",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 1,
+    "taux": 10.8,
+    "rang": 271,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92062"
+   },
+   "gare": "Puteaux",
+   "lignes": [
+    "L",
+    "U"
+   ],
+   "gare_lat": 48.88338,
+   "gare_lon": 2.23369,
+   "distance_km": 0.566,
+   "minutes": 9,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 2.9,
+    "Porte Maillot": 3.1
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.0,
+   "prix_m2": 40.0,
+   "note_detail": {
+    "prix": 15,
+    "securite": 3,
+    "trajets": 18,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 4
+   },
+   "score": 51,
+   "tags": [
+    "securise"
+   ],
+   "extrait": "Idéalement situé au coeur de Puteaux, à proximité immédiate des transports et du quartier d'affaires de La Défense !<br> Découvrez ce charmant studio meublé de 20 m2, agrémenté d'un agréable balcon privatif de 5 m2, situé au 1er étage avec ascenseur d'une résidence sécurisée et b…",
+   "vu_le": "2026-12-20T10:43:26Z",
+   "prix_initial": 800
+  },
   {
    "cle": "bienici:immo-facile-61890255",
    "source": "Bien'ici",
@@ -97,10 +169,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -277,7 +349,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.745,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -464,7 +536,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.036,
+   "ratio_marche": 1.037,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -592,7 +664,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.152,
+   "ratio_marche": 1.153,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -962,7 +1034,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1202,7 +1274,10 @@
    "tags": [],
    "extrait": "Studio meublé à louer · Courbevoie (92400) · 23 m² · 900 € / mois · Studio au dernier étage(avec ascenseur), trés lumineux avec sa grande terrasse et son salon de jardin,à deux…",
    "vu_le": "2026-12-15T05:46:23Z",
-   "prix_initial": 900.0
+   "prix_initial": 900.0,
+   "aussi_sur": [
+    "Lesiteimmo (92)"
+   ]
   },
   {
    "cle": "mail:7060026bfedf6a68",
@@ -1550,7 +1625,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.899,
+   "ratio_marche": 0.9,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -1832,7 +1907,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1919,7 +1994,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.249,
+   "ratio_marche": 1.25,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2002,7 +2077,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.022,
+   "ratio_marche": 1.023,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2092,14 +2167,14 @@
    "ratio_marche": 1.208,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 3,
+    "prix": 2,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 18,
+   "score": 17,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
@@ -2343,7 +2418,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2692,7 +2767,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.125,
+   "ratio_marche": 1.126,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -2734,7 +2809,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.607,
+   "ratio_marche": 0.608,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -3615,7 +3690,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.422,
+   "ratio_marche": 0.423,
    "prix_m2": 16.9,
    "note_detail": {
     "prix": 30,
@@ -3658,7 +3733,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.733,
+   "ratio_marche": 0.734,
    "prix_m2": 29.3,
    "note_detail": {
     "prix": 30,
