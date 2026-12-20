@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T15:52:32Z",
+ "maj": "2026-12-20T19:43:14Z",
  "annonces": [
   {
    "cle": "bienici:hektor-parsimmo-941",
@@ -55,7 +55,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.999,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 15,
@@ -125,17 +125,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.1,
+   "ratio_marche": 1.163,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 9,
+    "prix": 5,
     "securite": 5,
     "trajets": 14,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 46,
+   "score": 43,
    "tags": [],
    "extrait": "Situé rue de Paris, à proximité immédiate des commerces et des transports, au sein d'un bel immeuble ancien bien entretenu, découvrez ce studio meublé au calme.<br>Au 2ème étage par escalier, il se compose d'une entrée, d'une pièce de vie avec kitchenette équipée ainsi que d'une …",
    "vu_le": "2026-12-19T19:19:32Z",
@@ -169,10 +169,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.975,
+   "ratio_marche": 0.974,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -349,7 +349,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.745,
+   "ratio_marche": 0.744,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -536,7 +536,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.037,
+   "ratio_marche": 1.036,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -664,7 +664,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.153,
+   "ratio_marche": 1.152,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -881,17 +881,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.067,
+   "ratio_marche": 1.129,
    "prix_m2": 38.9,
    "note_detail": {
-    "prix": 11,
+    "prix": 7,
     "securite": 5,
     "trajets": 14,
     "gare": 16,
     "surface": 3,
     "bonus": 0
    },
-   "score": 49,
+   "score": 45,
    "tags": [],
    "extrait": "Studio bien situé en centre-ville, proche du métroAu 1er étage, appartement comprenant : une entrée, séjour avec cuisine ouverte, salle d'eau, Wc séparés.<br> <br>Disponible immédiatement<br> <br>Honoraires location :<br>  <br>Honoraires de rédaction : 270.12 EUR<br> Honoraires é…",
    "vu_le": "2026-12-16T15:55:09Z",
@@ -924,17 +924,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.945,
+   "ratio_marche": 1.0,
    "prix_m2": 34.4,
    "note_detail": {
-    "prix": 18,
+    "prix": 15,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 55,
+   "score": 52,
    "tags": [],
    "vu_le": "2026-12-16T15:55:09Z",
    "prix_initial": 895.0
@@ -966,17 +966,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.914,
+   "ratio_marche": 0.966,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 20,
+    "prix": 17,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 57,
+   "score": 54,
    "tags": [],
    "vu_le": "2026-12-16T15:55:09Z",
    "prix_initial": 865.0
@@ -1034,7 +1034,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.029,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1145,10 +1145,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.236,
+   "ratio_marche": 1.307,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 1,
+    "prix": 0,
     "securite": 5,
     "trajets": 13,
     "gare": 20,
@@ -1214,17 +1214,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.734,
+   "ratio_marche": 0.777,
    "prix_m2": 26.7,
    "note_detail": {
-    "prix": 30,
+    "prix": 28,
     "securite": 5,
     "trajets": 13,
     "gare": 11,
     "surface": 10,
     "bonus": 0
    },
-   "score": 69,
+   "score": 68,
    "tags": [
     "bonne_affaire"
    ],
@@ -1305,7 +1305,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.299,
+   "ratio_marche": 0.317,
    "prix_m2": 10.9,
    "note_detail": {
     "prix": 30,
@@ -1625,7 +1625,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.899,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -1907,7 +1907,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.029,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1994,7 +1994,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.249,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2077,7 +2077,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.023,
+   "ratio_marche": 1.022,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2167,14 +2167,14 @@
    "ratio_marche": 1.208,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 2,
+    "prix": 3,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 17,
+   "score": 18,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
@@ -2418,7 +2418,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.029,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2767,7 +2767,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.126,
+   "ratio_marche": 1.125,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -2809,7 +2809,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 0.608,
+   "ratio_marche": 0.607,
    "prix_m2": 24.3,
    "note_detail": {
     "prix": 30,
@@ -2920,17 +2920,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.776,
+   "ratio_marche": 0.821,
    "prix_m2": 28.3,
    "note_detail": {
-    "prix": 28,
+    "prix": 26,
     "securite": 5,
     "trajets": 14,
     "gare": 10,
     "surface": 8,
     "bonus": 0
    },
-   "score": 67,
+   "score": 64,
    "tags": [
     "bonne_affaire"
    ],
@@ -3103,17 +3103,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.181,
+   "ratio_marche": 1.249,
    "prix_m2": 43.0,
    "note_detail": {
-    "prix": 4,
+    "prix": 0,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 37,
+   "score": 33,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 860.0
@@ -3690,7 +3690,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.423,
+   "ratio_marche": 0.422,
    "prix_m2": 16.9,
    "note_detail": {
     "prix": 30,
@@ -3733,7 +3733,7 @@
     "SKEMA": 4.5,
     "Porte Maillot": 6.3
    },
-   "ratio_marche": 0.734,
+   "ratio_marche": 0.733,
    "prix_m2": 29.3,
    "note_detail": {
     "prix": 30,
