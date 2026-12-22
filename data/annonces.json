@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T02:45:58Z",
+ "maj": "2026-12-22T12:33:12Z",
  "annonces": [
   {
    "cle": "bienici:laforet-immo-facile-53022496",
@@ -832,7 +832,10 @@
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 895 €/mois charges comprises · Appartement 2 pièces gare de la Garenne-Colombes · 2 pièces · 25 m² · Petit Colombes-Charles de Gaulle, Colombes (92700)",
    "vu_le": "2026-12-17T17:22:15Z",
-   "prix_initial": 895.0
+   "prix_initial": 895.0,
+   "aussi_sur": [
+    "Bien'ici"
+   ]
   },
   {
    "cle": "bienici:laforet-immo-facile-53073812",
@@ -3311,119 +3314,6 @@
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 800 €/mois hors charges · Studio meublé - 18m² · 1 pièce · 15 m² · Gros Caillou, Paris 7ème arrondissement (75007)",
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 800.0
-  },
-  {
-   "cle": "bienici:ag752352-563948489",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag752352-563948489",
-   "titre": "Appartement studio à PARIS 17ème",
-   "prix": 884,
-   "surface": 21,
-   "pieces": 1,
-   "ville": "Paris 17e",
-   "code_postal": "75017",
-   "lat": 48.88187511483422,
-   "lon": 2.2976644739169427,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/752352/563948489/photos/1.jpg?INSOON_EB_5512801818_20261130214046",
-   "photos": [
-    "https://photos.ubiflow.net/752352/563948489/photos/1.jpg?INSOON_EB_5512801818_20261130214046",
-    "https://photos.ubiflow.net/752352/563948489/photos/2.jpg?INSOON_EB_5512801818_20261130214046",
-    "https://photos.ubiflow.net/752352/563948489/photos/3.jpg?INSOON_EB_5512801818_20261130214046",
-    "https://photos.ubiflow.net/752352/563948489/photos/4.jpg?INSOON_EB_5512801818_20261130214046"
-   ],
-   "charges": 60,
-   "meuble": true,
-   "etage": 1,
-   "annonceur": "agence",
-   "frais_agence": 317.73,
-   "date": "2026-11-30T21:39:41.989Z",
-   "coup_de_coeur": true,
-   "insee": "75056",
-   "securite": {
-    "niveau": 2,
-    "taux": 7.3,
-    "rang": 235,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75117"
-   },
-   "gare": "Pereire-Levallois",
-   "lignes": [
-    "M3",
-    "C"
-   ],
-   "gare_lat": 48.8849,
-   "gare_lon": 2.29772,
-   "distance_km": 0.336,
-   "minutes": 5,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 5.8,
-    "Porte Maillot": 1.1
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.051,
-   "prix_m2": 42.1,
-   "note_detail": {
-    "prix": 12,
-    "securite": 5,
-    "trajets": 17,
-    "gare": 16,
-    "surface": 2,
-    "bonus": 4
-   },
-   "score": 57,
-   "tags": [],
-   "extrait": "Dans le quartier des Ternes, au coeur du 17e arrondissement, studio de 21 m² situé au premier étage sur cour et exposé à l'est. Le logement, en bon état, bénéficie d'une belle hauteur sous plafond.Il se compose d'une grande cuisine dînatoire équipée de plaques de cuisson et d'un …",
-   "vu_le": "2026-12-01T07:22:01Z",
-   "prix_initial": 884
-  },
-  {
-   "cle": "mail:525f3fb7f15540b0",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmpLYjWAZKjIqQQloq57MHA3vhN6hXYvCWL8bhPwAYVO0HDqPb6RsPO2OuRB95bxU2aLIYOCzFTf5FxXC1x_WtodPSoN4JFz2xHoR4Kz-Snpg",
-   "titre": "Estimez gratuitement le prix de votre déménagement · 890 €/mois charges comprises · Studio 18m² – Paris 15 – rue Lecourbe · 1 pièce · 18 m² · Cambronn",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/faadaeb5-9204-4b45-9dc4-f17002af2316.png",
-   "prix": 890.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "75015",
-   "coup_de_coeur": true,
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 7.6,
-    "rang": 241,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75115"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 5.6,
-    "Porte Maillot": 4.2
-   },
-   "ratio_marche": 1.129,
-   "prix_m2": 49.4,
-   "note_detail": {
-    "prix": 7,
-    "securite": 0,
-    "trajets": 14,
-    "gare": 16,
-    "surface": 0,
-    "bonus": 4
-   },
-   "score": 41,
-   "tags": [],
-   "extrait": "Estimez gratuitement le prix de votre déménagement · 890 €/mois charges comprises · Studio 18m² – Paris 15 – rue Lecourbe · 1 pièce · 18 m² · Cambronne-Garibaldi, Paris 15ème arrondissement (75015)",
-   "vu_le": "2026-12-01T07:22:01Z",
-   "prix_initial": 890.0
   }
  ]
 }
