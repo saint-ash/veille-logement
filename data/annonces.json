@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T21:20:49Z",
+ "maj": "2026-12-22T02:45:58Z",
  "annonces": [
   {
    "cle": "bienici:laforet-immo-facile-53022496",
@@ -307,17 +307,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.13,
+   "ratio_marche": 1.15,
    "prix_m2": 45.6,
    "note_detail": {
-    "prix": 7,
+    "prix": 6,
     "securite": 10,
     "trajets": 17,
     "gare": 8,
     "surface": 0,
     "bonus": 4
    },
-   "score": 46,
+   "score": 45,
    "tags": [],
    "extrait": "Très joli studio à louer meublé, situé 1 place Raphael 92400 Courbevoie<br>En plein centre ville et proche des transports.<br>Au 4ème étage avec ascenseur, le studio avec sa vue dégagée  vous séduira.<br>La résidence très sécurisée dispose de la fibre otique et d'une laverie paya…",
    "vu_le": "2026-12-19T15:39:41Z",
@@ -649,17 +649,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.015,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 35,
+   "score": 34,
    "tags": [],
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · PARIS NEUILLY IMMOBILIER · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 800 €/mois charges comprises · NEUILLY SUR SEINE - STUDIO MEUBLE …",
    "vu_le": "2026-12-17T21:24:56Z",
@@ -1147,17 +1147,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 1.136,
+   "ratio_marche": 1.156,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 7,
+    "prix": 6,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 51,
+   "score": 50,
    "tags": [],
    "vu_le": "2026-12-16T01:40:26Z",
    "prix_initial": 870.0
@@ -1329,17 +1329,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.971,
+   "ratio_marche": 0.988,
    "prix_m2": 39.1,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 4,
     "bonus": 7
    },
-   "score": 64,
+   "score": 63,
    "tags": [],
    "extrait": "Studio meublé à louer · Courbevoie (92400) · 23 m² · 900 € / mois · Studio au dernier étage(avec ascenseur), trés lumineux avec sa grande terrasse et son salon de jardin,à deux…",
    "vu_le": "2026-12-15T05:46:23Z",
@@ -1738,17 +1738,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.896,
+   "ratio_marche": 0.912,
    "prix_m2": 36.1,
    "note_detail": {
-    "prix": 21,
+    "prix": 20,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 65,
+   "score": 64,
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 650.0
@@ -1781,17 +1781,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.979,
+   "ratio_marche": 0.997,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 16,
+    "prix": 15,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 60,
+   "score": 59,
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 750.0
@@ -1823,17 +1823,17 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 0.924,
+   "ratio_marche": 0.937,
    "prix_m2": 41.1,
    "note_detail": {
-    "prix": 20,
+    "prix": 19,
     "securite": 0,
     "trajets": 10,
     "gare": 16,
     "surface": 1,
     "bonus": 3
    },
-   "score": 49,
+   "score": 48,
    "tags": [],
    "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
    "vu_le": "2026-12-11T01:25:32Z",
@@ -1866,17 +1866,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.012,
+   "ratio_marche": 1.027,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 14,
+    "prix": 13,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 41,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 810.0
@@ -2104,17 +2104,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.078,
    "prix_m2": 47.2,
    "note_detail": {
-    "prix": 11,
+    "prix": 10,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 31,
+   "score": 30,
    "tags": [],
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · PARIS VENDOME GESTION · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 850 €/mois hors charges · Studio meublé - NEUILLY SUR SEINE · 1 pièc…",
    "vu_le": "2026-12-09T18:48:32Z",
@@ -2374,17 +2374,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.087,
+   "ratio_marche": 1.106,
    "prix_m2": 43.8,
    "note_detail": {
-    "prix": 10,
+    "prix": 9,
     "securite": 10,
     "trajets": 16,
     "gare": 7,
     "surface": 0,
     "bonus": 4
    },
-   "score": 47,
+   "score": 46,
    "tags": [],
    "extrait": "Faubourg de l'Arche, à proximité immédiate des transports et des commerces, studio MEUBLE de 18,40m2, entrée avec placard, salle d'eau avec wc, séjour avec coin cuisine. Disponible le 23 décembre. Honoraires résidence principale 278EUR. Parfait pour un étudiant ou un pied à terre…",
    "vu_le": "2026-12-04T22:01:03Z",
@@ -2614,17 +2614,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.956,
+   "ratio_marche": 0.97,
    "prix_m2": 42.5,
    "note_detail": {
-    "prix": 18,
+    "prix": 17,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 46,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 850.0
@@ -2655,7 +2655,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.588,
+   "ratio_marche": 0.597,
    "prix_m2": 26.1,
    "note_detail": {
     "prix": 30,
@@ -2767,17 +2767,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.983,
+   "ratio_marche": 1.0,
    "prix_m2": 39.6,
    "note_detail": {
-    "prix": 16,
+    "prix": 15,
     "securite": 10,
     "trajets": 16,
     "gare": 15,
     "surface": 0,
     "bonus": 4
    },
-   "score": 60,
+   "score": 59,
    "tags": [],
    "extrait": "gare de BECON\nLOCATION MEUBLEE\nA 10 minutes de la gare de bécon,au 13eme étage avec ascenseur, studio de 18m²  comprenant entrée,avec placard,  pièces principale avec coin cuisine, salle d'eau avec wc.\nLoyer  :   713 Euros par mois, charges comprises\ndont   65 Euros de charges lo…",
    "vu_le": "2026-12-03T04:53:42Z",
@@ -2922,17 +2922,17 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 0.971,
+   "ratio_marche": 0.985,
    "prix_m2": 43.2,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 44,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-12-03T04:53:42Z",
    "prix_initial": 820.0
@@ -3255,17 +3255,17 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 0.888,
+   "ratio_marche": 0.901,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 22,
+    "prix": 21,
     "securite": 0,
     "trajets": 10,
     "gare": 16,
     "surface": 1,
     "bonus": 0
    },
-   "score": 48,
+   "score": 47,
    "tags": [],
    "vu_le": "2026-12-02T04:47:40Z",
    "prix_initial": 750.0
@@ -3296,17 +3296,17 @@
     "SKEMA": 6.5,
     "Porte Maillot": 3.5
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.015,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 0,
     "bonus": 0
    },
-   "score": 45,
+   "score": 44,
    "tags": [],
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 800 €/mois hors charges · Studio meublé - 18m² · 1 pièce · 15 m² · Gros Caillou, Paris 7ème arrondissement (75007)",
    "vu_le": "2026-12-02T04:47:40Z",
@@ -3409,17 +3409,17 @@
     "SKEMA": 5.6,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.113,
+   "ratio_marche": 1.129,
    "prix_m2": 49.4,
    "note_detail": {
-    "prix": 8,
+    "prix": 7,
     "securite": 0,
     "trajets": 14,
     "gare": 16,
     "surface": 0,
     "bonus": 4
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 890 €/mois charges comprises · Studio 18m² – Paris 15 – rue Lecourbe · 1 pièce · 18 m² · Cambronne-Garibaldi, Paris 15ème arrondissement (75015)",
    "vu_le": "2026-12-01T07:22:01Z",
