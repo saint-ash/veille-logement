@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T12:09:10Z",
+ "maj": "2026-12-23T18:59:36Z",
  "annonces": [
   {
    "cle": "mail:110296f8b59a5513",
@@ -28,7 +28,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.201,
+   "ratio_marche": 1.2,
    "prix_m2": 48.1,
    "note_detail": {
     "prix": 3,
@@ -189,17 +189,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.75,
+   "ratio_marche": 0.767,
    "prix_m2": 30.0,
    "note_detail": {
-    "prix": 30,
+    "prix": 29,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 70,
+   "score": 68,
    "vu_le": "2026-12-22T19:38:40Z",
    "prix_initial": 750.0
   },
@@ -256,7 +256,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.048,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 12,
@@ -663,7 +663,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.566,
+   "ratio_marche": 0.565,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -891,17 +891,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.957,
+   "ratio_marche": 0.978,
    "prix_m2": 38.3,
    "note_detail": {
-    "prix": 18,
+    "prix": 16,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 4,
     "bonus": 0
    },
-   "score": 53,
+   "score": 51,
    "tags": [],
    "extrait": "880 €/mois charges comprises · Appartement Asnières-sur-seine 1 pièce(s) 32.23 m2... · 1 pièce · 32,23 m² · Bac-Bécon-Flachat-Gare, Asnières-sur-Seine (92600)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -933,7 +933,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.152,
+   "ratio_marche": 1.151,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -976,7 +976,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.944,
+   "ratio_marche": 0.943,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1090,7 +1090,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.048,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 12,
@@ -1714,7 +1714,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.918,
+   "ratio_marche": 0.917,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 20,
@@ -1782,7 +1782,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.988,
+   "ratio_marche": 0.987,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -1851,7 +1851,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.945,
+   "ratio_marche": 0.944,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -2111,17 +2111,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.083,
+   "ratio_marche": 1.107,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 10,
+    "prix": 9,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 44,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -2222,17 +2222,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.833,
+   "ratio_marche": 0.852,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 24,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 66,
+   "score": 65,
    "tags": [
     "bonne_affaire"
    ],
@@ -2392,7 +2392,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.395,
+   "ratio_marche": 0.394,
    "prix_m2": 15.8,
    "note_detail": {
     "prix": 30,
@@ -2436,7 +2436,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.208,
+   "ratio_marche": 1.207,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 3,
@@ -2504,7 +2504,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.95,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 18,
@@ -2733,17 +2733,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.083,
+   "ratio_marche": 1.107,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 10,
+    "prix": 9,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 44,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 780.0
@@ -2775,17 +2775,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.022,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 1,
     "bonus": 3
    },
-   "score": 50,
+   "score": 49,
    "tags": [],
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 760.0
@@ -2901,7 +2901,7 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.097,
+   "ratio_marche": 1.096,
    "prix_m2": 43.9,
    "note_detail": {
     "prix": 9,
