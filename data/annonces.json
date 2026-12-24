@@ -1,6 +1,75 @@
 {
- "maj": "2026-12-23T23:43:42Z",
+ "maj": "2026-12-24T12:17:28Z",
  "annonces": [
+  {
+   "cle": "bienici:century-21-202_3354_2849",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/century-21-202_3354_2849",
+   "titre": "T1 Paris 17e",
+   "prix": 855,
+   "surface": 19.07,
+   "pieces": 1,
+   "ville": "Paris 17e",
+   "code_postal": "75017",
+   "lat": 48.89268559683013,
+   "lon": 2.321010732404728,
+   "rayon_flou_km": 0.05,
+   "photo": "https://images.century21.fr/202/3354/c21_202_3354_2849_1_B770403C-3249-454A-A11F-0EDBD212D5EE.jpg",
+   "photos": [
+    "https://images.century21.fr/202/3354/c21_202_3354_2849_1_B770403C-3249-454A-A11F-0EDBD212D5EE.jpg",
+    "https://images.century21.fr/202/3354/c21_202_3354_2849_1_E66919B4-18ED-4F41-85C0-A629E5A21A15.jpg",
+    "https://images.century21.fr/202/3354/c21_202_3354_2849_1_E9E8BBE0-6969-417C-9E18-E0DD92E8394B.jpg",
+    "https://images.century21.fr/202/3354/c21_202_3354_2849_1_649AF627-AA52-4A95-A7E5-953C09D87781.jpg"
+   ],
+   "charges": 55,
+   "meuble": true,
+   "etage": 3,
+   "annonceur": "agence",
+   "frais_agence": 288.53,
+   "date": "2026-12-24T01:13:47.234Z",
+   "coup_de_coeur": true,
+   "insee": "75056",
+   "securite": {
+    "niveau": 2,
+    "taux": 7.3,
+    "rang": 235,
+    "sur": 293,
+    "annee": "2025",
+    "code": "75117"
+   },
+   "gare": "Brochant",
+   "lignes": [
+    "M13"
+   ],
+   "gare_lat": 48.89059,
+   "gare_lon": 2.32017,
+   "distance_km": 0.241,
+   "minutes": 4,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.9,
+    "Porte Maillot": 3.2
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.108,
+   "prix_m2": 44.8,
+   "note_detail": {
+    "prix": 9,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 18,
+    "surface": 1,
+    "bonus": 4
+   },
+   "score": 49,
+   "tags": [],
+   "extrait": "MEUBL� - LUMINEUX - CALME <br>M�13 Brochant - Rue Gauthey<br>Dans un immeuble ancien, au 3�me �tage, un studio meubl� compos� d'une pi�ce de vie avec cuisine ouverte, une chambre de 5m�, et une salle d'eau avec WC. <br>Chauffage et eau chaude individuels �lectriques. <br>Une cave…",
+   "vu_le": "2026-12-24T12:17:28Z",
+   "prix_initial": 855
+  },
   {
    "cle": "mail:110296f8b59a5513",
    "source": "pap.fr",
@@ -28,17 +97,17 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.2,
+   "ratio_marche": 1.187,
    "prix_m2": 48.1,
    "note_detail": {
-    "prix": 3,
+    "prix": 4,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 42,
+   "score": 43,
    "tags": [],
    "vu_le": "2026-12-23T12:09:09Z",
    "prix_initial": 865.0
@@ -256,10 +325,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.048,
+   "ratio_marche": 1.037,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -326,17 +395,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 0.988,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 16,
     "securite": 3,
     "trajets": 18,
     "gare": 10,
     "surface": 1,
     "bonus": 4
    },
-   "score": 51,
+   "score": 52,
    "tags": [
     "securise"
    ],
@@ -440,7 +509,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.964,
    "prix_m2": 39.0,
    "note_detail": {
     "prix": 17,
@@ -450,7 +519,7 @@
     "surface": 1,
     "bonus": 7
    },
-   "score": 59,
+   "score": 60,
    "tags": [],
    "extrait": "Studio meublé à louer · La Garenne-Colombes (92250) · 20 m² · 780 € / mois · Pas loin des transports (Jacqueline Auriol). Studio meublé, de 20 m² proposé à la location pour 780 € charg…",
    "vu_le": "2026-12-19T19:19:32Z",
@@ -618,7 +687,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.736,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -663,7 +732,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.565,
+   "ratio_marche": 0.559,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -805,17 +874,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.036,
+   "ratio_marche": 1.025,
    "prix_m2": 41.5,
    "note_detail": {
-    "prix": 13,
+    "prix": 14,
     "securite": 3,
     "trajets": 10,
     "gare": 8,
     "surface": 2,
     "bonus": 0
    },
-   "score": 36,
+   "score": 37,
    "tags": [
     "securise"
    ],
@@ -933,17 +1002,17 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.151,
+   "ratio_marche": 1.139,
    "prix_m2": 46.1,
    "note_detail": {
-    "prix": 6,
+    "prix": 7,
     "securite": 10,
     "trajets": 13,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 830 €/mois charges comprises · RUEIL MALMAISON / CENTRE VILLE - STUDIO - 18 m2 - ... · 1 pièce · 18 m² · Centre Ville, Rueil-Malmaison (92500)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -976,10 +1045,10 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.943,
+   "ratio_marche": 0.933,
    "prix_m2": 37.8,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
@@ -1090,10 +1159,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.048,
+   "ratio_marche": 1.037,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -1714,10 +1783,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.917,
+   "ratio_marche": 0.907,
    "prix_m2": 36.7,
    "note_detail": {
-    "prix": 20,
+    "prix": 21,
     "securite": 10,
     "trajets": 17,
     "gare": 20,
@@ -1782,7 +1851,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.987,
+   "ratio_marche": 0.976,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -1851,10 +1920,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.944,
+   "ratio_marche": 0.934,
    "prix_m2": 37.8,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 8,
     "trajets": 13,
     "gare": 14,
@@ -1897,10 +1966,10 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.899,
+   "ratio_marche": 0.889,
    "prix_m2": 36.0,
    "note_detail": {
-    "prix": 21,
+    "prix": 22,
     "securite": 0,
     "trajets": 18,
     "gare": 10,
@@ -2266,17 +2335,17 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.249,
+   "ratio_marche": 1.235,
    "prix_m2": 50.0,
    "note_detail": {
-    "prix": 0,
+    "prix": 1,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 39,
+   "score": 40,
    "tags": [],
    "vu_le": "2026-12-09T18:48:32Z",
    "prix_initial": 900.0
@@ -2349,7 +2418,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.022,
+   "ratio_marche": 1.011,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2392,7 +2461,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.394,
+   "ratio_marche": 0.39,
    "prix_m2": 15.8,
    "note_detail": {
     "prix": 30,
@@ -2436,7 +2505,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.207,
+   "ratio_marche": 1.194,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 3,
@@ -2504,10 +2573,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.95,
+   "ratio_marche": 0.94,
    "prix_m2": 38.1,
    "note_detail": {
-    "prix": 18,
+    "prix": 19,
     "securite": 0,
     "trajets": 13,
     "gare": 19,
@@ -2901,10 +2970,10 @@
     "SKEMA": 4.1,
     "Porte Maillot": 1.5
    },
-   "ratio_marche": 1.096,
+   "ratio_marche": 1.084,
    "prix_m2": 43.9,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 15,
     "trajets": 18,
     "gare": 10,
@@ -2916,229 +2985,6 @@
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · SANS VIS A VIS NEUILLY SUR SEINE · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 790 €/mois charges comprises · STUDIO - COURBEVOIE- FAUBO…",
    "vu_le": "2026-12-04T05:51:37Z",
    "prix_initial": 790.0
-  },
-  {
-   "cle": "bienici:ag923321-564432833",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag923321-564432833",
-   "titre": "T1",
-   "prix": 713,
-   "surface": 18,
-   "pieces": 1,
-   "ville": "Courbevoie",
-   "code_postal": "92400",
-   "lat": 48.901497147439834,
-   "lon": 2.2456188959375445,
-   "rayon_flou_km": 0.05,
-   "photo": "https://photos.ubiflow.net/923321/564432833/photos/1.jpg?INSOON_EB_5512801818_20261202173929",
-   "photos": [
-    "https://photos.ubiflow.net/923321/564432833/photos/1.jpg?INSOON_EB_5512801818_20261202173929",
-    "https://photos.ubiflow.net/923321/564432833/photos/2.jpg?INSOON_EB_5512801818_20261202173929",
-    "https://photos.ubiflow.net/923321/564432833/photos/3.jpg?INSOON_EB_5512801818_20261202173929",
-    "https://photos.ubiflow.net/923321/564432833/photos/4.jpg?INSOON_EB_5512801818_20261202173929"
-   ],
-   "charges": null,
-   "meuble": true,
-   "etage": 13,
-   "annonceur": "agence",
-   "frais_agence": null,
-   "date": "2026-12-02T16:54:56.986Z",
-   "insee": "92026",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.7,
-    "rang": 140,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92026"
-   },
-   "gare": "Courbevoie",
-   "lignes": [
-    "L"
-   ],
-   "gare_lat": 48.89862,
-   "gare_lon": 2.2492,
-   "distance_km": 0.413,
-   "minutes": 7,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.8,
-    "Porte Maillot": 3.7
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.0,
-   "prix_m2": 39.6,
-   "note_detail": {
-    "prix": 15,
-    "securite": 10,
-    "trajets": 16,
-    "gare": 15,
-    "surface": 0,
-    "bonus": 4
-   },
-   "score": 59,
-   "tags": [],
-   "extrait": "gare de BECON\nLOCATION MEUBLEE\nA 10 minutes de la gare de bécon,au 13eme étage avec ascenseur, studio de 18m²  comprenant entrée,avec placard,  pièces principale avec coin cuisine, salle d'eau avec wc.\nLoyer  :   713 Euros par mois, charges comprises\ndont   65 Euros de charges lo…",
-   "vu_le": "2026-12-03T04:53:42Z",
-   "prix_initial": 713
-  },
-  {
-   "cle": "bienici:laforet-immo-facile-21775087",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/laforet-immo-facile-21775087",
-   "titre": "Appartement Suresnes STUDIO MEUBLE",
-   "prix": 880,
-   "surface": 19.54,
-   "pieces": 1,
-   "ville": "Suresnes",
-   "code_postal": "92150",
-   "lat": 48.86756351509658,
-   "lon": 2.2275884351311035,
-   "rayon_flou_km": 0.05,
-   "photo": "https://media.immo-facile.com/office9/laforet_suresnes/catalog/images/pr_p/2/1/7/7/5/0/8/7/21775087a.jpg?DATEMAJ=26/05/2025-10:36:30",
-   "photos": [
-    "https://media.immo-facile.com/office9/laforet_suresnes/catalog/images/pr_p/2/1/7/7/5/0/8/7/21775087a.jpg?DATEMAJ=26/05/2025-10:36:30",
-    "https://media.immo-facile.com/office9/laforet_suresnes/catalog/images/pr_p/2/1/7/7/5/0/8/7/21775087b.jpg?DATEMAJ=26/05/2025-10:36:30",
-    "https://media.immo-facile.com/office9/laforet_suresnes/catalog/images/pr_p/2/1/7/7/5/0/8/7/21775087c.jpg?DATEMAJ=26/05/2025-10:36:30",
-    "https://media.immo-facile.com/office9/laforet_suresnes/catalog/images/pr_p/2/1/7/7/5/0/8/7/21775087d.jpg?DATEMAJ=26/05/2025-10:36:30"
-   ],
-   "charges": 40,
-   "meuble": true,
-   "etage": 3,
-   "annonceur": "agence",
-   "frais_agence": 293.1,
-   "date": "1970-01-01T00:00:00.000Z",
-   "insee": "92073",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.9,
-    "rang": 173,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92073"
-   },
-   "gare": "Suresnes-Mont-Valérien",
-   "lignes": [
-    "L",
-    "U"
-   ],
-   "gare_lat": 48.87171,
-   "gare_lon": 2.22103,
-   "distance_km": 0.665,
-   "minutes": 11,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 0.8,
-    "Porte Maillot": 4.3
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.093,
-   "prix_m2": 45.0,
-   "note_detail": {
-    "prix": 9,
-    "securite": 10,
-    "trajets": 19,
-    "gare": 6,
-    "surface": 1,
-    "bonus": 0
-   },
-   "score": 46,
-   "tags": [],
-   "extrait": "RIVES DE BAGATELLE<br>En plein coeur du centre-ville, venez découvrir ce studio meublé situé au 3ème étage avec ascenseur comprenant une entrée, un séjour avec lit escamotable, table basse et armoire, un coin cuisine aménagée et équipée (frigo, plaque, micro onde) et une salle d'…",
-   "vu_le": "2026-12-03T04:53:42Z",
-   "prix_initial": 880
-  },
-  {
-   "cle": "mail:7cac98c82046bc1a",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFp8e_W0cljXZdXI6n_ZpYc1uE8in72VFAY-2FOx58oRYGEyWkygGpa9d0REIm6GjQBUTdr2vRyhFokqE-QMuQxkyOVSy2Gey7EeSc7gbcxXMkh",
-   "titre": "Surface différente · 875 €/mois charges comprises · STUDIO - PAULINE BORGHESE - REFAIT A NEUF · 1 pièce · 17,36 m² · Neuilly-sur-Seine (92200)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
-   "prix": 875.0,
-   "surface": 36.0,
-   "pieces": 1,
-   "code_postal": "92200",
-   "meuble": null,
-   "ville": "Neuilly-sur-Seine",
-   "insee": "92051",
-   "securite": {
-    "niveau": 4,
-    "taux": 3.0,
-    "rang": 114,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92051"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 4.1,
-    "Porte Maillot": 1.5
-   },
-   "ratio_marche": 0.607,
-   "prix_m2": 24.3,
-   "note_detail": {
-    "prix": 30,
-    "securite": 15,
-    "trajets": 18,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 0
-   },
-   "score": 83,
-   "tags": [
-    "bonne_affaire"
-   ],
-   "vu_le": "2026-12-03T04:53:42Z",
-   "prix_initial": 875.0
-  },
-  {
-   "cle": "mail:2dbbd474394a47a2",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466400468?a=63674120",
-   "titre": "Location appartement · Paris 17e · 820 € / mois · 1 pièces · 19 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/43/9c/439c7125808a2042bdb5921af566af4c/4-p5.jpg",
-   "prix": 820.0,
-   "surface": 19.0,
-   "pieces": 1,
-   "annonceur": "particulier",
-   "coup_de_coeur": true,
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 11.7,
-    "rang": 276,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75056"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 9.0,
-    "Porte Maillot": 5.2
-   },
-   "ratio_marche": 1.0,
-   "prix_m2": 43.2,
-   "note_detail": {
-    "prix": 15,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 10,
-    "surface": 1,
-    "bonus": 7
-   },
-   "score": 43,
-   "tags": [],
-   "vu_le": "2026-12-03T04:53:42Z",
-   "prix_initial": 820.0
   }
  ]
 }
