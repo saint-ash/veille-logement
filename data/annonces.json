@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T18:42:33Z",
+ "maj": "2026-12-25T23:13:35Z",
  "annonces": [
   {
    "cle": "bienici:century-21-202_3354_2849",
@@ -208,17 +208,17 @@
     "SKEMA": 7.1,
     "Porte Maillot": 5.5
    },
-   "ratio_marche": 0.808,
+   "ratio_marche": 0.723,
    "prix_m2": 23.0,
    "note_detail": {
-    "prix": 27,
+    "prix": 30,
     "securite": 5,
     "trajets": 11,
     "gare": 10,
     "surface": 2,
     "bonus": 4
    },
-   "score": 59,
+   "score": 63,
    "tags": [
     "bonne_affaire"
    ],
@@ -619,18 +619,20 @@
     "SKEMA": 7.9,
     "Porte Maillot": 4.8
    },
-   "ratio_marche": 0.883,
+   "ratio_marche": 0.791,
    "prix_m2": 25.2,
    "note_detail": {
-    "prix": 22,
+    "prix": 28,
     "securite": 0,
     "trajets": 11,
     "gare": 16,
     "surface": 2,
     "bonus": 0
    },
-   "score": 51,
-   "tags": [],
+   "score": 56,
+   "tags": [
+    "bonne_affaire"
+   ],
    "vu_le": "2026-12-19T10:37:54Z",
    "prix_initial": 781.0
   },
@@ -803,17 +805,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.117,
+   "ratio_marche": 1.0,
    "prix_m2": 31.8,
    "note_detail": {
-    "prix": 8,
+    "prix": 15,
     "securite": 0,
     "trajets": 18,
     "gare": 5,
     "surface": 0,
     "bonus": 4
    },
-   "score": 36,
+   "score": 43,
    "tags": [],
    "extrait": "PUTEAUX RUE PITOIS-  Découvrez cet appartement 2 pièces de 27,73 m², au 1er étage (sans ascenseur) au sein d'un petit immeuble situé au calme.<br>Il se compose d'un séjour, d'une cuisine aménagée avec meubles de rangement, évier et plaques de cuisson, d'une chambre séparée ainsi …",
    "vu_le": "2026-12-18T16:46:37Z",
@@ -1087,17 +1089,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.255,
+   "ratio_marche": 1.124,
    "prix_m2": 35.8,
    "note_detail": {
-    "prix": 0,
+    "prix": 8,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 0,
     "bonus": 4
    },
-   "score": 38,
+   "score": 46,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 895 €/mois charges comprises · Appartement 2 pièces gare de la Garenne-Colombes · 2 pièces · 25 m² · Petit Colombes-Charles de Gaulle, Colombes (92700)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -1715,17 +1717,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.236,
+   "ratio_marche": 1.107,
    "prix_m2": 35.2,
    "note_detail": {
-    "prix": 1,
+    "prix": 9,
     "securite": 15,
     "trajets": 12,
     "gare": 7,
     "surface": 0,
     "bonus": 0
    },
-   "score": 36,
+   "score": 43,
    "tags": [],
    "extrait": "À LOUER : En Meublé Appartement de type T2 situé à Bois-Colombes, dans le département des Hauts-de-Seine (92270). Ce bien, d'une superficie de 24 m², se trouve au troisième étage d'une résidence sans ascenseur, offrant ainsi une vue agréable sur les environs.\n\nL'appartement se co…",
    "vu_le": "2026-12-13T03:19:33Z",
@@ -2590,79 +2592,6 @@
    "extrait": "VAUGIRARD / RUE DE L'ABBE GROULT<br>Beau studio MEUBLE de 23.31m² sur cour au calme au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec balcon, une cuisine ouverte et une salle de bains avec wc. Chauffage et eau collectif. LIBRE DE SUITE",
    "vu_le": "2026-12-07T16:51:16Z",
    "prix_initial": 887
-  },
-  {
-   "cle": "bienici:hektor-ACTIONWEST92400-3991",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/hektor-ACTIONWEST92400-3991",
-   "titre": "STUDIO MEUBLE",
-   "prix": 806,
-   "surface": 18.4,
-   "pieces": 1,
-   "ville": "Courbevoie",
-   "code_postal": "92400",
-   "lat": 48.89718570662232,
-   "lon": 2.235644758419589,
-   "rayon_flou_km": 0.05,
-   "photo": "https://actionwest.staticlbi.com/original/images/biens/1/5e5abe7f4beaf6dc384ff5594f7748e5/photo_44bcab7cd89befe0717b4ba218299752.jpg",
-   "photos": [
-    "https://actionwest.staticlbi.com/original/images/biens/1/5e5abe7f4beaf6dc384ff5594f7748e5/photo_44bcab7cd89befe0717b4ba218299752.jpg",
-    "https://actionwest.staticlbi.com/original/images/biens/1/5e5abe7f4beaf6dc384ff5594f7748e5/photo_29035ac29c3c5c0712770b1de7100c9c.jpg",
-    "https://actionwest.staticlbi.com/original/images/biens/1/5e5abe7f4beaf6dc384ff5594f7748e5/photo_1942406030a99ad1b154f6f3f4a7dda4.jpg",
-    "https://actionwest.staticlbi.com/original/images/biens/1/5e5abe7f4beaf6dc384ff5594f7748e5/photo_546017f9433b2b619d2a5ea5c13e2fa0.jpg"
-   ],
-   "charges": 88,
-   "meuble": true,
-   "etage": 6,
-   "annonceur": "agence",
-   "frais_agence": 278,
-   "date": "2026-12-04T15:27:50.868Z",
-   "insee": "92026",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 3,
-    "taux": 3.7,
-    "rang": 140,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92026"
-   },
-   "gare": "La Défense",
-   "lignes": [
-    "A",
-    "M1",
-    "L",
-    "E",
-    "U"
-   ],
-   "gare_lat": 48.89169,
-   "gare_lon": 2.2386,
-   "distance_km": 0.648,
-   "minutes": 10,
-   "position_approx": false,
-   "distances": {
-    "SKEMA": 4.1,
-    "Porte Maillot": 4.0
-   },
-   "trajets": {
-    "SKEMA": null,
-    "Porte Maillot": null
-   },
-   "ratio_marche": 1.052,
-   "prix_m2": 43.8,
-   "note_detail": {
-    "prix": 12,
-    "securite": 10,
-    "trajets": 16,
-    "gare": 7,
-    "surface": 0,
-    "bonus": 4
-   },
-   "score": 49,
-   "tags": [],
-   "extrait": "Faubourg de l'Arche, à proximité immédiate des transports et des commerces, studio MEUBLE de 18,40m2, entrée avec placard, salle d'eau avec wc, séjour avec coin cuisine. Disponible le 23 décembre. Honoraires résidence principale 278EUR. Parfait pour un étudiant ou un pied à terre…",
-   "vu_le": "2026-12-04T22:01:03Z",
-   "prix_initial": 806
   }
  ]
 }
