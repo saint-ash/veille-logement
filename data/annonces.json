@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T23:13:35Z",
+ "maj": "2026-12-26T11:36:59Z",
  "annonces": [
   {
    "cle": "bienici:century-21-202_3354_2849",
@@ -54,7 +54,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.12,
+   "ratio_marche": 1.121,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 8,
@@ -165,10 +165,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.109,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -395,7 +395,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 1.0,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 15,
@@ -509,10 +509,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -578,17 +578,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.094,
+   "ratio_marche": 1.154,
    "prix_m2": 45.6,
    "note_detail": {
-    "prix": 9,
+    "prix": 6,
     "securite": 10,
     "trajets": 17,
     "gare": 8,
     "surface": 0,
     "bonus": 4
    },
-   "score": 48,
+   "score": 44,
    "tags": [],
    "extrait": "Très joli studio à louer meublé, situé 1 place Raphael 92400 Courbevoie<br>En plein centre ville et proche des transports.<br>Au 4ème étage avec ascenseur, le studio avec sa vue dégagée  vous séduira.<br>La résidence très sécurisée dispose de la fibre otique et d'une laverie paya…",
    "vu_le": "2026-12-19T15:39:41Z",
@@ -689,7 +689,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.745,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -876,7 +876,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.036,
+   "ratio_marche": 1.037,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -920,7 +920,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.11,
+   "ratio_marche": 1.111,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -962,7 +962,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.956,
+   "ratio_marche": 0.957,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 18,
@@ -1004,7 +1004,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.152,
+   "ratio_marche": 1.153,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -1377,7 +1377,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1421,17 +1421,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 1.1,
+   "ratio_marche": 1.16,
    "prix_m2": 45.8,
    "note_detail": {
-    "prix": 9,
+    "prix": 5,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 53,
+   "score": 49,
    "tags": [],
    "vu_le": "2026-12-16T01:40:26Z",
    "prix_initial": 870.0
@@ -1603,17 +1603,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.94,
+   "ratio_marche": 0.991,
    "prix_m2": 39.1,
    "note_detail": {
-    "prix": 19,
+    "prix": 16,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 4,
     "bonus": 7
    },
-   "score": 65,
+   "score": 62,
    "tags": [],
    "extrait": "Studio meublé à louer · Courbevoie (92400) · 23 m² · 900 € / mois · Studio au dernier étage(avec ascenseur), trés lumineux avec sa grande terrasse et son salon de jardin,à deux…",
    "vu_le": "2026-12-15T05:46:23Z",
@@ -1968,7 +1968,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.899,
+   "ratio_marche": 0.9,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -2012,20 +2012,18 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.867,
+   "ratio_marche": 0.915,
    "prix_m2": 36.1,
    "note_detail": {
-    "prix": 23,
+    "prix": 20,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 0,
     "bonus": 7
    },
-   "score": 66,
-   "tags": [
-    "bonne_affaire"
-   ],
+   "score": 63,
+   "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 650.0
   },
@@ -2057,17 +2055,17 @@
     "SKEMA": 4.8,
     "Porte Maillot": 2.9
    },
-   "ratio_marche": 0.948,
+   "ratio_marche": 1.0,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 18,
+    "prix": 15,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 62,
+   "score": 59,
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 750.0
@@ -2142,7 +2140,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.124,
+   "ratio_marche": 1.125,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 8,
@@ -2194,7 +2192,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 45,
+   "score": 44,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -2252,7 +2250,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2339,7 +2337,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.249,
+   "ratio_marche": 1.25,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2380,7 +2378,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.18,
+   "ratio_marche": 1.181,
    "prix_m2": 47.2,
    "note_detail": {
     "prix": 4,
@@ -2422,7 +2420,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.022,
+   "ratio_marche": 1.023,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2512,14 +2510,14 @@
    "ratio_marche": 1.208,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 3,
+    "prix": 2,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 18,
+   "score": 17,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
