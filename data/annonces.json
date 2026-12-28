@@ -1,6 +1,48 @@
 {
- "maj": "2026-12-28T01:39:53Z",
+ "maj": "2026-12-28T14:03:23Z",
  "annonces": [
+  {
+   "cle": "mail:471af6ed31a3072b",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r442201695?a=63674132",
+   "titre": "Location appartement · Bois-Colombes (92270) · 750 € / mois · 1 pièces · 19 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/22/27/2227ffb859145d7f22ae10f6cecd937c/2-p5.jpg",
+   "prix": 750.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "code_postal": "92270",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Bois-Colombes",
+   "insee": "92009",
+   "securite": {
+    "niveau": 4,
+    "taux": 2.9,
+    "rang": 112,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92009"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 6.9,
+    "Porte Maillot": 4.2
+   },
+   "ratio_marche": 0.993,
+   "prix_m2": 39.5,
+   "note_detail": {
+    "prix": 15,
+    "securite": 15,
+    "trajets": 13,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 57,
+   "tags": [],
+   "vu_le": "2026-12-28T14:03:22Z",
+   "prix_initial": 750.0
+  },
   {
    "cle": "bienici:century-21-202_3354_2849",
    "source": "Bien'ici",
@@ -54,17 +96,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.121,
+   "ratio_marche": 1.128,
    "prix_m2": 44.8,
    "note_detail": {
-    "prix": 8,
+    "prix": 7,
     "securite": 5,
     "trajets": 13,
     "gare": 18,
     "surface": 1,
     "bonus": 4
    },
-   "score": 49,
+   "score": 48,
    "tags": [],
    "extrait": "MEUBL� - LUMINEUX - CALME <br>M�13 Brochant - Rue Gauthey<br>Dans un immeuble ancien, au 3�me �tage, un studio meubl� compos� d'une pi�ce de vie avec cuisine ouverte, une chambre de 5m�, et une salle d'eau avec WC. <br>Chauffage et eau chaude individuels �lectriques. <br>Une cave…",
    "vu_le": "2026-12-24T12:17:28Z",
@@ -97,10 +139,10 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.201,
+   "ratio_marche": 1.209,
    "prix_m2": 48.1,
    "note_detail": {
-    "prix": 3,
+    "prix": 2,
     "securite": 10,
     "trajets": 16,
     "gare": 10,
@@ -165,7 +207,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.109,
+   "ratio_marche": 1.115,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -258,7 +300,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.75,
+   "ratio_marche": 0.754,
    "prix_m2": 30.0,
    "note_detail": {
     "prix": 30,
@@ -268,7 +310,7 @@
     "surface": 5,
     "bonus": 3
    },
-   "score": 70,
+   "score": 69,
    "vu_le": "2026-12-22T19:38:40Z",
    "prix_initial": 750.0
   },
@@ -325,7 +367,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.056,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 12,
@@ -335,7 +377,7 @@
     "surface": 1,
     "bonus": 4
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "extrait": "GARE MONTPARNASSE<br>Location meublé<br>Appartement de type studio de 19.30m2, dans un immeuble sécurisé donnant sur cours.<br>L'appartement se trouve au 1er étage et se compose, d'une pièce de vie, d'une cuisine aménagée et équipée, d'une salle d'eau avec wc.<br>LIBRE DEBUT OCTO…",
    "vu_le": "2026-12-21T21:20:47Z",
@@ -395,7 +437,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 1.006,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 15,
@@ -509,7 +551,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.975,
+   "ratio_marche": 0.981,
    "prix_m2": 39.0,
    "note_detail": {
     "prix": 16,
@@ -523,7 +565,10 @@
    "tags": [],
    "extrait": "Studio meublé à louer · La Garenne-Colombes (92250) · 20 m² · 780 € / mois · Pas loin des transports (Jacqueline Auriol). Studio meublé, de 20 m² proposé à la location pour 780 € charg…",
    "vu_le": "2026-12-19T19:19:32Z",
-   "prix_initial": 780.0
+   "prix_initial": 780.0,
+   "aussi_sur": [
+    "Lesiteimmo (92)"
+   ]
   },
   {
    "cle": "bienici:netty-company54872vhz-appt-2003",
@@ -689,7 +734,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.745,
+   "ratio_marche": 0.749,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -734,7 +779,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.566,
+   "ratio_marche": 0.569,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -876,10 +921,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.037,
+   "ratio_marche": 1.043,
    "prix_m2": 41.5,
    "note_detail": {
-    "prix": 13,
+    "prix": 12,
     "securite": 3,
     "trajets": 10,
     "gare": 8,
@@ -920,7 +965,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.111,
+   "ratio_marche": 1.118,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -962,17 +1007,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.957,
+   "ratio_marche": 0.962,
    "prix_m2": 38.3,
    "note_detail": {
-    "prix": 18,
+    "prix": 17,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 4,
     "bonus": 0
    },
-   "score": 53,
+   "score": 52,
    "tags": [],
    "extrait": "880 €/mois charges comprises · Appartement Asnières-sur-seine 1 pièce(s) 32.23 m2... · 1 pièce · 32,23 m² · Bac-Bécon-Flachat-Gare, Asnières-sur-Seine (92600)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -1004,17 +1049,17 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.153,
+   "ratio_marche": 1.16,
    "prix_m2": 46.1,
    "note_detail": {
-    "prix": 6,
+    "prix": 5,
     "securite": 10,
     "trajets": 13,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 39,
+   "score": 38,
    "tags": [],
    "extrait": "Vous souhaitez investir dans l'immobilier locatif ? · 830 €/mois charges comprises · RUEIL MALMAISON / CENTRE VILLE - STUDIO - 18 m2 - ... · 1 pièce · 18 m² · Centre Ville, Rueil-Malmaison (92500)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -1047,7 +1092,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.944,
+   "ratio_marche": 0.95,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1057,7 +1102,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 58,
+   "score": 57,
    "tags": [],
    "vu_le": "2026-12-17T17:22:15Z",
    "prix_initial": 680.0
@@ -1161,7 +1206,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.056,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 12,
@@ -1171,7 +1216,7 @@
     "surface": 1,
     "bonus": 4
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "extrait": "GARE MONTPARNASSE<br>Location meublé<br>Appartement de type studio de 19.30m2, dans un immeuble sécurisé donnant sur cours.<br>L'appartement se trouve au 1er étage et se compose, d'une pièce de vie, d'une cuisine aménagée et équipée, d'une salle d'eau avec wc.<br>LIBRE DES MAINTE…",
    "vu_le": "2026-12-17T11:34:19Z",
@@ -1377,7 +1422,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.036,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1785,7 +1830,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.918,
+   "ratio_marche": 0.924,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 20,
@@ -1795,7 +1840,7 @@
     "surface": 4,
     "bonus": 0
    },
-   "score": 71,
+   "score": 70,
    "tags": [],
    "extrait": "Situé dans un immeuble ancien à deux minutes à pied du Métro Louise Michel et à proximité immédiate de l'ensemble des autres commodités, studio meublé de 23.42 m² au 1er étage sans ascenseur.<br>Il comprend une pièce principale, un coin cuisine meublé et équipé (plaques, hotte, r…",
    "vu_le": "2026-12-11T21:53:09Z",
@@ -1853,17 +1898,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.988,
+   "ratio_marche": 0.994,
    "prix_m2": 39.5,
    "note_detail": {
-    "prix": 16,
+    "prix": 15,
     "securite": 10,
     "trajets": 12,
     "gare": 11,
     "surface": 2,
     "bonus": 0
    },
-   "score": 51,
+   "score": 50,
    "tags": [],
    "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nIdéalement implanté à proximité immédiate du RER A, cet appartement offre un accès rapide à La Défense en seulement 20 minutes et au centre de Paris (Châtelet) en …",
    "vu_le": "2026-12-11T21:53:09Z",
@@ -1922,7 +1967,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.945,
+   "ratio_marche": 0.951,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1932,7 +1977,7 @@
     "surface": 4,
     "bonus": 4
    },
-   "score": 61,
+   "score": 60,
    "tags": [
     "securise"
    ],
@@ -1968,7 +2013,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.905,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -1978,7 +2023,7 @@
     "surface": 5,
     "bonus": 7
    },
-   "score": 61,
+   "score": 60,
    "tags": [],
    "extrait": "Studio meublé à louer · Puteaux (92800) · 25 m² · 900 € / mois · Loue studio meublé. La surface totale est de 25 m² loyer mensuel de 900 € cc. DPE D. Ce logement est situ…",
    "vu_le": "2026-12-11T21:53:09Z",
@@ -2097,7 +2142,7 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 1.026,
+   "ratio_marche": 1.032,
    "prix_m2": 41.1,
    "note_detail": {
     "prix": 13,
@@ -2140,10 +2185,10 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.125,
+   "ratio_marche": 1.132,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 8,
+    "prix": 7,
     "securite": 0,
     "trajets": 10,
     "gare": 10,
@@ -2182,7 +2227,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.083,
+   "ratio_marche": 1.09,
    "prix_m2": 43.3,
    "note_detail": {
     "prix": 10,
@@ -2250,7 +2295,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.036,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2293,7 +2338,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.833,
+   "ratio_marche": 0.838,
    "prix_m2": 33.3,
    "note_detail": {
     "prix": 25,
@@ -2337,7 +2382,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.257,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2378,7 +2423,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.181,
+   "ratio_marche": 1.188,
    "prix_m2": 47.2,
    "note_detail": {
     "prix": 4,
@@ -2420,17 +2465,17 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.023,
+   "ratio_marche": 1.029,
    "prix_m2": 40.9,
    "note_detail": {
-    "prix": 14,
+    "prix": 13,
     "securite": 10,
     "trajets": 13,
     "gare": 10,
     "surface": 2,
     "bonus": 0
    },
-   "score": 49,
+   "score": 48,
    "tags": [],
    "extrait": "Estimez gratuitement le prix de votre déménagement · 855 €/mois charges comprises · Studio meublé Rueil-Malmaison · 1 pièce · 20,9 m² · Mazurières, Rueil-Malmaison (92500)",
    "vu_le": "2026-12-09T18:48:32Z",
@@ -2463,7 +2508,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.395,
+   "ratio_marche": 0.397,
    "prix_m2": 15.8,
    "note_detail": {
     "prix": 30,
@@ -2507,7 +2552,7 @@
     "SKEMA": 18.3,
     "Porte Maillot": 14.3
    },
-   "ratio_marche": 1.208,
+   "ratio_marche": 1.216,
    "prix_m2": 48.3,
    "note_detail": {
     "prix": 2,
@@ -2575,7 +2620,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.957,
    "prix_m2": 38.1,
    "note_detail": {
     "prix": 18,
@@ -2585,7 +2630,7 @@
     "surface": 4,
     "bonus": 4
    },
-   "score": 58,
+   "score": 57,
    "tags": [],
    "extrait": "VAUGIRARD / RUE DE L'ABBE GROULT<br>Beau studio MEUBLE de 23.31m² sur cour au calme au 3ème étage avec ascenseur comprenant une entrée avec placard, un séjour avec balcon, une cuisine ouverte et une salle de bains avec wc. Chauffage et eau collectif. LIBRE DE SUITE",
    "vu_le": "2026-12-07T16:51:16Z",
