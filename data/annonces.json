@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T23:45:31Z",
+ "maj": "2026-12-29T13:27:20Z",
  "annonces": [
   {
    "cle": "mail:6e14723155cf229b",
@@ -69,7 +69,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.987,
+   "ratio_marche": 0.986,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -137,7 +137,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.121,
+   "ratio_marche": 1.12,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 8,
@@ -248,10 +248,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.109,
+   "ratio_marche": 1.108,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 8,
+    "prix": 9,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -478,7 +478,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.999,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 15,
@@ -592,10 +592,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.975,
+   "ratio_marche": 0.974,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 16,
+    "prix": 17,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -775,7 +775,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.745,
+   "ratio_marche": 0.744,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -962,7 +962,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.037,
+   "ratio_marche": 1.036,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -1048,7 +1048,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.957,
+   "ratio_marche": 0.956,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 18,
@@ -1090,7 +1090,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.153,
+   "ratio_marche": 1.152,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -1463,7 +1463,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.029,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2054,7 +2054,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.9,
+   "ratio_marche": 0.899,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -2278,7 +2278,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 44,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -2336,7 +2336,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.03,
+   "ratio_marche": 1.029,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2423,7 +2423,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.25,
+   "ratio_marche": 1.249,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2506,7 +2506,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.023,
+   "ratio_marche": 1.022,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2596,14 +2596,14 @@
    "ratio_marche": 1.208,
    "prix_m2": 48.3,
    "note_detail": {
-    "prix": 2,
+    "prix": 3,
     "securite": 5,
     "trajets": 0,
     "gare": 10,
     "surface": 0,
     "bonus": 0
    },
-   "score": 17,
+   "score": 18,
    "tags": [],
    "vu_le": "2026-12-09T02:36:20Z",
    "prix_initial": 870.0
