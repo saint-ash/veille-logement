@@ -1,6 +1,51 @@
 {
- "maj": "2026-12-30T01:50:30Z",
+ "maj": "2026-12-30T12:42:50Z",
  "annonces": [
+  {
+   "cle": "mail:f2a58e1fd2ed066d",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r448302157?a=63674132",
+   "titre": "Location appartement · Asnières-sur-Seine (92600) · 750 € / mois · 1 pièces · 19 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/cb/e4/cbe43fea69eda8864fc618152a448ccc/c-p5.jpg",
+   "prix": 750.0,
+   "surface": 19.0,
+   "pieces": 1,
+   "code_postal": "92600",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Asnières-sur-Seine",
+   "insee": "92004",
+   "securite": {
+    "niveau": 3,
+    "taux": 4.8,
+    "rang": 171,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92004"
+   },
+   "tags": [
+    "baisse"
+   ],
+   "baisse_le": "2026-12-30T12:41:49Z",
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 8.1,
+    "Porte Maillot": 4.4
+   },
+   "ratio_marche": 1.032,
+   "prix_m2": 39.5,
+   "note_detail": {
+    "prix": 13,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 10,
+    "surface": 1,
+    "bonus": 3
+   },
+   "score": 48,
+   "vu_le": "2026-12-30T12:42:50Z",
+   "prix_initial": 750.0
+  },
   {
    "cle": "mail:6e14723155cf229b",
    "source": "pap.fr",
@@ -69,7 +114,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.986,
+   "ratio_marche": 0.987,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 16,
@@ -137,7 +182,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.12,
+   "ratio_marche": 1.121,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 8,
@@ -248,10 +293,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.108,
+   "ratio_marche": 1.109,
    "prix_m2": 44.4,
    "note_detail": {
-    "prix": 9,
+    "prix": 8,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -341,17 +386,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.75,
+   "ratio_marche": 0.784,
    "prix_m2": 30.0,
    "note_detail": {
-    "prix": 30,
+    "prix": 28,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 5,
     "bonus": 3
    },
-   "score": 70,
+   "score": 67,
    "vu_le": "2026-12-22T19:38:40Z",
    "prix_initial": 750.0
   },
@@ -478,7 +523,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 1.0,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 15,
@@ -592,10 +637,10 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.974,
+   "ratio_marche": 0.975,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 17,
+    "prix": 16,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
@@ -775,7 +820,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.744,
+   "ratio_marche": 0.745,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -962,7 +1007,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.036,
+   "ratio_marche": 1.037,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 13,
@@ -1048,17 +1093,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.956,
+   "ratio_marche": 1.0,
    "prix_m2": 38.3,
    "note_detail": {
-    "prix": 18,
+    "prix": 15,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 4,
     "bonus": 0
    },
-   "score": 53,
+   "score": 50,
    "tags": [],
    "extrait": "880 €/mois charges comprises · Appartement Asnières-sur-seine 1 pièce(s) 32.23 m2... · 1 pièce · 32,23 m² · Bac-Bécon-Flachat-Gare, Asnières-sur-Seine (92600)",
    "vu_le": "2026-12-17T17:22:15Z",
@@ -1090,7 +1135,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.152,
+   "ratio_marche": 1.153,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 6,
@@ -1463,7 +1508,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2054,7 +2099,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.899,
+   "ratio_marche": 0.9,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 21,
@@ -2268,17 +2313,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.083,
+   "ratio_marche": 1.133,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 10,
+    "prix": 7,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 0,
     "bonus": 3
    },
-   "score": 45,
+   "score": 42,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 780.0
@@ -2336,7 +2381,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.029,
+   "ratio_marche": 1.03,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2379,17 +2424,17 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.833,
+   "ratio_marche": 0.871,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 25,
+    "prix": 23,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 66,
+   "score": 64,
    "tags": [
     "bonne_affaire"
    ],
@@ -2423,7 +2468,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.249,
+   "ratio_marche": 1.25,
    "prix_m2": 50.0,
    "note_detail": {
     "prix": 0,
@@ -2506,7 +2551,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.022,
+   "ratio_marche": 1.023,
    "prix_m2": 40.9,
    "note_detail": {
     "prix": 14,
@@ -2521,92 +2566,6 @@
    "extrait": "Estimez gratuitement le prix de votre déménagement · 855 €/mois charges comprises · Studio meublé Rueil-Malmaison · 1 pièce · 20,9 m² · Mazurières, Rueil-Malmaison (92500)",
    "vu_le": "2026-12-09T18:48:32Z",
    "prix_initial": 855.0
-  },
-  {
-   "cle": "mail:9be0c5f6d274a6aa",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1i3ABEzgelsy3lbaTHCJlf_8ZO1_pqRyge9NCTuSfINZpLWmqhBYX7qHaa35FXFSfRadjCmzRAPl6CYVTferJI2HrRev-ZqWz8vrk5xnwOx8",
-   "titre": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · LAFORET PUTEAUX · vous propose une nouvelle an",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/eadcb611-0848-4dad-a9aa-3e8a3513263c.png",
-   "prix": 900.0,
-   "surface": 57.0,
-   "pieces": 1,
-   "code_postal": "92800",
-   "meuble": null,
-   "ville": "Puteaux",
-   "insee": "92062",
-   "coup_de_coeur": true,
-   "securite": {
-    "niveau": 1,
-    "taux": 10.8,
-    "rang": 271,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92062"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 2.8,
-    "Porte Maillot": 3.4
-   },
-   "ratio_marche": 0.395,
-   "prix_m2": 15.8,
-   "note_detail": {
-    "prix": 30,
-    "securite": 0,
-    "trajets": 18,
-    "gare": 10,
-    "surface": 10,
-    "bonus": 4
-   },
-   "score": 15,
-   "tags": [
-    "suspect"
-   ],
-   "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · LAFORET PUTEAUX · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 900 €/mois charges comprises · Appartement Puteaux 1 pièce(s) 19.57 m2 · 1…",
-   "vu_le": "2026-12-09T02:36:20Z",
-   "prix_initial": 900.0
-  },
-  {
-   "cle": "mail:e28d6185e9dbf165",
-   "source": "seloger.com",
-   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1u_IwlZNateV3jcPMIJwuqE4Cs24iuVnfj7YnOLhJOBmKaWsOzR4K7wUcTy8Im5XmO3ZEeHpRN1hWlBU77NJHR44WQs_lyrPaeRB4M_Y10HWI",
-   "titre": "870 €/mois charges comprises · Studio 18 m2 avec balcon meublé · 1 pièce · 18 m² · Rigollot-Roublot-Carrières, Fontenay-sous-Bois (94120)",
-   "photo": "https://image.by.seloger.com/lib/fe2311737364047b731d79/m/1/b01678d0-d0be-4b7b-b270-99bc76c25ef3.png",
-   "prix": 870.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "94120",
-   "meuble": true,
-   "ville": "Fontenay-sous-Bois",
-   "insee": "94033",
-   "securite": {
-    "niveau": 2,
-    "taux": 5.2,
-    "rang": 183,
-    "sur": 293,
-    "annee": "2025",
-    "code": "94033"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 18.3,
-    "Porte Maillot": 14.3
-   },
-   "ratio_marche": 1.208,
-   "prix_m2": 48.3,
-   "note_detail": {
-    "prix": 3,
-    "securite": 5,
-    "trajets": 0,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 0
-   },
-   "score": 18,
-   "tags": [],
-   "vu_le": "2026-12-09T02:36:20Z",
-   "prix_initial": 870.0
   }
  ]
 }
