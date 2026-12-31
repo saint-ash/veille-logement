@@ -1,6 +1,48 @@
 {
- "maj": "2026-12-31T00:58:55Z",
+ "maj": "2026-12-31T12:58:26Z",
  "annonces": [
+  {
+   "cle": "mail:a42dfa01f4fb97df",
+   "source": "pap.fr",
+   "url": "https://www.pap.fr/annonces/-r458503268?a=63674132",
+   "titre": "Location appartement · Levallois-Perret (92300) · 810 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
+   "photo": "https://cdn.pap.fr/photos/pap/31/64/3164051b44079ae83d764c52ebf32b2b/3-p5.jpg",
+   "prix": 810.0,
+   "surface": 18.0,
+   "pieces": 1,
+   "code_postal": "92300",
+   "annonceur": "particulier",
+   "meuble": null,
+   "ville": "Levallois-Perret",
+   "insee": "92044",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.9,
+    "rang": 147,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92044"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 5.9,
+    "Porte Maillot": 1.7
+   },
+   "ratio_marche": 1.132,
+   "prix_m2": 45.0,
+   "note_detail": {
+    "prix": 7,
+    "securite": 10,
+    "trajets": 16,
+    "gare": 10,
+    "surface": 0,
+    "bonus": 3
+   },
+   "score": 46,
+   "tags": [],
+   "vu_le": "2026-12-31T12:58:25Z",
+   "prix_initial": 810.0
+  },
   {
    "cle": "mail:6845b335325b1101",
    "source": "pap.fr",
@@ -29,7 +71,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.185,
+   "ratio_marche": 1.178,
    "prix_m2": 46.8,
    "note_detail": {
     "prix": 4,
@@ -75,7 +117,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 0.993,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -85,7 +127,7 @@
     "surface": 1,
     "bonus": 3
    },
-   "score": 50,
+   "score": 51,
    "vu_le": "2026-12-30T12:42:50Z",
    "prix_initial": 750.0
   },
@@ -115,7 +157,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.251,
+   "ratio_marche": 1.244,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -157,7 +199,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.999,
+   "ratio_marche": 0.993,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -225,7 +267,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.134,
+   "ratio_marche": 1.128,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 7,
@@ -268,7 +310,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.216,
+   "ratio_marche": 1.209,
    "prix_m2": 48.1,
    "note_detail": {
     "prix": 2,
@@ -278,7 +320,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 41,
+   "score": 42,
    "tags": [],
    "vu_le": "2026-12-23T12:09:09Z",
    "prix_initial": 865.0
@@ -336,7 +378,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.122,
+   "ratio_marche": 1.115,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -346,7 +388,7 @@
     "surface": 1,
     "bonus": 0
    },
-   "score": 54,
+   "score": 55,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-22T19:38:40Z",
@@ -429,10 +471,10 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.759,
+   "ratio_marche": 0.754,
    "prix_m2": 30.0,
    "note_detail": {
-    "prix": 29,
+    "prix": 30,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
@@ -496,10 +538,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.056,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 12,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -566,10 +608,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.012,
+   "ratio_marche": 1.006,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 14,
+    "prix": 15,
     "securite": 3,
     "trajets": 18,
     "gare": 10,
@@ -680,7 +722,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.987,
+   "ratio_marche": 0.981,
    "prix_m2": 39.0,
    "note_detail": {
     "prix": 16,
@@ -863,7 +905,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.754,
+   "ratio_marche": 0.749,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -908,7 +950,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.573,
+   "ratio_marche": 0.569,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -1050,7 +1092,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.049,
+   "ratio_marche": 1.043,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 12,
@@ -1060,7 +1102,7 @@
     "surface": 2,
     "bonus": 0
    },
-   "score": 35,
+   "score": 36,
    "tags": [
     "securise"
    ],
@@ -1094,7 +1136,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.124,
+   "ratio_marche": 1.118,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -1104,7 +1146,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 27,
+   "score": 28,
    "tags": [],
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · PARIS NEUILLY IMMOBILIER · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 800 €/mois charges comprises · NEUILLY SUR SEINE - STUDIO MEUBLE …",
    "vu_le": "2026-12-17T21:24:56Z",
@@ -1136,7 +1178,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.968,
+   "ratio_marche": 0.962,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 17,
@@ -1178,7 +1220,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.167,
+   "ratio_marche": 1.16,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 5,
@@ -1221,7 +1263,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.956,
+   "ratio_marche": 0.95,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1335,10 +1377,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.062,
+   "ratio_marche": 1.056,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 11,
+    "prix": 12,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -1551,17 +1593,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.042,
+   "ratio_marche": 1.036,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 12,
+    "prix": 13,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 59,
+   "score": 60,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-16T01:40:26Z",
@@ -1959,10 +2001,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.929,
+   "ratio_marche": 0.924,
    "prix_m2": 36.7,
    "note_detail": {
-    "prix": 19,
+    "prix": 20,
     "securite": 10,
     "trajets": 17,
     "gare": 20,
@@ -2027,7 +2069,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.994,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2096,7 +2138,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.957,
+   "ratio_marche": 0.951,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -2142,10 +2184,10 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.911,
+   "ratio_marche": 0.905,
    "prix_m2": 36.0,
    "note_detail": {
-    "prix": 20,
+    "prix": 21,
     "securite": 0,
     "trajets": 18,
     "gare": 10,
@@ -2271,7 +2313,7 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 1.039,
+   "ratio_marche": 1.032,
    "prix_m2": 41.1,
    "note_detail": {
     "prix": 13,
@@ -2281,7 +2323,7 @@
     "surface": 1,
     "bonus": 3
    },
-   "score": 42,
+   "score": 43,
    "tags": [],
    "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
    "vu_le": "2026-12-11T01:25:32Z",
@@ -2314,7 +2356,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.139,
+   "ratio_marche": 1.132,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -2324,7 +2366,7 @@
     "surface": 0,
     "bonus": 7
    },
-   "score": 33,
+   "score": 34,
    "tags": [],
    "vu_le": "2026-12-11T01:25:32Z",
    "prix_initial": 810.0
@@ -2356,10 +2398,10 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.096,
+   "ratio_marche": 1.09,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 9,
+    "prix": 10,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
