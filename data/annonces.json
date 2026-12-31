@@ -1,6 +1,74 @@
 {
- "maj": "2026-12-31T12:58:26Z",
+ "maj": "2026-12-31T20:30:31Z",
  "annonces": [
+  {
+   "cle": "bienici:ag752345-570600005",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag752345-570600005",
+   "titre": "Mairie de Clichy",
+   "prix": 832,
+   "surface": 21,
+   "pieces": 1,
+   "ville": "Clichy",
+   "code_postal": "92110",
+   "lat": 48.906753552618746,
+   "lon": 2.304103300233219,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/752345/570600005/photos/1.jpg?INSOON_EB_5512801818_20261231202601",
+   "photos": [
+    "https://photos.ubiflow.net/752345/570600005/photos/1.jpg?INSOON_EB_5512801818_20261231202601",
+    "https://photos.ubiflow.net/752345/570600005/photos/2.jpg?INSOON_EB_5512801818_20261231202601",
+    "https://photos.ubiflow.net/752345/570600005/photos/3.jpg?INSOON_EB_5512801818_20261231202601",
+    "https://photos.ubiflow.net/752345/570600005/photos/4.jpg?INSOON_EB_5512801818_20261231202601"
+   ],
+   "charges": 98,
+   "meuble": true,
+   "etage": 1,
+   "annonceur": "agence",
+   "frais_agence": 321.97,
+   "date": "2026-12-31T19:39:27.354Z",
+   "insee": "92024",
+   "securite": {
+    "niveau": 2,
+    "taux": 5.3,
+    "rang": 187,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92024"
+   },
+   "gare": "Mairie de Clichy",
+   "lignes": [
+    "M13"
+   ],
+   "gare_lat": 48.90323,
+   "gare_lon": 2.30601,
+   "distance_km": 0.416,
+   "minutes": 7,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 7.8,
+    "Porte Maillot": 3.5
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.081,
+   "prix_m2": 39.6,
+   "note_detail": {
+    "prix": 10,
+    "securite": 5,
+    "trajets": 13,
+    "gare": 15,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 45,
+   "tags": [],
+   "extrait": "Logement Manda ! Visitez et déposez votre dossier uniquement sur notre plateforme  ! Nous ne vous enverrons jamais le bail ou le RIB par mail - tout est sécurisé sur notre plateforme.\n\n À proximité du métro Mairie de Clichy, Manda vous propose un T1 en location rue des Bateliers.…",
+   "vu_le": "2026-12-31T20:30:29Z",
+   "prix_initial": 832
+  },
   {
    "cle": "mail:a42dfa01f4fb97df",
    "source": "pap.fr",
@@ -28,7 +96,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.132,
+   "ratio_marche": 1.136,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -71,7 +139,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.178,
+   "ratio_marche": 1.182,
    "prix_m2": 46.8,
    "note_detail": {
     "prix": 4,
@@ -117,7 +185,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.993,
+   "ratio_marche": 0.996,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -127,7 +195,7 @@
     "surface": 1,
     "bonus": 3
    },
-   "score": 51,
+   "score": 50,
    "vu_le": "2026-12-30T12:42:50Z",
    "prix_initial": 750.0
   },
@@ -157,7 +225,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.244,
+   "ratio_marche": 1.248,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -199,7 +267,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.993,
+   "ratio_marche": 0.996,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -267,7 +335,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.128,
+   "ratio_marche": 1.132,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 7,
@@ -310,7 +378,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.209,
+   "ratio_marche": 1.213,
    "prix_m2": 48.1,
    "note_detail": {
     "prix": 2,
@@ -378,7 +446,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.115,
+   "ratio_marche": 1.119,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -471,7 +539,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.754,
+   "ratio_marche": 0.757,
    "prix_m2": 30.0,
    "note_detail": {
     "prix": 30,
@@ -538,10 +606,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.056,
+   "ratio_marche": 1.059,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 11,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -608,10 +676,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.006,
+   "ratio_marche": 1.01,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 15,
+    "prix": 14,
     "securite": 3,
     "trajets": 18,
     "gare": 10,
@@ -678,17 +746,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.163,
+   "ratio_marche": 1.093,
    "prix_m2": 40.0,
    "note_detail": {
-    "prix": 5,
+    "prix": 9,
     "securite": 5,
     "trajets": 14,
     "gare": 17,
     "surface": 1,
     "bonus": 0
    },
-   "score": 43,
+   "score": 47,
    "tags": [],
    "extrait": "Situé rue de Paris, à proximité immédiate des commerces et des transports, au sein d'un bel immeuble ancien bien entretenu, découvrez ce studio meublé au calme.<br>Au 2ème étage par escalier, il se compose d'une entrée, d'une pièce de vie avec kitchenette équipée ainsi que d'une …",
    "vu_le": "2026-12-19T19:19:32Z",
@@ -722,7 +790,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.981,
+   "ratio_marche": 0.984,
    "prix_m2": 39.0,
    "note_detail": {
     "prix": 16,
@@ -905,7 +973,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.749,
+   "ratio_marche": 0.752,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -950,7 +1018,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.569,
+   "ratio_marche": 0.571,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -1092,7 +1160,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.043,
+   "ratio_marche": 1.047,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 12,
@@ -1102,7 +1170,7 @@
     "surface": 2,
     "bonus": 0
    },
-   "score": 36,
+   "score": 35,
    "tags": [
     "securise"
    ],
@@ -1136,7 +1204,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.118,
+   "ratio_marche": 1.122,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -1146,7 +1214,7 @@
     "surface": 0,
     "bonus": 0
    },
-   "score": 28,
+   "score": 27,
    "tags": [],
    "extrait": "un mail par jour ou mettre en pause les envois · pour le moment. · Annonce exclusive · Hauts-de-Seine · PARIS NEUILLY IMMOBILIER · vous propose une nouvelle annonce en partenariat avec SeLoger. · En savoir plus → · 800 €/mois charges comprises · NEUILLY SUR SEINE - STUDIO MEUBLE …",
    "vu_le": "2026-12-17T21:24:56Z",
@@ -1178,7 +1246,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.962,
+   "ratio_marche": 0.966,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 17,
@@ -1220,7 +1288,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.16,
+   "ratio_marche": 1.164,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 5,
@@ -1263,7 +1331,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.95,
+   "ratio_marche": 0.954,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1377,10 +1445,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.056,
+   "ratio_marche": 1.059,
    "prix_m2": 42.0,
    "note_detail": {
-    "prix": 12,
+    "prix": 11,
     "securite": 0,
     "trajets": 12,
     "gare": 13,
@@ -1440,17 +1508,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.129,
+   "ratio_marche": 1.061,
    "prix_m2": 38.9,
    "note_detail": {
-    "prix": 7,
+    "prix": 11,
     "securite": 5,
     "trajets": 14,
     "gare": 16,
     "surface": 3,
     "bonus": 0
    },
-   "score": 45,
+   "score": 49,
    "tags": [],
    "extrait": "Studio bien situé en centre-ville, proche du métroAu 1er étage, appartement comprenant : une entrée, séjour avec cuisine ouverte, salle d'eau, Wc séparés.<br> <br>Disponible immédiatement<br> <br>Honoraires location :<br>  <br>Honoraires de rédaction : 270.12 EUR<br> Honoraires é…",
    "vu_le": "2026-12-16T15:55:09Z",
@@ -1483,17 +1551,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 1.0,
+   "ratio_marche": 0.939,
    "prix_m2": 34.4,
    "note_detail": {
-    "prix": 15,
+    "prix": 19,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 52,
+   "score": 56,
    "tags": [],
    "vu_le": "2026-12-16T15:55:09Z",
    "prix_initial": 895.0
@@ -1525,17 +1593,17 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.966,
+   "ratio_marche": 0.908,
    "prix_m2": 33.3,
    "note_detail": {
-    "prix": 17,
+    "prix": 21,
     "securite": 5,
     "trajets": 13,
     "gare": 10,
     "surface": 6,
     "bonus": 3
    },
-   "score": 54,
+   "score": 57,
    "tags": [],
    "vu_le": "2026-12-16T15:55:09Z",
    "prix_initial": 865.0
@@ -1593,7 +1661,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.036,
+   "ratio_marche": 1.04,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -1603,7 +1671,7 @@
     "surface": 1,
     "bonus": 0
    },
-   "score": 60,
+   "score": 59,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-16T01:40:26Z",
@@ -1704,17 +1772,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.307,
+   "ratio_marche": 1.228,
    "prix_m2": 45.0,
    "note_detail": {
-    "prix": 0,
+    "prix": 1,
     "securite": 5,
     "trajets": 13,
     "gare": 20,
     "surface": 1,
     "bonus": 0
    },
-   "score": 40,
+   "score": 41,
    "tags": [],
    "extrait": "Au 7 rue Henri Barbusse à 100m de la gare CLICHY - LEVALLOIS dans un immeuble ancien, studio MEUBLÉ au 5ème étage SANS ASCENSEUR, composé d'une entrée sur pièce à vivre avec cuisine US et une salle de douche avec WC.\nLes informations sur les risques auxquels ce bien est exposé so…",
    "vu_le": "2026-12-15T05:46:23Z",
@@ -1773,17 +1841,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.777,
+   "ratio_marche": 0.73,
    "prix_m2": 26.7,
    "note_detail": {
-    "prix": 28,
+    "prix": 30,
     "securite": 5,
     "trajets": 13,
     "gare": 11,
     "surface": 10,
     "bonus": 0
    },
-   "score": 68,
+   "score": 69,
    "tags": [
     "bonne_affaire"
    ],
@@ -1864,7 +1932,7 @@
     "SKEMA": 7.6,
     "Porte Maillot": 3.2
    },
-   "ratio_marche": 0.317,
+   "ratio_marche": 0.297,
    "prix_m2": 10.9,
    "note_detail": {
     "prix": 30,
@@ -2001,10 +2069,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.924,
+   "ratio_marche": 0.927,
    "prix_m2": 36.7,
    "note_detail": {
-    "prix": 20,
+    "prix": 19,
     "securite": 10,
     "trajets": 17,
     "gare": 20,
@@ -2069,7 +2137,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.994,
+   "ratio_marche": 0.998,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2138,7 +2206,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.951,
+   "ratio_marche": 0.954,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -2184,10 +2252,10 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.905,
+   "ratio_marche": 0.909,
    "prix_m2": 36.0,
    "note_detail": {
-    "prix": 21,
+    "prix": 20,
     "securite": 0,
     "trajets": 18,
     "gare": 10,
@@ -2313,7 +2381,7 @@
     "SKEMA": 8.0,
     "Porte Maillot": 6.2
    },
-   "ratio_marche": 1.032,
+   "ratio_marche": 1.036,
    "prix_m2": 41.1,
    "note_detail": {
     "prix": 13,
@@ -2323,7 +2391,7 @@
     "surface": 1,
     "bonus": 3
    },
-   "score": 43,
+   "score": 42,
    "tags": [],
    "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
    "vu_le": "2026-12-11T01:25:32Z",
@@ -2356,7 +2424,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.132,
+   "ratio_marche": 1.136,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -2398,10 +2466,10 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 1.09,
+   "ratio_marche": 1.094,
    "prix_m2": 43.3,
    "note_detail": {
-    "prix": 10,
+    "prix": 9,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
