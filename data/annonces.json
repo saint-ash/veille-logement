@@ -1,6 +1,50 @@
 {
- "maj": "2027-01-01T01:35:54Z",
+ "maj": "2027-01-01T13:31:16Z",
  "annonces": [
+  {
+   "cle": "mail:a950dfe8a65e2a5b",
+   "source": "LocService (92)",
+   "url": "https://www.locservice.fr/hauts-de-seine-92/location-studio-la-garenne-colombes/214812",
+   "titre": "Studio meublé à louer · La Garenne-Colombes (92250) · 21 m² · 850 € / mois · Je mets en location mon studio de 21m² situé au 66 rue de plaisance dans ",
+   "prix": 850.0,
+   "surface": 21.0,
+   "pieces": 1,
+   "code_postal": "92250",
+   "meuble_requis": true,
+   "annonceur": "particulier",
+   "meuble": true,
+   "ville": "La Garenne-Colombes",
+   "insee": "92035",
+   "coup_de_coeur": true,
+   "securite": {
+    "niveau": 3,
+    "taux": 3.4,
+    "rang": 129,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92035"
+   },
+   "distances_approx": true,
+   "distances": {
+    "SKEMA": 5.4,
+    "Porte Maillot": 4.2
+   },
+   "ratio_marche": 1.038,
+   "prix_m2": 40.5,
+   "note_detail": {
+    "prix": 13,
+    "securite": 10,
+    "trajets": 14,
+    "gare": 10,
+    "surface": 2,
+    "bonus": 7
+   },
+   "score": 56,
+   "tags": [],
+   "extrait": "Studio meublé à louer · La Garenne-Colombes (92250) · 21 m² · 850 € / mois · Je mets en location mon studio de 21m² situé au 66 rue de plaisance dans un immeuble très bien entretenu. V",
+   "vu_le": "2027-01-01T13:31:16Z",
+   "prix_initial": 850.0
+  },
   {
    "cle": "bienici:ag752861-570615428",
    "source": "Bien'ici",
@@ -300,7 +344,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.137,
+   "ratio_marche": 1.139,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -343,17 +387,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.184,
+   "ratio_marche": 1.201,
    "prix_m2": 46.8,
    "note_detail": {
-    "prix": 4,
+    "prix": 3,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 46,
+   "score": 45,
    "tags": [],
    "vu_le": "2026-12-30T23:43:43Z",
    "prix_initial": 890.0
@@ -389,7 +433,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -429,7 +473,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.249,
+   "ratio_marche": 1.251,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -471,7 +515,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 0.999,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -539,7 +583,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.133,
+   "ratio_marche": 1.134,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 7,
@@ -582,7 +626,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.214,
+   "ratio_marche": 1.216,
    "prix_m2": 48.1,
    "note_detail": {
     "prix": 2,
@@ -592,7 +636,7 @@
     "surface": 0,
     "bonus": 3
    },
-   "score": 42,
+   "score": 41,
    "tags": [],
    "vu_le": "2026-12-23T12:09:09Z",
    "prix_initial": 865.0
@@ -650,7 +694,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.121,
+   "ratio_marche": 1.122,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -660,7 +704,7 @@
     "surface": 1,
     "bonus": 0
    },
-   "score": 55,
+   "score": 54,
    "tags": [],
    "extrait": "Dans petite immeuble très agréable  AU CALME campagne a la ville sur les hauteurs de SURESNES à proximité du marché Caron - très agréable studio meublé bien agencé et bien pensé  avec entrée desservant 'espace dressing  - Pièce principale coin lit - coin repas - coin relaxation  …",
    "vu_le": "2026-12-22T19:38:40Z",
@@ -743,10 +787,10 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.758,
+   "ratio_marche": 0.759,
    "prix_m2": 30.0,
    "note_detail": {
-    "prix": 30,
+    "prix": 29,
     "securite": 10,
     "trajets": 12,
     "gare": 10,
@@ -810,7 +854,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.061,
+   "ratio_marche": 1.062,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 11,
@@ -880,7 +924,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.011,
+   "ratio_marche": 1.012,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 14,
@@ -994,17 +1038,17 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.986,
+   "ratio_marche": 1.0,
    "prix_m2": 39.0,
    "note_detail": {
-    "prix": 16,
+    "prix": 15,
     "securite": 10,
     "trajets": 14,
     "gare": 10,
     "surface": 1,
     "bonus": 7
    },
-   "score": 59,
+   "score": 58,
    "tags": [],
    "extrait": "Studio meublé à louer · La Garenne-Colombes (92250) · 20 m² · 780 € / mois · Pas loin des transports (Jacqueline Auriol). Studio meublé, de 20 m² proposé à la location pour 780 € charg…",
    "vu_le": "2026-12-19T19:19:32Z",
@@ -1177,17 +1221,17 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.753,
+   "ratio_marche": 0.764,
    "prix_m2": 29.8,
    "note_detail": {
-    "prix": 30,
+    "prix": 29,
     "securite": 10,
     "trajets": 14,
     "gare": 19,
     "surface": 7,
     "bonus": 4
    },
-   "score": 83,
+   "score": 82,
    "tags": [
     "bonne_affaire"
    ],
@@ -1222,7 +1266,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.572,
+   "ratio_marche": 0.58,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -1364,7 +1408,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.048,
+   "ratio_marche": 1.049,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 12,
@@ -1408,7 +1452,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.123,
+   "ratio_marche": 1.124,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -1450,7 +1494,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.967,
+   "ratio_marche": 0.968,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 17,
@@ -1535,7 +1579,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.955,
+   "ratio_marche": 0.956,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1649,7 +1693,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.061,
+   "ratio_marche": 1.062,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 11,
@@ -1865,10 +1909,10 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.041,
+   "ratio_marche": 1.042,
    "prix_m2": 41.2,
    "note_detail": {
-    "prix": 13,
+    "prix": 12,
     "securite": 10,
     "trajets": 19,
     "gare": 17,
@@ -2273,7 +2317,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.928,
+   "ratio_marche": 0.929,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 19,
@@ -2410,7 +2454,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.956,
+   "ratio_marche": 0.957,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -2456,7 +2500,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.91,
+   "ratio_marche": 0.911,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 20,
