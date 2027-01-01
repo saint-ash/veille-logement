@@ -1,6 +1,210 @@
 {
- "maj": "2026-12-31T20:30:31Z",
+ "maj": "2027-01-01T01:35:54Z",
  "annonces": [
+  {
+   "cle": "bienici:ag752861-570615428",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag752861-570615428",
+   "titre": "Studio",
+   "prix": 749,
+   "surface": 21,
+   "pieces": 1,
+   "ville": "Rueil-Malmaison",
+   "code_postal": "92500",
+   "lat": 48.888495683890035,
+   "lon": 2.17934927109287,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/752861/570615428/photos/1.jpg?INSOON_EB_5512801818_20270101000842",
+   "photos": [
+    "https://photos.ubiflow.net/752861/570615428/photos/1.jpg?INSOON_EB_5512801818_20270101000842",
+    "https://photos.ubiflow.net/752861/570615428/photos/2.jpg?INSOON_EB_5512801818_20270101000842",
+    "https://photos.ubiflow.net/752861/570615428/photos/3.jpg?INSOON_EB_5512801818_20270101000842",
+    "https://photos.ubiflow.net/752861/570615428/photos/4.jpg?INSOON_EB_5512801818_20270101000842"
+   ],
+   "charges": null,
+   "meuble": true,
+   "etage": 4,
+   "annonceur": "agence",
+   "frais_agence": null,
+   "date": "2026-12-31T23:46:06.642Z",
+   "insee": "92063",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.3,
+    "rang": 124,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92063"
+   },
+   "gare": "Rueil-Malmaison",
+   "lignes": [
+    "A"
+   ],
+   "gare_lat": 48.88757,
+   "gare_lon": 2.17258,
+   "distance_km": 0.506,
+   "minutes": 8,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 4.5,
+    "Porte Maillot": 7.7
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 0.902,
+   "prix_m2": 35.7,
+   "note_detail": {
+    "prix": 21,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 12,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 57,
+   "tags": [],
+   "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nIdéalement situé aux abords ouest de Paris et à proximité de Nanterre, cet appartement se trouve à quelques pas de l'Université Paris X – Nanterre, de renommées in…",
+   "vu_le": "2027-01-01T01:35:52Z",
+   "prix_initial": 749
+  },
+  {
+   "cle": "bienici:ag752861-570615419",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag752861-570615419",
+   "titre": "Studio",
+   "prix": 830,
+   "surface": 21,
+   "pieces": 1,
+   "ville": "Rueil-Malmaison",
+   "code_postal": "92500",
+   "lat": 48.88927612847773,
+   "lon": 2.1794657365568306,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/752861/570615419/photos/1.jpg?INSOON_EB_5512801818_20270101000840",
+   "photos": [
+    "https://photos.ubiflow.net/752861/570615419/photos/1.jpg?INSOON_EB_5512801818_20270101000840",
+    "https://photos.ubiflow.net/752861/570615419/photos/2.jpg?INSOON_EB_5512801818_20270101000840",
+    "https://photos.ubiflow.net/752861/570615419/photos/3.jpg?INSOON_EB_5512801818_20270101000840",
+    "https://photos.ubiflow.net/752861/570615419/photos/4.jpg?INSOON_EB_5512801818_20270101000840"
+   ],
+   "charges": null,
+   "meuble": true,
+   "etage": 5,
+   "annonceur": "agence",
+   "frais_agence": null,
+   "date": "2026-12-31T23:46:06.642Z",
+   "insee": "92063",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.3,
+    "rang": 124,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92063"
+   },
+   "gare": "Rueil-Malmaison",
+   "lignes": [
+    "A"
+   ],
+   "gare_lat": 48.88757,
+   "gare_lon": 2.17258,
+   "distance_km": 0.538,
+   "minutes": 9,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 4.6,
+    "Porte Maillot": 7.7
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.0,
+   "prix_m2": 39.5,
+   "note_detail": {
+    "prix": 15,
+    "securite": 10,
+    "trajets": 12,
+    "gare": 11,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 50,
+   "tags": [],
+   "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nIdéalement implanté à proximité immédiate du RER A, cet appartement offre un accès rapide à La Défense en seulement 20 minutes et au centre de Paris (Châtelet) en …",
+   "vu_le": "2027-01-01T01:35:52Z",
+   "prix_initial": 830
+  },
+  {
+   "cle": "bienici:ag752861-570615380",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag752861-570615380",
+   "titre": "Studio",
+   "prix": 845,
+   "surface": 21,
+   "pieces": 1,
+   "ville": "Rueil-Malmaison",
+   "code_postal": "92500",
+   "lat": 48.8911759383371,
+   "lon": 2.1773781633369906,
+   "rayon_flou_km": 0.05,
+   "photo": "https://photos.ubiflow.net/752861/570615380/photos/1.jpg?INSOON_EB_5512801818_20270101000814",
+   "photos": [
+    "https://photos.ubiflow.net/752861/570615380/photos/1.jpg?INSOON_EB_5512801818_20270101000814",
+    "https://photos.ubiflow.net/752861/570615380/photos/2.jpg?INSOON_EB_5512801818_20270101000814",
+    "https://photos.ubiflow.net/752861/570615380/photos/3.jpg?INSOON_EB_5512801818_20270101000814",
+    "https://photos.ubiflow.net/752861/570615380/photos/4.jpg?INSOON_EB_5512801818_20270101000814"
+   ],
+   "charges": null,
+   "meuble": true,
+   "etage": 6,
+   "annonceur": "agence",
+   "frais_agence": null,
+   "date": "2026-12-31T23:46:06.642Z",
+   "insee": "92063",
+   "securite": {
+    "niveau": 3,
+    "taux": 3.3,
+    "rang": 124,
+    "sur": 293,
+    "annee": "2025",
+    "code": "92063"
+   },
+   "gare": "Rueil-Malmaison",
+   "lignes": [
+    "A"
+   ],
+   "gare_lat": 48.88757,
+   "gare_lon": 2.17258,
+   "distance_km": 0.533,
+   "minutes": 9,
+   "position_approx": false,
+   "distances": {
+    "SKEMA": 4.8,
+    "Porte Maillot": 7.9
+   },
+   "trajets": {
+    "SKEMA": null,
+    "Porte Maillot": null
+   },
+   "ratio_marche": 1.018,
+   "prix_m2": 40.2,
+   "note_detail": {
+    "prix": 14,
+    "securite": 10,
+    "trajets": 11,
+    "gare": 11,
+    "surface": 2,
+    "bonus": 0
+   },
+   "score": 48,
+   "tags": [],
+   "extrait": "Avec IMMOJEUNE, trouvez les meilleurs logements étudiants et jeunes actifs en quelques clics et en toute confiance.\n\nÀ seulement 8 km de Paris et à proximité immédiate du quartier d'affaires de la Défense, Rueil-Malmaison bénéficie d'un emplacement privilégié. Notre appartement, …",
+   "vu_le": "2027-01-01T01:35:52Z",
+   "prix_initial": 845
+  },
   {
    "cle": "bienici:ag752345-570600005",
    "source": "Bien'ici",
@@ -96,7 +300,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.136,
+   "ratio_marche": 1.137,
    "prix_m2": 45.0,
    "note_detail": {
     "prix": 7,
@@ -139,7 +343,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 1.182,
+   "ratio_marche": 1.184,
    "prix_m2": 46.8,
    "note_detail": {
     "prix": 4,
@@ -185,7 +389,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.996,
+   "ratio_marche": 0.998,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -225,7 +429,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.248,
+   "ratio_marche": 1.249,
    "prix_m2": 49.4,
    "note_detail": {
     "prix": 0,
@@ -267,7 +471,7 @@
     "SKEMA": 6.9,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.996,
+   "ratio_marche": 0.998,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -335,7 +539,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.132,
+   "ratio_marche": 1.133,
    "prix_m2": 44.8,
    "note_detail": {
     "prix": 7,
@@ -378,7 +582,7 @@
     "SKEMA": 5.9,
     "Porte Maillot": 1.7
    },
-   "ratio_marche": 1.213,
+   "ratio_marche": 1.214,
    "prix_m2": 48.1,
    "note_detail": {
     "prix": 2,
@@ -446,7 +650,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.119,
+   "ratio_marche": 1.121,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -539,7 +743,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.757,
+   "ratio_marche": 0.758,
    "prix_m2": 30.0,
    "note_detail": {
     "prix": 30,
@@ -606,7 +810,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.059,
+   "ratio_marche": 1.061,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 11,
@@ -676,7 +880,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.01,
+   "ratio_marche": 1.011,
    "prix_m2": 40.0,
    "note_detail": {
     "prix": 14,
@@ -790,7 +994,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.984,
+   "ratio_marche": 0.986,
    "prix_m2": 39.0,
    "note_detail": {
     "prix": 16,
@@ -973,7 +1177,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.752,
+   "ratio_marche": 0.753,
    "prix_m2": 29.8,
    "note_detail": {
     "prix": 30,
@@ -1018,7 +1222,7 @@
     "SKEMA": 5.4,
     "Porte Maillot": 4.2
    },
-   "ratio_marche": 0.571,
+   "ratio_marche": 0.572,
    "prix_m2": 22.6,
    "note_detail": {
     "prix": 30,
@@ -1160,7 +1364,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.047,
+   "ratio_marche": 1.048,
    "prix_m2": 41.5,
    "note_detail": {
     "prix": 12,
@@ -1204,7 +1408,7 @@
     "SKEMA": 9.0,
     "Porte Maillot": 5.2
    },
-   "ratio_marche": 1.122,
+   "ratio_marche": 1.123,
    "prix_m2": 44.4,
    "note_detail": {
     "prix": 8,
@@ -1246,7 +1450,7 @@
     "SKEMA": 8.1,
     "Porte Maillot": 4.4
    },
-   "ratio_marche": 0.966,
+   "ratio_marche": 0.967,
    "prix_m2": 38.3,
    "note_detail": {
     "prix": 17,
@@ -1288,7 +1492,7 @@
     "SKEMA": 3.6,
     "Porte Maillot": 7.5
    },
-   "ratio_marche": 1.164,
+   "ratio_marche": 1.167,
    "prix_m2": 46.1,
    "note_detail": {
     "prix": 5,
@@ -1331,7 +1535,7 @@
     "SKEMA": 1.5,
     "Porte Maillot": 6.1
    },
-   "ratio_marche": 0.954,
+   "ratio_marche": 0.955,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -1445,7 +1649,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.059,
+   "ratio_marche": 1.061,
    "prix_m2": 42.0,
    "note_detail": {
     "prix": 11,
@@ -1661,7 +1865,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 1.04,
+   "ratio_marche": 1.041,
    "prix_m2": 41.2,
    "note_detail": {
     "prix": 13,
@@ -2069,7 +2273,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.927,
+   "ratio_marche": 0.928,
    "prix_m2": 36.7,
    "note_detail": {
     "prix": 19,
@@ -2137,7 +2341,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.998,
+   "ratio_marche": 1.0,
    "prix_m2": 39.5,
    "note_detail": {
     "prix": 15,
@@ -2206,7 +2410,7 @@
     "SKEMA": null,
     "Porte Maillot": null
    },
-   "ratio_marche": 0.954,
+   "ratio_marche": 0.956,
    "prix_m2": 37.8,
    "note_detail": {
     "prix": 18,
@@ -2252,7 +2456,7 @@
     "SKEMA": 2.8,
     "Porte Maillot": 3.4
    },
-   "ratio_marche": 0.909,
+   "ratio_marche": 0.91,
    "prix_m2": 36.0,
    "note_detail": {
     "prix": 20,
@@ -2353,133 +2557,6 @@
    "tags": [],
    "vu_le": "2026-12-11T21:53:09Z",
    "prix_initial": 750.0
-  },
-  {
-   "cle": "mail:1391eed54d74d901",
-   "source": "LocService (meublés Paris)",
-   "url": "https://www.locservice.fr/paris-75/location-studio-paris-14/2278789",
-   "titre": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 m",
-   "prix": 780.0,
-   "surface": 19.0,
-   "pieces": 1,
-   "code_postal": "75014",
-   "meuble_requis": true,
-   "annonceur": "particulier",
-   "meuble": true,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 7.9,
-    "rang": 245,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75114"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.0,
-    "Porte Maillot": 6.2
-   },
-   "ratio_marche": 1.036,
-   "prix_m2": 41.1,
-   "note_detail": {
-    "prix": 13,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 16,
-    "surface": 1,
-    "bonus": 3
-   },
-   "score": 42,
-   "tags": [],
-   "extrait": "Appartement T1 meublé à louer · Paris 14 (75014) · 19 m² · 780 € / mois · Paris 14. Aux alentours des transports (station Plaisance). Appartement T1 meublé, de 19 m², en location po…",
-   "vu_le": "2026-12-11T01:25:32Z",
-   "prix_initial": 780.0
-  },
-  {
-   "cle": "mail:1c3d2ec9e312fc87",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466500652?a=63674120",
-   "titre": "Location appartement · Paris 17e · 810 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/45/12/4512d088d5633e5ff517375cf213e339/4-p5.jpg",
-   "prix": 810.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "annonceur": "particulier",
-   "coup_de_coeur": true,
-   "meuble": null,
-   "ville": "Paris",
-   "insee": "75056",
-   "securite": {
-    "niveau": 1,
-    "taux": 11.7,
-    "rang": 276,
-    "sur": 293,
-    "annee": "2025",
-    "code": "75056"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 9.0,
-    "Porte Maillot": 5.2
-   },
-   "ratio_marche": 1.136,
-   "prix_m2": 45.0,
-   "note_detail": {
-    "prix": 7,
-    "securite": 0,
-    "trajets": 10,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 7
-   },
-   "score": 34,
-   "tags": [],
-   "vu_le": "2026-12-11T01:25:32Z",
-   "prix_initial": 810.0
-  },
-  {
-   "cle": "mail:9d1487990bd73c66",
-   "source": "pap.fr",
-   "url": "https://www.pap.fr/annonces/-r466500854?a=63674132",
-   "titre": "Annonce Exclusive · Location appartement · Asnières-sur-Seine (92600) · 780 € / mois · 1 pièces · 18 m² · Voir l'annonce et contacter le propriétaire",
-   "photo": "https://cdn.pap.fr/photos/pap/30/94/3094e66ba92f30a2c60d5129d8886657/3-p5.jpg",
-   "prix": 780.0,
-   "surface": 18.0,
-   "pieces": 1,
-   "code_postal": "92600",
-   "annonceur": "particulier",
-   "meuble": null,
-   "ville": "Asnières-sur-Seine",
-   "insee": "92004",
-   "securite": {
-    "niveau": 3,
-    "taux": 4.8,
-    "rang": 171,
-    "sur": 293,
-    "annee": "2025",
-    "code": "92004"
-   },
-   "distances_approx": true,
-   "distances": {
-    "SKEMA": 8.1,
-    "Porte Maillot": 4.4
-   },
-   "ratio_marche": 1.094,
-   "prix_m2": 43.3,
-   "note_detail": {
-    "prix": 9,
-    "securite": 10,
-    "trajets": 12,
-    "gare": 10,
-    "surface": 0,
-    "bonus": 3
-   },
-   "score": 44,
-   "tags": [],
-   "vu_le": "2026-12-11T01:25:32Z",
-   "prix_initial": 780.0
   }
  ]
 }
